@@ -1,7 +1,7 @@
 import { access } from "node:fs/promises";
+import path from "node:path";
 import { NextResponse } from "next/server";
 import { findGameByIdOrSlug } from "@/lib/catalog/load-catalog";
-import { normalizeEntryForStreaming } from "@/lib/scanner/normalizer";
 import {
   joinRuntimePath,
   resolveRuntimeLocalRomsRoot,
@@ -40,13 +40,15 @@ export async function POST(
   }
 
   try {
+    const { normalizeEntryForStreaming } = await import("@/lib/scanner/normalizer");
     const result = await normalizeEntryForStreaming(workspaceRoot, entry);
+    const outFileName = path.basename(result.outputFilePath);
     return NextResponse.json({
       ok: true,
       format: result.format,
       sizeBytes: result.sizeBytes,
       cached: result.cached,
-      streamUrl: `/api/rom/${encodeURIComponent(entry.id)}?ready=1`,
+      streamUrl: `/api/rom/${encodeURIComponent(entry.id)}/${encodeURIComponent(outFileName)}?ready=1`,
     });
   } catch (err) {
     return NextResponse.json(

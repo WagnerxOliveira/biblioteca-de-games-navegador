@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T22:49:18.543Z",
+  "generatedAt": "2026-12-04T23:29:16.898Z",
   "workspaceRootHint": "biblioteca_de_games_navegador",
   "totalPhysicalFilesScanned": 148,
   "totalPhysicalBytes": 102030754132,
@@ -315,7 +315,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/007%20-%20Everything%20or%20Nothing%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/007%20-%20Everything%20or%20Nothing%20(USA).png",
       "fallbackCoverSeed": "ps2:007 - Everything or Nothing:f900741685",
       "r2Key": "roms/ps2/ps2-007-everything-or-nothing-f90074.iso",
       "fingerprint": "e1c934dacc94bbfb"
@@ -339,9 +339,9 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 1996,
-      "genre": "Ação / Tiro",
-      "developer": "Sony Interactive Entertainment",
+      "releaseYear": 2000,
+      "genre": "FPS / Ação",
+      "developer": "Black Ops Entertainment",
       "players": 1,
       "specialHardware": [],
       "isGuitarHero": false,
@@ -362,7 +362,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/007%20-%20The%20World%20Is%20Not%20Enough%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/007%20-%20The%20World%20Is%20Not%20Enough%20(USA).png",
       "fallbackCoverSeed": "ps1:007 - The World Is Not Enough:9e095320ab",
       "r2Key": "roms/ps1/ps1-007-the-world-is-not-enough-9e0953.chd",
       "fingerprint": "6f41126cca03db07"
@@ -409,7 +409,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/1200-in-1%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/1200-in-1%20(Japan).png",
       "fallbackCoverSeed": "nes:1200-in-1:e2b7175f4e",
       "r2Key": "roms/nes/nes-1200-in-1-e2b717.zip",
       "fingerprint": "7be2fa17d9584121"
@@ -456,7 +456,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/64-in-1%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/64-in-1%20(Japan).png",
       "fallbackCoverSeed": "nes:64-in-1:86757f07cf",
       "r2Key": "roms/nes/nes-64-in-1-86757f.zip",
       "fingerprint": "1e6eda7a39b3bc49"
@@ -503,7 +503,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Disney's%20Aladdin%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Aladdin%20(USA).png",
       "fallbackCoverSeed": "snes:Aladdin:1aa7d50c13",
       "r2Key": "roms/snes/snes-aladdin-1aa7d5.zip",
       "fingerprint": "ab635d56c5f45ca7"
@@ -527,10 +527,10 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 2003,
-      "genre": "Clássico Retrô",
-      "developer": "Nintendo",
-      "players": 1,
+      "releaseYear": 2001,
+      "genre": "Aventura / Ação",
+      "developer": "Hudson Soft",
+      "players": 4,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -550,7 +550,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Bomber-Man%20Tournament%20%23%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Bomberman%20Tournament%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "gba:Bomber-Man Tournament:9bf37dc021",
       "r2Key": "roms/gba/gba-bomber-man-tournament-9bf37d.zip",
       "fingerprint": "c234dce012febd52"
@@ -597,7 +597,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Bomberman%20-%20Party%20Edition%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Bomberman%20-%20Party%20Edition%20(USA).png",
       "fallbackCoverSeed": "ps1:Bomberman - Party Edition:dcfd80c916",
       "r2Key": "roms/ps1/ps1-bomberman-party-edition-dcfd80.chd",
       "fingerprint": "b259e90ad83c00da"
@@ -644,7 +644,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Bomberman%20Battles%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Battles%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Battles:166e41d49b",
       "r2Key": "roms/ps2/ps2-bomberman-battles-166e41.iso",
       "fingerprint": "569cca0944a9ee36"
@@ -691,7 +691,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Bomberman%20Hardball%20(Europe).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Hardball%20(Europe).png",
       "fallbackCoverSeed": "ps2:Bomberman Hardball:29af8594f7",
       "r2Key": "roms/ps2/ps2-bomberman-hardball-29af85.iso",
       "fingerprint": "2483e0f22da62ac2"
@@ -738,7 +738,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Bomberman%20Jetters%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Jetters%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Jetters:ab0bd98f73",
       "r2Key": "roms/ps2/ps2-bomberman-jetters-ab0bd9.iso",
       "fingerprint": "19d683caf6cc57e7"
@@ -785,7 +785,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Bomberman%20Kart%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Kart%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Kart:86c3bf2bb6",
       "r2Key": "roms/ps2/ps2-bomberman-kart-86c3bf.iso",
       "fingerprint": "d1a83301445049d2"
@@ -832,7 +832,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Bomberman%20Land%202%20-%20Game%20Shijou%20Saidai%20no%20Theme%20Park%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Land%202%20-%20Game%20Shijou%20Saidai%20no%20Theme%20Park%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Land 2 - Game Shijou Saidai no Theme Park:2ccec8e43a",
       "r2Key": "roms/ps2/ps2-bomberman-land-2-game-shijou-saidai-no-theme-park-2ccec8.iso",
       "fingerprint": "6741b664f08a91ed"
@@ -879,7 +879,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Bomberman%20Land%203%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Land%203%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Land 3:fee8b0d133",
       "r2Key": "roms/ps2/ps2-bomberman-land-3-fee8b0.iso",
       "fingerprint": "5e791fa911317725"
@@ -926,7 +926,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Bomberman%20World%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Bomberman%20World%20(USA).png",
       "fallbackCoverSeed": "ps1:Bomberman World:SLUS-00680",
       "r2Key": "roms/ps1/ps1-bomberman-world-bc79e8.chd",
       "fingerprint": "cba804a231cb2ca4"
@@ -973,7 +973,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Burnout%203%20-%20Takedown%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Burnout%203%20-%20Takedown%20(USA).png",
       "fallbackCoverSeed": "ps2:Burnout 3 - Takedown:81f22ca008",
       "r2Key": "roms/ps2/ps2-burnout-3-takedown-81f22c.iso",
       "fingerprint": "f7fbb97303d41097"
@@ -1029,7 +1029,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Castlevania%20-%20Symphony%20of%20the%20Night%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Castlevania%20-%20Symphony%20of%20the%20Night%20(USA).png",
       "fallbackCoverSeed": "ps1:Castlevania-Symphony of the Night:SLUS-00067",
       "r2Key": "roms/ps1/ps1-castlevania-symphony-of-the-night-9ff04e.chd",
       "fingerprint": "bdb31ee404eb9250"
@@ -1076,7 +1076,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Chrono%20Trigger%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Chrono%20Trigger%20(USA).png",
       "fallbackCoverSeed": "snes:Chrono Trigger:033302abf2",
       "r2Key": "roms/snes/snes-chrono-trigger-033302.zip",
       "fingerprint": "25fa566999e94f17"
@@ -1100,10 +1100,10 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 2003,
-      "genre": "Plataforma / Arcade",
+      "releaseYear": 2004,
+      "genre": "Arcade",
       "developer": "Nintendo",
-      "players": 1,
+      "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -1123,7 +1123,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Classic%20NES%20-%20Donkey%20Kong%20%23%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Classic%20NES%20Series%20-%20Donkey%20Kong%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "gba:Classic NES - Donkey Kong:fe67fb88f8",
       "r2Key": "roms/gba/gba-classic-nes-donkey-kong-fe67fb.zip",
       "fingerprint": "ea0f928a7500499f"
@@ -1170,7 +1170,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Contra%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Contra%20(USA).png",
       "fallbackCoverSeed": "nes:Contra:d3b726f49c",
       "r2Key": "roms/nes/nes-contra-d3b726.zip",
       "fingerprint": "5a1652ef4cc44b5f"
@@ -1217,7 +1217,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Contra%20III%20-%20The%20Alien%20Wars%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Contra%20III%20-%20The%20Alien%20Wars%20(USA).png",
       "fallbackCoverSeed": "snes:Contra III - The Alien Wars:886cb729b4",
       "r2Key": "roms/snes/snes-contra-iii-the-alien-wars-886cb7.zip",
       "fingerprint": "9e464b1fc56fe8bc"
@@ -1273,7 +1273,7 @@
           "remediation": "Decodificador streaming unecm nativo reconstrói setores EDC/ECC sob demanda."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Crash%20Bandicoot%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%20(USA).png",
       "fallbackCoverSeed": "ps1:Crash Bandicoot:SCUS-94900",
       "r2Key": "roms/ps1/ps1-crash-bandicoot-485c9c.chd",
       "fingerprint": "b9c2cbf671625562"
@@ -1320,7 +1320,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Crash%20Bandicoot%20-%20The%20Wrath%20of%20Cortex%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Crash%20Bandicoot%20-%20The%20Wrath%20of%20Cortex%20(USA)%20(v1.01).png",
       "fallbackCoverSeed": "ps2:Crash Bandicoot - The Wrath of Cortex:61585653aa",
       "r2Key": "roms/ps2/ps2-crash-bandicoot-the-wrath-of-cortex-615856.iso",
       "fingerprint": "30c6cc6c54fad43b"
@@ -1367,7 +1367,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Crash%20Bandicoot%20-%20Warped%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%20-%20Warped%20(USA).png",
       "fallbackCoverSeed": "ps1:Crash Bandicoot - Warped:fd50212f09",
       "r2Key": "roms/ps1/ps1-crash-bandicoot-warped-fd5021.chd",
       "fingerprint": "c07f0ef66831065e"
@@ -1414,7 +1414,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Crash%20Bash%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bash%20(USA).png",
       "fallbackCoverSeed": "ps1:Crash Bash:6dffbe81ac",
       "r2Key": "roms/ps1/ps1-crash-bash-6dffbe.chd",
       "fingerprint": "4e2c92f909fbe15f"
@@ -1470,7 +1470,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/CTR%20-%20Crash%20Team%20Racing%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/CTR%20-%20Crash%20Team%20Racing%20(USA).png",
       "fallbackCoverSeed": "ps1:Crash Team Racing:SCUS-94426",
       "r2Key": "roms/ps1/ps1-crash-team-racing-ea9fe6.chd",
       "fingerprint": "f327fdde49012046"
@@ -1517,7 +1517,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Crash%20Twinsanity%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Crash%20Twinsanity%20(USA)%20(v2.00).png",
       "fallbackCoverSeed": "ps2:Crash Twinsanity:303f0ce09e",
       "r2Key": "roms/ps2/ps2-crash-twinsanity-303f0c.iso",
       "fingerprint": "de416a6f17ee257e"
@@ -1541,10 +1541,10 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 1996,
-      "genre": "Corrida",
-      "developer": "Sony Interactive Entertainment",
-      "players": 1,
+      "releaseYear": 1999,
+      "genre": "Corrida / Demolição",
+      "developer": "Pitbull Syndicate",
+      "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -1564,7 +1564,7 @@
       "normalizationFormat": "pbp",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Demolition%20Racer%20_SLUS00969_EBOOT%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Demolition%20Racer%20(USA).png",
       "fallbackCoverSeed": "ps1:Demolition Racer:SLUS-00969",
       "r2Key": "roms/ps1/ps1-demolition-racer-3df315.pbp",
       "fingerprint": "5db9b5d786f8b556"
@@ -1611,7 +1611,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Destruction%20Derby%20Arenas%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Destruction%20Derby%20Arenas%20(USA).png",
       "fallbackCoverSeed": "ps2:Destruction Derby Arenas:3a8422c129",
       "r2Key": "roms/ps2/ps2-destruction-derby-arenas-3a8422.iso",
       "fingerprint": "2a6b042e03856bbf"
@@ -1636,9 +1636,9 @@
         "En"
       ],
       "releaseYear": 2003,
-      "genre": "RPG / Estratégia",
-      "developer": "Nintendo",
-      "players": 1,
+      "genre": "Luta",
+      "developer": "Dimps / Bandai",
+      "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -1658,7 +1658,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Digimon%20Battle%20Spirit%20%23%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Digimon%20-%20Battle%20Spirit%20(USA).png",
       "fallbackCoverSeed": "gba:Digimon Battle Spirit:188b94a8e1",
       "r2Key": "roms/gba/gba-digimon-battle-spirit-188b94.zip",
       "fingerprint": "cd0fd7ad066c3b25"
@@ -1705,7 +1705,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Digimon%20World%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Digimon%20World%203%20(USA).png",
       "fallbackCoverSeed": "ps1:Digimon World 3:SLUS-01436",
       "r2Key": "roms/ps1/ps1-digimon-world-3-c1a2d2.chd",
       "fingerprint": "a927a0bb181ff3c4"
@@ -1752,7 +1752,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Donkey%20Kong%20Country%203%20-%20Dixie%20Kong's%20Double%20Trouble!%20(USA)%20(En%2CFr).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Country%203%20-%20Dixie%20Kong's%20Double%20Trouble!%20(USA)%20(En%2CFr).png",
       "fallbackCoverSeed": "snes:Dixie Kong's Double Trouble:f532e48b3c",
       "r2Key": "roms/snes/snes-dixie-kong-s-double-trouble-f532e4.zip",
       "fingerprint": "4e1e235037cb436a"
@@ -1799,7 +1799,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Donkey%20Kong%20Classics%20(USA%2C%20Europe).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Classics%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "nes:Donkey Kong Classics:c7267ebd9e",
       "r2Key": "roms/nes/nes-donkey-kong-classics-c7267e.zip",
       "fingerprint": "8a13c97018dfd0c7"
@@ -1846,7 +1846,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Donkey%20Kong%20Country%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Country%20(USA).png",
       "fallbackCoverSeed": "snes:Donkey Kong Country:b29f11002a",
       "r2Key": "roms/snes/snes-donkey-kong-country-b29f11.zip",
       "fingerprint": "1e8e6ff481ccf8e2"
@@ -1893,7 +1893,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Donkey%20Kong%20Country%202%20-%20Diddy's%20Kong%20Quest%20(USA)%20(En%2CFr).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Country%202%20-%20Diddy's%20Kong%20Quest%20(USA)%20(En%2CFr).png",
       "fallbackCoverSeed": "snes:Donkey Kong Country 2-Diddys Kong Quest:557101a716",
       "r2Key": "roms/snes/snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
       "fingerprint": "8ef7960b639883f0"
@@ -1917,9 +1917,9 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 1996,
+      "releaseYear": 2005,
       "genre": "Plataforma",
-      "developer": "Rare",
+      "developer": "Rare / Nintendo",
       "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
@@ -1940,7 +1940,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Donkey%20Kong%20Country%203%20-%20Dixie%20Kong's%20Double%20Trouble!%20(USA)%20(En%2CFr).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Donkey%20Kong%20Country%203%20(USA).png",
       "fallbackCoverSeed": "gba:Donkey Kong Country 3:32ad7174c1",
       "r2Key": "roms/gba/gba-donkey-kong-country-3-32ad71.zip",
       "fingerprint": "1387e10571a9baf6"
@@ -1989,7 +1989,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Doom%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Doom%20(USA).png",
       "fallbackCoverSeed": "snes:Doom:a2c2ac376d",
       "r2Key": "roms/snes/snes-doom-a2c2ac.zip",
       "fingerprint": "4ade79bf69f988d6"
@@ -2036,7 +2036,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Dragon%20Ball%20GT%20-%20Final%20Bout%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Dragon%20Ball%20GT%20-%20Final%20Bout%20(USA).png",
       "fallbackCoverSeed": "ps1:Dragon Ball GT -Final Bout:SLES-03735",
       "r2Key": "roms/ps1/ps1-dragon-ball-gt-final-bout-5edcb9.chd",
       "fingerprint": "ae41667c7f78452a"
@@ -2084,7 +2084,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20Tenkaichi%203%20(USA)%20(En%2CJa).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20Tenkaichi%203%20(USA)%20(En%2CJa).png",
       "fallbackCoverSeed": "ps2:Dragon Ball Z - Budokai Tenkaichi 3:dec0545cf9",
       "r2Key": "roms/ps2/ps2-dragon-ball-z-budokai-tenkaichi-3-dec054.iso",
       "fingerprint": "6bbb8f6ec7dbdb9a"
@@ -2131,7 +2131,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Dragon%20Ball%20Z%20-%20Sagas%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Sagas%20(USA).png",
       "fallbackCoverSeed": "ps2:Dragon Ball Z - Sagas:69f6940d2c",
       "r2Key": "roms/ps2/ps2-dragon-ball-z-sagas-69f694.iso",
       "fingerprint": "3e26e82940690cf9"
@@ -2178,7 +2178,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Dragon%20Warrior%20VII%20(USA)%20(Disc%201).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Dragon%20Warrior%20VII%20(USA)%20(Disc%201).png",
       "fallbackCoverSeed": "ps1:Dragon Warrior VII:c4a37b2091",
       "r2Key": "roms/ps1/ps1-dragon-warrior-vii-c4a37b.chd",
       "fingerprint": "1992c2a7c48710fa"
@@ -2234,7 +2234,7 @@
           "remediation": "Decodificador streaming unecm nativo reconstrói setores EDC/ECC sob demanda."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Driver%20-%20You%20Are%20the%20Wheelman%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Driver%20-%20You%20Are%20the%20Wheelman%20(USA).png",
       "fallbackCoverSeed": "ps1:Driver:SLES-01816",
       "r2Key": "roms/ps1/ps1-driver-9eb0e5.7z",
       "fingerprint": "be75b7c815a75882"
@@ -2290,7 +2290,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Driver%202%20(USA)%20(Disc%201).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Driver%202%20(USA)%20(Disc%201).png",
       "fallbackCoverSeed": "ps1:Driver 2:SLUS-01161",
       "r2Key": "roms/ps1/ps1-driver-2-0ee941.chd",
       "fingerprint": "b2ca006c031e5906"
@@ -2346,7 +2346,7 @@
           "remediation": "Decodificador streaming unecm nativo reconstrói setores EDC/ECC sob demanda."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Final%20Fantasy%20VII%20(USA)%20(Disc%201).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Final%20Fantasy%20VII%20(Europe)%20(Disc%201).png",
       "fallbackCoverSeed": "ps1:Final Fantasy VII:SCES-00867",
       "r2Key": "roms/ps1/ps1-final-fantasy-vii-766ffb.7z",
       "fingerprint": "3487de517222c0af"
@@ -2393,7 +2393,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/FlatOut%202%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/FlatOut%202%20(USA).png",
       "fallbackCoverSeed": "ps2:FlatOut 2:86831e6074",
       "r2Key": "roms/ps2/ps2-flatout-2-86831e.iso",
       "fingerprint": "c9633a079c88d736"
@@ -2440,7 +2440,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Front%20Mission%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Front%20Mission%203%20(USA).png",
       "fallbackCoverSeed": "ps1:Front Mission 3:2d938ab1fd",
       "r2Key": "roms/ps1/ps1-front-mission-3-2d938a.chd",
       "fingerprint": "fcf49377ce3d6b04"
@@ -2499,7 +2499,7 @@
           "remediation": "Catalogado com tag de utilitário de sistema."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/GameShark%202%20V2%20-%20Video%20Game%20Enhancer%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/GameShark%202%20V2%20-%20Video%20Game%20Enhancer%20(USA).png",
       "fallbackCoverSeed": "ps2:GameShark 2 V2 - Video Game Enhancer:32feb84f04",
       "r2Key": "roms/ps2/ps2-gameshark-2-v2-video-game-enhancer-32feb8.iso",
       "fingerprint": "e8bbd270cd30bc9e"
@@ -2549,7 +2549,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/God%20of%20War%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/God%20of%20War%20(USA).png",
       "fallbackCoverSeed": "ps2:God of War:3f2e342939",
       "r2Key": "roms/ps2/ps2-god-of-war-3f2e34.iso",
       "fingerprint": "b96cdbf13a980458"
@@ -2599,7 +2599,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/God%20of%20War%20II%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/God%20of%20War%20II%20(USA).png",
       "fallbackCoverSeed": "ps2:God of War II:feeee6fad8",
       "r2Key": "roms/ps2/ps2-god-of-war-ii-feeee6.iso",
       "fingerprint": "c82c685b65d9fd36"
@@ -2655,7 +2655,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Gran%20Turismo%202%20(USA)%20(Simulation%20Mode).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Gran%20Turismo%202%20(USA)%20(Simulation%20Mode).png",
       "fallbackCoverSeed": "ps1:Gran Turismo 2 - Simulation Mode:SCUS-94488",
       "r2Key": "roms/ps1/ps1-gran-turismo-2-simulation-mode-dfd989.chd",
       "fingerprint": "5c6c1823c11dabeb"
@@ -2702,7 +2702,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20(USA).png",
       "fallbackCoverSeed": "ps2:Grand Theft Auto - Liberty City Stories:23b70ab5f0",
       "r2Key": "roms/ps2/ps2-grand-theft-auto-liberty-city-stories-23b70a.iso",
       "fingerprint": "7f8753caa783cc2a"
@@ -2749,7 +2749,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Grand%20Theft%20Auto%20-%20San%20Andreas%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20San%20Andreas%20(USA)%20(v3.00).png",
       "fallbackCoverSeed": "ps2:Grand Theft Auto - San Andreas:b5d8f0a7f6",
       "r2Key": "roms/ps2/ps2-grand-theft-auto-san-andreas-b5d8f0.iso",
       "fingerprint": "cae1686ed3945d19"
@@ -2796,7 +2796,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Grand%20Theft%20Auto%20-%20Vice%20City%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20Vice%20City%20(USA)%20(v4.00).png",
       "fallbackCoverSeed": "ps2:Grand Theft Auto - Vice City:54b4b80538",
       "r2Key": "roms/ps2/ps2-grand-theft-auto-vice-city-54b4b8.iso",
       "fingerprint": "dbc1b05d7198a2df"
@@ -2843,7 +2843,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
       "fallbackCoverSeed": "ps2:Grand Theft Auto - Vice City Stories:87933eb3f8",
       "r2Key": "roms/ps2/ps2-grand-theft-auto-vice-city-stories-87933e.iso",
       "fingerprint": "7cccda4771c3af4a"
@@ -2899,7 +2899,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Grand%20Theft%20Auto%202%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Grand%20Theft%20Auto%202%20(USA).png",
       "fallbackCoverSeed": "ps1:Grand Theft Auto 2:SLUS-00789",
       "r2Key": "roms/ps1/ps1-grand-theft-auto-2-d1e8fb.chd",
       "fingerprint": "9585062964fdfaa9"
@@ -2946,7 +2946,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Grand%20Theft%20Auto%20Advance%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Grand%20Theft%20Auto%20Advance%20(USA).png",
       "fallbackCoverSeed": "gba:Grand Theft Auto Advance:9553a75c8c",
       "r2Key": "roms/gba/gba-grand-theft-auto-advance-9553a7.zip",
       "fingerprint": "8d57acc741f1ddb3"
@@ -3002,7 +3002,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Grand%20Theft%20Auto%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Grand%20Theft%20Auto%20(USA).png",
       "fallbackCoverSeed": "ps1:Grand Theft Auto NTSC-U SLUS-00106:01e42ae0a3",
       "r2Key": "roms/ps1/ps1-grand-theft-auto-ntsc-u-slus-00106-01e42a.chd",
       "fingerprint": "5afab6d06c624a35"
@@ -3052,7 +3052,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20(USA).png",
       "fallbackCoverSeed": "ps2:Guitar Hero:1282924b6d",
       "r2Key": "roms/ps2/ps2-guitar-hero-128292.iso",
       "fingerprint": "a3042a6fefdd12de"
@@ -3103,7 +3103,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%20-%20Aerosmith%20(USA)%20(En%2CFr).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20-%20Aerosmith%20(USA)%20(En%2CFr).png",
       "fallbackCoverSeed": "ps2:Guitar Hero - Aerosmith:e4f6f66d76",
       "r2Key": "roms/ps2/ps2-guitar-hero-aerosmith-e4f6f6.iso",
       "fingerprint": "63a8e522a1c177dd"
@@ -3157,7 +3157,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%20-%20Smash%20Hits%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20-%20Smash%20Hits%20(USA).png",
       "fallbackCoverSeed": "ps2:Guitar Hero - Greatest Hits:cc78124c16",
       "r2Key": "roms/ps2/ps2-guitar-hero-greatest-hits-cc7812.iso",
       "fingerprint": "42c8354720c6bf84"
@@ -3208,7 +3208,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%20-%20Metallica%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20-%20Metallica%20(USA).png",
       "fallbackCoverSeed": "ps2:Guitar Hero - Metallica:91c45aaef4",
       "r2Key": "roms/ps2/ps2-guitar-hero-metallica-91c45a.iso",
       "fingerprint": "7d4278ab4f4df314"
@@ -3260,7 +3260,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%20-%20Van%20Halen%20(USA)%20(En%2CFr).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20-%20Van%20Halen%20(USA)%20(En%2CFr).png",
       "fallbackCoverSeed": "ps2:Guitar Hero - Van Halen:de7b6b11c8",
       "r2Key": "roms/ps2/ps2-guitar-hero-van-halen-de7b6b.iso",
       "fingerprint": "5202a76bf5603d28"
@@ -3312,7 +3312,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%205%20(USA)%20(En%2CFr).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%205%20(USA)%20(En%2CFr).png",
       "fallbackCoverSeed": "ps2:Guitar Hero 5:d7e91c5f4c",
       "r2Key": "roms/ps2/ps2-guitar-hero-5-d7e91c.iso",
       "fingerprint": "eece6705dd18a8ad"
@@ -3362,7 +3362,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%20Encore%20-%20Rocks%20the%2080s%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20Encore%20-%20Rocks%20the%2080s%20(USA).png",
       "fallbackCoverSeed": "ps2:Guitar Hero Encore - Rocks the 80s:18842176ef",
       "r2Key": "roms/ps2/ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
       "fingerprint": "94a11e2c4a928440"
@@ -3412,7 +3412,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%20II%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20II%20(USA).png",
       "fallbackCoverSeed": "ps2:Guitar Hero II:88c5a3544b",
       "r2Key": "roms/ps2/ps2-guitar-hero-ii-88c5a3.iso",
       "fingerprint": "1cb515f2c882cd5b"
@@ -3462,7 +3462,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Guitar%20Hero%20III%20-%20Legends%20of%20Rock%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20III%20-%20Legends%20of%20Rock%20(USA).png",
       "fallbackCoverSeed": "ps2:Guitar Hero III - Legends of Rock:be75db8302",
       "r2Key": "roms/ps2/ps2-guitar-hero-iii-legends-of-rock-be75db.iso",
       "fingerprint": "dbfd57bb50bd84d5"
@@ -3488,9 +3488,9 @@
         "Fr",
         "Es"
       ],
-      "releaseYear": 1996,
-      "genre": "Clássico Retrô",
-      "developer": "Sony Interactive Entertainment",
+      "releaseYear": 2002,
+      "genre": "Aventura / Ação",
+      "developer": "Argonaut Games",
       "players": 1,
       "specialHardware": [],
       "isGuitarHero": false,
@@ -3511,7 +3511,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(Europe)%20(En%2CFr%2CDe).png",
       "fallbackCoverSeed": "ps1:Harry Potter and the Chamber of Secrets:9a44357a87",
       "r2Key": "roms/ps1/ps1-harry-potter-and-the-chamber-of-secrets-9a4435.chd",
       "fingerprint": "3b8435d8f05538f9"
@@ -3558,7 +3558,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Hugo%20(Europe).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Hugo%20(Europe).png",
       "fallbackCoverSeed": "ps1:Hugo:9f1e4928cf",
       "r2Key": "roms/ps1/ps1-hugo-9f1e49.chd",
       "fingerprint": "5996114b59106edb"
@@ -3605,7 +3605,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Inuyasha%20-%20A%20Feudal%20Fairy%20Tale%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Inuyasha%20-%20A%20Feudal%20Fairy%20Tale%20(USA).png",
       "fallbackCoverSeed": "ps1:Inuyasha - A Feudal Fairy Tale:43af403f4c",
       "r2Key": "roms/ps1/ps1-inuyasha-a-feudal-fairy-tale-43af40.chd",
       "fingerprint": "b328e1568449a134"
@@ -3629,9 +3629,9 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 2003,
-      "genre": "Clássico Retrô",
-      "developer": "Nintendo",
+      "releaseYear": 2001,
+      "genre": "Beat 'em up",
+      "developer": "Torus Games",
       "players": 1,
       "specialHardware": [],
       "isGuitarHero": false,
@@ -3652,7 +3652,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Jackie%20Chan%20Adventures%20-%20Legend%20of%20The%20Dark%20Hand%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Jackie%20Chan%20Adventures%20-%20Legend%20of%20the%20Dark%20Hand%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "gba:Jackie Chan Adventures - Legend of The Dark Hand:e4536036da",
       "r2Key": "roms/gba/gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
       "fingerprint": "c948cc3020c4b404"
@@ -3699,7 +3699,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Jackie%20Chan%20Stuntmaster%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Jackie%20Chan%20Stuntmaster%20(USA).png",
       "fallbackCoverSeed": "ps1:Jackie Chan Stuntmaster:SLUS-00684",
       "r2Key": "roms/ps1/ps1-jackie-chan-stuntmaster-a7d5a5.chd",
       "fingerprint": "bf2985417adbe045"
@@ -3746,7 +3746,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Killer%20Instinct%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Killer%20Instinct%20(USA).png",
       "fallbackCoverSeed": "snes:Killer Instinct:2400effe38",
       "r2Key": "roms/snes/snes-killer-instinct-2400ef.zip",
       "fingerprint": "ad21a1c1da5606c9"
@@ -3795,7 +3795,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Kirby%20Super%20Star%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Kirby%20Super%20Star%20(USA).png",
       "fallbackCoverSeed": "snes:Kirby Super Star:342e5e6614",
       "r2Key": "roms/snes/snes-kirby-super-star-342e5e.zip",
       "fingerprint": "d49c66d69db74041"
@@ -3842,7 +3842,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Kirby's%20Adventure%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Kirby's%20Adventure%20(USA).png",
       "fallbackCoverSeed": "nes:Kirby's Adventure:010f8f620b",
       "r2Key": "roms/nes/nes-kirby-s-adventure-010f8f.nes",
       "fingerprint": "160e21056ea89a5f"
@@ -3889,7 +3889,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/LEGO%20Star%20Wars%20-%20The%20Video%20Game%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/LEGO%20Star%20Wars%20-%20The%20Video%20Game%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa).png",
       "fallbackCoverSeed": "gba:LEGO Star Wars - The Video Game:f2856199c3",
       "r2Key": "roms/gba/gba-lego-star-wars-the-video-game-f28561.zip",
       "fingerprint": "c9979ac7912cea31"
@@ -3945,7 +3945,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Marvel%20vs.%20Capcom%20-%20Clash%20of%20Super%20Heroes%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Marvel%20vs.%20Capcom%20-%20Clash%20of%20Super%20Heroes%20(USA).png",
       "fallbackCoverSeed": "ps1:Marvel vs. Capcom - Clashofthe SuperHeroes:SLUS-01059",
       "r2Key": "roms/ps1/ps1-marvel-vs-capcom-clashofthe-superheroes-b7de93.chd",
       "fingerprint": "198315dc55d00bd7"
@@ -3992,7 +3992,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Medal%20of%20Honor%20-%20Underground%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Medal%20of%20Honor%20-%20Underground%20(USA).png",
       "fallbackCoverSeed": "ps1:Medal of Honor - Underground:01bbe8af75",
       "r2Key": "roms/ps1/ps1-medal-of-honor-underground-01bbe8.chd",
       "fingerprint": "b9165439837c9ff6"
@@ -4039,7 +4039,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Mega%20Man%20X%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20X%20(USA).png",
       "fallbackCoverSeed": "snes:Mega Man X:472d5a1504",
       "r2Key": "roms/snes/snes-mega-man-x-472d5a.zip",
       "fingerprint": "21032be659108ab8"
@@ -4086,7 +4086,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Metal%20Slug%20X%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Metal%20Slug%20X%20(USA).png",
       "fallbackCoverSeed": "ps1:Metal Slug X:SLUS-01212",
       "r2Key": "roms/ps1/ps1-metal-slug-x-337be8.chd",
       "fingerprint": "0f5f60d5510d11bf"
@@ -4111,8 +4111,8 @@
         "En"
       ],
       "releaseYear": 1996,
-      "genre": "Plataforma / Arcade",
-      "developer": "Sony Interactive Entertainment",
+      "genre": "Plataforma",
+      "developer": "Traveller's Tales",
       "players": 1,
       "specialHardware": [],
       "isGuitarHero": false,
@@ -4133,7 +4133,7 @@
       "normalizationFormat": "pbp",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/NPEF00203_EBOOT%20(Europe).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mickey's%20Wild%20Adventure%20(Europe).png",
       "fallbackCoverSeed": "ps1:Mickeys Wild Adventure:NPEF-00203",
       "r2Key": "roms/ps1/ps1-mickeys-wild-adventure-e1dc13.pbp",
       "fingerprint": "d8c0a21994685ab6"
@@ -4157,10 +4157,10 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 1992,
-      "genre": "Clássico Retrô",
-      "developer": "Nintendo",
-      "players": 1,
+      "releaseYear": 1995,
+      "genre": "Beat 'em up",
+      "developer": "Natsume",
+      "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -4180,7 +4180,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Mighty%20Morphin%20Power%20Rangers%20-%20The%20Movie%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mighty%20Morphin%20Power%20Rangers%20-%20The%20Movie%20(USA).png",
       "fallbackCoverSeed": "snes:Mighty Morphin Power Rangers - The Movie:5a00bf1592",
       "r2Key": "roms/snes/snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
       "fingerprint": "20fc0635844aa82b"
@@ -4227,7 +4227,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Monster%20Rancher%202%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Monster%20Rancher%202%20(USA).png",
       "fallbackCoverSeed": "ps1:Monster Rancher 2:eb8ce476f8",
       "r2Key": "roms/ps1/ps1-monster-rancher-2-eb8ce4.chd",
       "fingerprint": "03711065a88fc98f"
@@ -4274,7 +4274,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Mortal%20Kombat%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mortal%20Kombat%20(USA).png",
       "fallbackCoverSeed": "snes:Mortal Kombat:200900ebe4",
       "r2Key": "roms/snes/snes-mortal-kombat-200900.zip",
       "fingerprint": "bc2da875b96a9cbe"
@@ -4321,7 +4321,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Mortal%20Kombat%20II%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mortal%20Kombat%20II%20(USA).png",
       "fallbackCoverSeed": "snes:Mortal Kombat II:93e502dc5a",
       "r2Key": "roms/snes/snes-mortal-kombat-ii-93e502.zip",
       "fingerprint": "bbd766dd6d0a9165"
@@ -4377,7 +4377,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Mortal%20Kombat%20Trilogy%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mortal%20Kombat%20Trilogy%20(USA).png",
       "fallbackCoverSeed": "ps1:Mortal Kombat Trilogy:SLUS-00330",
       "r2Key": "roms/ps1/ps1-mortal-kombat-trilogy-5506b9.chd",
       "fingerprint": "5500b52956a6a24d"
@@ -4424,7 +4424,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Pepsiman%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Pepsiman%20(Japan).png",
       "fallbackCoverSeed": "ps1:Pepsiman:96ff64241d",
       "r2Key": "roms/ps1/ps1-pepsiman-96ff64.chd",
       "fingerprint": "7c562a3e73ae9f45"
@@ -4471,7 +4471,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Pokemon%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Pokemon%20(USA).png",
       "fallbackCoverSeed": "snes:Pokemon:27952e2675",
       "r2Key": "roms/snes/snes-pokemon-27952e.zip",
       "fingerprint": "060dc72312e0f7f3"
@@ -4521,7 +4521,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Pokemon%20-%20Emerald%20Version%20(USA%2C%20Europe).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Emerald%20Version%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "gba:Pokemon - Emerald Version:ba7072de1e",
       "r2Key": "roms/gba/gba-pokemon-emerald-version-ba7072.zip",
       "fingerprint": "24e9c7fa0cce2a6f"
@@ -4570,7 +4570,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Pokemon%20-%20FireRed%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20FireRed%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
       "fallbackCoverSeed": "gba:Pokemon - Fire Red Version:2d3d52b790",
       "r2Key": "roms/gba/gba-pokemon-fire-red-version-2d3d52.zip",
       "fingerprint": "e3630a0ffa05c54c"
@@ -4619,7 +4619,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Pokemon%20-%20LeafGreen%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20LeafGreen%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
       "fallbackCoverSeed": "gba:Pokemon - Leaf Green Version:709dbcf368",
       "r2Key": "roms/gba/gba-pokemon-leaf-green-version-709dbc.zip",
       "fingerprint": "3e4fb020c8bb258f"
@@ -4669,7 +4669,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
       "fallbackCoverSeed": "gba:Pokemon - Ruby Version:3edaa58df5",
       "r2Key": "roms/gba/gba-pokemon-ruby-version-3edaa5.zip",
       "fingerprint": "57cf9bc50ac55f9d"
@@ -4728,7 +4728,7 @@
           "remediation": "Selecionada automaticamente a ROM primária \"Pokemon - Sapphire Version (U) (V1.1).gba\"."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Pokemon%20-%20Sapphire%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Sapphire%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
       "fallbackCoverSeed": "gba:Pokemon - Sapphire Version:65b5464e8e",
       "r2Key": "roms/gba/gba-pokemon-sapphire-version-65b546.zip",
       "fingerprint": "5a29a6159b81eddc"
@@ -4786,7 +4786,7 @@
           "remediation": "Compatível diretamente via mGBA com suporte a SRAM."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Goomba%20V2.2%20-%20Pokemon%20Black%20-%20Special%20Palace%20Edition%201%20by%20MB%20Hacks%20(Red%20Hack)%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Goomba%20V2.2%20-%20Pokemon%20Black%20-%20Special%20Palace%20Edition%201%20by%20MB%20Hacks%20(Red%20Hack)%20(USA).png",
       "fallbackCoverSeed": "gba:Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2:411ea5f061",
       "r2Key": "roms/gba/gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
       "fingerprint": "2c656c2b6713c387"
@@ -4845,7 +4845,7 @@
           "remediation": "Aplique o patch .ips sobre Pokemon Ruby (U) v1.0 para gerar o arquivo .gba executável."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Pok%C2%82mon%20Jupiter%20Version%206.ips%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pok%C2%82mon%20Jupiter%20Version%206.ips%20(USA).png",
       "fallbackCoverSeed": "gba:Pokemon Jupiter - 6.04 (Ruby Hack):d1953d72dc",
       "r2Key": "roms/gba/gba-pokemon-jupiter-6-04-ruby-hack-d1953d.zip",
       "fingerprint": "10d7912f0e118dd4"
@@ -4911,7 +4911,7 @@
           "remediation": "Compatível diretamente via mGBA com suporte a SRAM."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Goomba%20V2.2%20-%20Pokemon%20White%20Version%20by%20MB%20Hacks%20(Blue%20Hack)%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Goomba%20V2.2%20-%20Pokemon%20White%20Version%20by%20MB%20Hacks%20(Blue%20Hack)%20(USA).png",
       "fallbackCoverSeed": "gba:Pokemon White Version by MB Hacks (Blue Hack) GoombaV2.2:974e8c318f",
       "r2Key": "roms/gba/gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
       "fingerprint": "463438f1e7ca2642"
@@ -4969,7 +4969,7 @@
           "remediation": "Bloqueado automaticamente para proteger o usuário; substitua por uma ROM .gba limpa."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Setup%2010024.exe%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Setup%2010024.exe%20(USA).png",
       "fallbackCoverSeed": "gba:Pokemon-Ultra-Violet:7cdc7b7c75",
       "r2Key": "roms/gba/gba-pokemon-ultra-violet-7cdc7b.zip",
       "fingerprint": "2f3bbca596727993"
@@ -5016,7 +5016,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time%20(USA)%20(En%2CFr%2CEs).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time%20(USA)%20(En%2CFr%2CEs).png",
       "fallbackCoverSeed": "gba:Prince of Persia - The Sands of Time:949a3dfa81",
       "r2Key": "roms/gba/gba-prince-of-persia-the-sands-of-time-949a3d.zip",
       "fingerprint": "a81ca707bb514e37"
@@ -5072,7 +5072,7 @@
           "remediation": "Pipeline utiliza magic bytes em vez da extensão para extração sem falhas."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Resident%20Evil%202%20(USA)%20(Disc%201).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%202%20(Europe)%20(Disc%201).png",
       "fallbackCoverSeed": "ps1:Resident Evil 2:SLES-00972",
       "r2Key": "roms/ps1/ps1-resident-evil-2-e2a529.chd",
       "fingerprint": "59f134b75970538e"
@@ -5119,7 +5119,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Resident%20Evil%203%20-%20Nemesis%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%203%20-%20Nemesis%20(USA).png",
       "fallbackCoverSeed": "ps1:Resident Evil 3 - Nemesis:SLUS-00923",
       "r2Key": "roms/ps1/ps1-resident-evil-3-nemesis-e22c26.chd",
       "fingerprint": "0352f54ea91cc833"
@@ -5166,7 +5166,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Shin%20Megami%20Tensei%20-%20Persona%204%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shin%20Megami%20Tensei%20-%20Persona%204%20(USA).png",
       "fallbackCoverSeed": "ps2:Shin Megami Tensei - Persona 4 (Demo):51ec6618a2",
       "r2Key": "roms/ps2/ps2-shin-megami-tensei-persona-4-demo-51ec66.iso",
       "fingerprint": "dac65b6e3937b152"
@@ -5213,7 +5213,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Sim%20Theme%20Park%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Sim%20Theme%20Park%20(USA).png",
       "fallbackCoverSeed": "ps1:Sim Theme Park:8224dc8eb3",
       "r2Key": "roms/ps1/ps1-sim-theme-park-8224dc.chd",
       "fingerprint": "d10525a58cd2531b"
@@ -5260,7 +5260,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/SimCity%202000%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/SimCity%202000%20(USA).png",
       "fallbackCoverSeed": "ps1:SimCity 2000:1866a99d59",
       "r2Key": "roms/ps1/ps1-simcity-2000-1866a9.chd",
       "fingerprint": "72620b52ef95149b"
@@ -5284,10 +5284,10 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 1996,
-      "genre": "Clássico Retrô",
-      "developer": "Sony Interactive Entertainment",
-      "players": 1,
+      "releaseYear": 1999,
+      "genre": "Shoot 'em up / Arcade",
+      "developer": "Z-Axis / Activision",
+      "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -5307,7 +5307,7 @@
       "normalizationFormat": "pbp",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Space%20Invaders%20_SLUS00928_EBOOT%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Space%20Invaders%20(USA).png",
       "fallbackCoverSeed": "ps1:Space Invaders:SLUS-00928",
       "r2Key": "roms/ps1/ps1-space-invaders-641184.pbp",
       "fingerprint": "1be7518a9e8d3b4c"
@@ -5354,7 +5354,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Street%20Fighter%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Street%20Fighter%203%20(USA).png",
       "fallbackCoverSeed": "nes:Street Fighter 3:79a1cbb897",
       "r2Key": "roms/nes/nes-street-fighter-3-79a1cb.zip",
       "fingerprint": "4a5062854f41be9f"
@@ -5401,7 +5401,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Street%20Fighter%20II%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Street%20Fighter%20II%20(USA).png",
       "fallbackCoverSeed": "snes:Street Fighter II - The World Warrior:571c882d73",
       "r2Key": "roms/snes/snes-street-fighter-ii-the-world-warrior-571c88.zip",
       "fingerprint": "9f2a7db0fb6c41f0"
@@ -5448,7 +5448,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Street%20Fighter%20II%20Turbo%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Street%20Fighter%20II%20Turbo%20(USA).png",
       "fallbackCoverSeed": "snes:Street Fighter II Turbo:681db3b8ca",
       "r2Key": "roms/snes/snes-street-fighter-ii-turbo-681db3.zip",
       "fingerprint": "481825132755d5fe"
@@ -5495,7 +5495,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Sunset%20Riders%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Sunset%20Riders%20(USA).png",
       "fallbackCoverSeed": "snes:Sunset Riders:123e5e98cf",
       "r2Key": "roms/snes/snes-sunset-riders-123e5e.zip",
       "fingerprint": "937137d480d880c0"
@@ -5542,7 +5542,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Super%20Bomberman%203%20(Europe).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Bomberman%203%20(Europe).png",
       "fallbackCoverSeed": "snes:Super Bomberman 3:8b7ea5db9c",
       "r2Key": "roms/snes/snes-super-bomberman-3-8b7ea5.zip",
       "fingerprint": "f706f606f6a0bd89"
@@ -5589,7 +5589,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Super%20Bomberman%204%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Bomberman%204%20(Japan).png",
       "fallbackCoverSeed": "snes:Super Bomberman 4:8d4527b540",
       "r2Key": "roms/snes/snes-super-bomberman-4-8d4527.zip",
       "fingerprint": "dd594a52fb1da54f"
@@ -5636,7 +5636,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Super%20Bomberman%205%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Bomberman%205%20(Japan).png",
       "fallbackCoverSeed": "snes:Super Bomberman 5:988880c02c",
       "r2Key": "roms/snes/snes-super-bomberman-5-988880.zip",
       "fingerprint": "6e67712504cbf5e1"
@@ -5683,7 +5683,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA%2C%20Australia).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA%2C%20Australia).png",
       "fallbackCoverSeed": "gba:Super Mario Advance 2 - Super Mario World:d0bb55f5cb",
       "r2Key": "roms/gba/gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
       "fingerprint": "fc65e52a478548d9"
@@ -5730,7 +5730,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Super%20Mario%20Advance%203%20-%20Yoshi's%20Island%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Mario%20Advance%203%20-%20Yoshi's%20Island%20(USA).png",
       "fallbackCoverSeed": "gba:Super Mario Advance 3 - Yoshi's Island:11d6c26847",
       "r2Key": "roms/gba/gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
       "fingerprint": "a6a8c83f9157fbdb"
@@ -5779,7 +5779,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Super%20Mario%20Advance%204%20-%20Super%20Mario%20Bros.%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Mario%20Advance%204%20-%20Super%20Mario%20Bros.%203%20(USA).png",
       "fallbackCoverSeed": "gba:Super Mario Advance 4 - Super Mario Bros. 3:37745650ad",
       "r2Key": "roms/gba/gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
       "fingerprint": "5c764c16d496205a"
@@ -5826,7 +5826,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Super%20Mario%20All-Stars%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20All-Stars%20(USA).png",
       "fallbackCoverSeed": "snes:Super Mario All-Stars:80ef354d59",
       "r2Key": "roms/snes/snes-super-mario-all-stars-80ef35.zip",
       "fingerprint": "4e3a8b51514df6ee"
@@ -5873,7 +5873,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Super%20Mario%20Bros.%20(World).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%20(World).png",
       "fallbackCoverSeed": "nes:Super Mario Bros:607d9dc4d0",
       "r2Key": "roms/nes/nes-super-mario-bros-607d9d.zip",
       "fingerprint": "fa39a950cb865509"
@@ -5920,7 +5920,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Super%20Mario%20Bros.%202%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%202%20(USA).png",
       "fallbackCoverSeed": "nes:Super Mario Bros 2:4a7f94261f",
       "r2Key": "roms/nes/nes-super-mario-bros-2-4a7f94.zip",
       "fingerprint": "0ce339a090b7ff92"
@@ -5967,7 +5967,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Super%20Mario%20Bros.%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%203%20(USA).png",
       "fallbackCoverSeed": "nes:Super Mario Bros 3:024dd4bb9e",
       "r2Key": "roms/nes/nes-super-mario-bros-3-024dd4.zip",
       "fingerprint": "d66497f6285c13f8"
@@ -6016,7 +6016,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Super%20Mario%20Kart%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Kart%20(USA).png",
       "fallbackCoverSeed": "snes:Super Mario Kart:406855be81",
       "r2Key": "roms/snes/snes-super-mario-kart-406855.zip",
       "fingerprint": "8fbb86effa876a57"
@@ -6040,7 +6040,7 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 1990,
+      "releaseYear": 1985,
       "genre": "Plataforma",
       "developer": "Nintendo EAD",
       "players": 2,
@@ -6072,7 +6072,7 @@
           "remediation": "Selecionada automaticamente a ROM primária \"Super Mario World.nes\"."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Super%20Mario%20World%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%20(World).png",
       "fallbackCoverSeed": "nes:Super Mario World:9a72931beb",
       "r2Key": "roms/nes/nes-super-mario-world-9a7293.zip",
       "fingerprint": "7b1bf4e3da2647c2"
@@ -6119,7 +6119,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Super%20Mario%20World%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20World%20(USA).png",
       "fallbackCoverSeed": "snes:Super Mario World:510094cc81",
       "r2Key": "roms/snes/snes-super-mario-world-510094.zip",
       "fingerprint": "d0ee41b08681b108"
@@ -6168,7 +6168,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Super%20Mario%20World%202%20-%20Yoshi's%20Island%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20World%202%20-%20Yoshi's%20Island%20(USA).png",
       "fallbackCoverSeed": "snes:Super Mario World 2 - Yoshi's Island:4bbb40f8ac",
       "r2Key": "roms/snes/snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
       "fingerprint": "6c82ccdf96557001"
@@ -6215,7 +6215,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Super%20Metroid%20(Japan%2C%20USA)%20(En%2CJa).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Metroid%20(Japan%2C%20USA)%20(En%2CJa).png",
       "fallbackCoverSeed": "snes:Super Metroid:e78e9388d9",
       "r2Key": "roms/snes/snes-super-metroid-e78e93.zip",
       "fingerprint": "dda1a47c8cd6aee1"
@@ -6262,7 +6262,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Syphon%20Filter%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Syphon%20Filter%20(USA).png",
       "fallbackCoverSeed": "ps1:Syphon Filter:ead690f1bd",
       "r2Key": "roms/ps1/ps1-syphon-filter-ead690.chd",
       "fingerprint": "9bd900f0491b6b2b"
@@ -6286,10 +6286,10 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 2003,
-      "genre": "Clássico Retrô",
-      "developer": "Nintendo",
-      "players": 1,
+      "releaseYear": 2006,
+      "genre": "Beat 'em up",
+      "developer": "Konami",
+      "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -6309,7 +6309,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20Double%20Pack%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20Double%20Pack%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
       "fallbackCoverSeed": "gba:Teenage Mutant Ninja Turtles Double Pack:8c85729a51",
       "r2Key": "roms/gba/gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
       "fingerprint": "a1d3769e8f788876"
@@ -6356,7 +6356,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20IV%20-%20Turtles%20in%20Time%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20IV%20-%20Turtles%20in%20Time%20(USA).png",
       "fallbackCoverSeed": "snes:Teenage Mutant Ninja Turtles IV - Turtles in Time:adf8227ec8",
       "r2Key": "roms/snes/snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
       "fingerprint": "fe6791bf71daeffc"
@@ -6412,7 +6412,7 @@
           "remediation": "Recomendado normalizar via chdman/FFmpeg para imagem .chd unificada."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Tekken%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tekken%203%20(USA).png",
       "fallbackCoverSeed": "ps1:Tekken 3:SCES-01237",
       "r2Key": "roms/ps1/ps1-tekken-3-b8a4ff.chd",
       "fingerprint": "16666a7e66a0d6ad"
@@ -6459,7 +6459,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Tetris%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Tetris%20(USA).png",
       "fallbackCoverSeed": "nes:Tetris:571eb5c6a8",
       "r2Key": "roms/nes/nes-tetris-571eb5.zip",
       "fingerprint": "dc67329a85f4cdac"
@@ -6506,7 +6506,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20(USA).png",
       "fallbackCoverSeed": "snes:The Legend of Zelda - A Link to the Past:65f47d536a",
       "r2Key": "roms/snes/snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
       "fingerprint": "c272f1f09f56fe9b"
@@ -6553,7 +6553,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Game_Boy_Advance/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20(USA).png",
       "fallbackCoverSeed": "gba:The Legend of Zelda - The Minish Cap:a819b38672",
       "r2Key": "roms/gba/gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
       "fingerprint": "d9301b3d4784b7bb"
@@ -6600,7 +6600,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Lion%20King%2C%20The%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Lion%20King%2C%20The%20(USA).png",
       "fallbackCoverSeed": "snes:The Lion King:e16dfa0450",
       "r2Key": "roms/snes/snes-the-lion-king-e16dfa.zip",
       "fingerprint": "205b7de6bc2ca2f5"
@@ -6647,7 +6647,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%202%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%202%20(USA).png",
       "fallbackCoverSeed": "ps1:Tony Hawk's Pro Skater 2:43712315b8",
       "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-2-437123.chd",
       "fingerprint": "c264b70b75b7ad2b"
@@ -6694,7 +6694,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%203%20(USA).png",
       "fallbackCoverSeed": "ps2:Tony Hawk's Pro Skater 3:0f7b177b9e",
       "r2Key": "roms/ps2/ps2-tony-hawk-s-pro-skater-3-0f7b17.iso",
       "fingerprint": "be268b28c4bdc516"
@@ -6741,7 +6741,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%204%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%204%20(USA).png",
       "fallbackCoverSeed": "ps1:Tony Hawk's Pro Skater 4:e4980c0f35",
       "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-4-e4980c.chd",
       "fingerprint": "7b0f2ae3bac807bb"
@@ -6767,7 +6767,7 @@
       ],
       "releaseYear": 2002,
       "genre": "Esporte / Skate",
-      "developer": "Vicarious Visions / Neversoft",
+      "developer": "Neversoft",
       "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
@@ -6788,7 +6788,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%204%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%204%20(USA)%20(v2.01).png",
       "fallbackCoverSeed": "ps2:Tony Hawk's Pro Skater 4:ad236f7957",
       "r2Key": "roms/ps2/ps2-tony-hawk-s-pro-skater-4-ad236f.iso",
       "fingerprint": "bd448ef83a969f14"
@@ -6835,7 +6835,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Tony%20Hawk's%20Project%208%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tony%20Hawk's%20Project%208%20(USA).png",
       "fallbackCoverSeed": "ps2:Tony Hawk's Project 8:1a1854a94e",
       "r2Key": "roms/ps2/ps2-tony-hawk-s-project-8-1a1854.iso",
       "fingerprint": "3b7a4731270b362e"
@@ -6882,7 +6882,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Tony%20Hawk's%20Underground%202%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tony%20Hawk's%20Underground%202%20(USA).png",
       "fallbackCoverSeed": "ps2:Tony Hawk's Underground 2:f982549664",
       "r2Key": "roms/ps2/ps2-tony-hawk-s-underground-2-f98254.iso",
       "fingerprint": "54ee301d6d349cab"
@@ -6929,7 +6929,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Top%20Gear%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Top%20Gear%20(USA).png",
       "fallbackCoverSeed": "snes:Top Gear:3b045666cb",
       "r2Key": "roms/snes/snes-top-gear-3b0456.zip",
       "fingerprint": "89a706ab06e69d98"
@@ -6976,7 +6976,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Super_Nintendo_Entertainment_System/Named_Boxarts/Ultimate%20Mortal%20Kombat%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Ultimate%20Mortal%20Kombat%203%20(USA).png",
       "fallbackCoverSeed": "snes:Ultimate Mortal Kombat 3:2c479f5b82",
       "r2Key": "roms/snes/snes-ultimate-mortal-kombat-3-2c479f.zip",
       "fingerprint": "3b2ab40d335aa607"
@@ -7023,7 +7023,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Vigilante%208%20-%202nd%20Offense%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Vigilante%208%20-%202nd%20Offense%20(USA).png",
       "fallbackCoverSeed": "ps1:Vigilante 8 - 2nd Offense:a15ccd0cbd",
       "r2Key": "roms/ps1/ps1-vigilante-8-2nd-offense-a15ccd.chd",
       "fingerprint": "e4c48098268a3fb5"
@@ -7072,7 +7072,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Vs.%20Super%20Mario%20Bros.%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Vs.%20Super%20Mario%20Bros.%20(1986)(Nintendo)(VS%20UniSystem).png",
       "fallbackCoverSeed": "nes:VS Super Mario Bros:ff349dfb69",
       "r2Key": "roms/nes/nes-vs-super-mario-bros-ff349d.zip",
       "fingerprint": "6251a06800398a45"
@@ -7096,10 +7096,10 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 1996,
-      "genre": "Corrida",
-      "developer": "Sony Interactive Entertainment",
-      "players": 1,
+      "releaseYear": 1999,
+      "genre": "Corrida Futurista",
+      "developer": "Psygnosis",
+      "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -7119,7 +7119,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/WipEout%203%20_WipEout%203%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Wipeout%203%20(USA).png",
       "fallbackCoverSeed": "ps1:WipEout 3:60eb84d393",
       "r2Key": "roms/ps1/ps1-wipeout-3-60eb84.chd",
       "fingerprint": "cb72b3736bca4cef"
@@ -7143,10 +7143,10 @@
       "languages": [
         "Ja"
       ],
-      "releaseYear": 1996,
-      "genre": "Esporte",
-      "developer": "Sony Interactive Entertainment",
-      "players": 1,
+      "releaseYear": 2002,
+      "genre": "Esporte / Futebol",
+      "developer": "Konami KCET",
+      "players": 4,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -7166,7 +7166,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/World%20Soccer%20Winning%20Eleven%202002%20_World%20Soccer%20Winning%20Eleven%202002%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/World%20Soccer%20Winning%20Eleven%202002%20(Japan).png",
       "fallbackCoverSeed": "ps1:World Soccer Winning Eleven 2002:826f3c4bd8",
       "r2Key": "roms/ps1/ps1-world-soccer-winning-eleven-2002-826f3c.chd",
       "fingerprint": "964faaa172684db4"
@@ -7214,7 +7214,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/World%20Soccer%20Winning%20Eleven%202010%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/World%20Soccer%20Winning%20Eleven%202010%20(Japan).png",
       "fallbackCoverSeed": "ps2:World Soccer Winning Eleven 2010:2200644e29",
       "r2Key": "roms/ps2/ps2-world-soccer-winning-eleven-2010-220064.iso",
       "fingerprint": "fcb78e262591b7b9"
@@ -7239,10 +7239,10 @@
         "En",
         "Es"
       ],
-      "releaseYear": 2002,
-      "genre": "Esporte",
-      "developer": "Sony Interactive Entertainment",
-      "players": 1,
+      "releaseYear": 2004,
+      "genre": "Esporte / Futebol",
+      "developer": "Konami KCET",
+      "players": 4,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -7262,7 +7262,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/World%20Soccer%20Winning%20Eleven%207%20-%20International%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/World%20Soccer%20Winning%20Eleven%207%20-%20International%20(USA)%20(En%2CEs).png",
       "fallbackCoverSeed": "ps2:World Soccer Winning Eleven 7 - International:b7858c8ac3",
       "r2Key": "roms/ps2/ps2-world-soccer-winning-eleven-7-international-b7858c.iso",
       "fingerprint": "74fe3d68bc4654aa"
@@ -7286,10 +7286,10 @@
       "languages": [
         "En"
       ],
-      "releaseYear": 2002,
-      "genre": "RPG / Estratégia",
-      "developer": "Sony Interactive Entertainment",
-      "players": 1,
+      "releaseYear": 2003,
+      "genre": "Card Battle / Estratégia",
+      "developer": "Konami",
+      "players": 2,
       "specialHardware": [],
       "isGuitarHero": false,
       "isMultiDisc": false,
@@ -7309,7 +7309,7 @@
       "normalizationFormat": "iso",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation_2/Named_Boxarts/Yu-Gi-Oh!%20The%20Duelists%20of%20the%20Roses%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Yu-Gi-Oh!%20The%20Duelists%20of%20the%20Roses%20(USA).png",
       "fallbackCoverSeed": "ps2:Yu-Gi-Oh The Duelists of the Roses:0143bd0ffc",
       "r2Key": "roms/ps2/ps2-yu-gi-oh-the-duelists-of-the-roses-0143bd.iso",
       "fingerprint": "a0740fda696cb381"
@@ -7365,7 +7365,7 @@
           "remediation": "Inspecionado pelo cabeçalho binário real (7z) e título sanitizado."
         }
       ],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(USA).png",
       "fallbackCoverSeed": "ps1:Yu-Gi-Oh! Forbidden Memories:6273f337b6",
       "r2Key": "roms/ps1/ps1-yu-gi-oh-forbidden-memories-6273f3.chd",
       "fingerprint": "fc70f4344dd30f0f"
@@ -7412,7 +7412,7 @@
       "normalizationFormat": "chd",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Sony_-_PlayStation/Named_Boxarts/Yu-Gi-Oh!%20Monster%20Capsule%20Breed%20_%20Battle%20(Japan).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Yu-Gi-Oh!%20Monster%20Capsule%20Breed%20_%20Battle%20(Japan).png",
       "fallbackCoverSeed": "ps1:Yu-Gi-Oh! Monster Capsule Breed & Battle:26481050cd",
       "r2Key": "roms/ps1/ps1-yu-gi-oh-monster-capsule-breed-battle-264810.chd",
       "fingerprint": "4883538dc70965e9"
@@ -7459,7 +7459,7 @@
       "normalizationFormat": "direct",
       "quarantineReason": null,
       "anomalies": [],
-      "coverUrl": "https://thumbnails.libretro.com/Nintendo_-_Nintendo_Entertainment_System/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20(USA).png",
+      "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20(USA).png",
       "fallbackCoverSeed": "nes:Zelda - The Legend of Zelda:3a3fddee2f",
       "r2Key": "roms/nes/nes-zelda-the-legend-of-zelda-3a3fdd.zip",
       "fingerprint": "7a4b737841e02f2e"

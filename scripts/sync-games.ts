@@ -4,7 +4,10 @@ import { promisify } from "node:util";
 import path from "node:path";
 import { CONSOLE_REGISTRY } from "../src/lib/consoles/registry";
 import { runLibrarySyncPipeline } from "../src/lib/scanner/pipeline";
-import { normalizeEntryForStreaming } from "../src/lib/scanner/normalizer";
+import {
+  generateMultiDiscM3uPlaylist,
+  normalizeEntryForStreaming,
+} from "../src/lib/scanner/normalizer";
 import {
   createR2S3Client,
   getR2ConfigFromEnv,
@@ -138,6 +141,24 @@ async function main(): Promise<void> {
           .relative(workspaceRoot, norm.outputFilePath)
           .split(path.sep)
           .join("/");
+      }
+      if (game.isMultiDisc && game.discs.length > 1) {
+        const discFiles: string[] = [];
+        for (const d of game.discs) {
+          const dNorm = await normalizeEntryForStreaming(
+            workspaceRoot,
+            game,
+            d.discNumber
+          );
+          discFiles.push(path.basename(dNorm.outputFilePath));
+        }
+        const m3uOutDir = path.join(
+          workspaceRoot,
+          ".normalized-media",
+          game.consoleId,
+          game.slug
+        );
+        await generateMultiDiscM3uPlaylist(m3uOutDir, game.slug, discFiles);
       }
     }
     await writeFile(

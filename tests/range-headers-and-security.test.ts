@@ -9,7 +9,13 @@ import {
 } from "@/lib/storage/range-stream";
 import { GET as getHealth } from "@/app/api/health/route";
 import { GET as getRomStream } from "@/app/api/rom/[id]/route";
+import { GET as getRomStreamWithFilename } from "@/app/api/rom/[id]/[filename]/route";
 import { getLibraryCatalog } from "@/lib/catalog/load-catalog";
+import {
+  buildRomStreamUrl,
+  resolveExpectedStreamFileName,
+} from "@/lib/emulation/stream-url";
+import { VIRTUAL_CONTROL_TO_EJS_INDEX } from "@/lib/emulation/libretro-adapter";
 import {
   parseIso9660VolumeFromBlockZero,
   SharedDiscBlockCache,
@@ -17,6 +23,10 @@ import {
 import { decodeEcmFileStreaming } from "@/lib/scanner/unecm";
 import { SaveUploadSchema } from "@/lib/db/validation";
 import { checkRateLimit } from "@/lib/db/rate-limit";
+import {
+  compressSavePayload,
+  decompressSavePayload,
+} from "@/lib/saves/indexeddb-store";
 
 describe("Cross-Origin Isolation (COOP/COEP) & Cloudflare R2 CORS Contracts", () => {
   it("configures COOP same-origin and COEP credentialless in next.config.ts and vercel.json", async () => {
@@ -125,6 +135,55 @@ describe("RFC 9110 HTTP 206 Partial Content Streaming Server", () => {
       { params: Promise.resolve({ id: quarantined.id }) }
     );
     expect(blockedRes.status).toBe(403);
+
+    // 4. Extension-preserving stream URLs & dynamic .m3u playlist generation
+    expect(resolveExpectedStreamFileName(playableGame)).toMatch(/\.nes$/);
+    const pbpEntry = catalog.games.find(
+      (g) => g.consoleId === "ps1" && g.normalizationFormat === "pbp" && g.containerFormat === "rar4"
+    )!;
+    expect(resolveExpectedStreamFileName(pbpEntry)).toMatch(/\.pbp$/);
+    expect(buildRomStreamUrl(playableGame)).toMatch(/\/api\/rom\/[^/]+\/[^/]+\.nes$/);
+
+    const fileApiRes = await getRomStreamWithFilename(
+      new Request(`http://localhost:3000${buildRomStreamUrl(playableGame)}`, {
+        headers: { Range: "bytes=0-3" },
+      }),
+      {
+        params: Promise.resolve({
+          id: playableGame.id,
+          filename: resolveExpectedStreamFileName(playableGame),
+        }),
+      }
+    );
+    expect(fileApiRes.status).toBe(206);
+
+    const multiDiscEntry = catalog.games.find((g) => g.isMultiDisc)!;
+    const m3uRes = await getRomStreamWithFilename(
+      new Request(
+        `http://localhost:3000/api/rom/${multiDiscEntry.id}/${multiDiscEntry.slug}.m3u?m3u=1`
+      ),
+      {
+        params: Promise.resolve({
+          id: multiDiscEntry.id,
+          filename: `${multiDiscEntry.slug}.m3u`,
+        }),
+      }
+    );
+    expect(m3uRes.status).toBe(200);
+    expect(await m3uRes.text()).toContain(`/api/rom/${multiDiscEntry.id}/`);
+
+    // 5. DualShock smooth analog axis indices (16..23) & serverless 7zip-bin isolation
+    expect(VIRTUAL_CONTROL_TO_EJS_INDEX.ls_right).toBe(16);
+    expect(VIRTUAL_CONTROL_TO_EJS_INDEX.ls_up).toBe(19);
+    expect(VIRTUAL_CONTROL_TO_EJS_INDEX.rs_right).toBe(20);
+    expect(VIRTUAL_CONTROL_TO_EJS_INDEX.rs_up).toBe(23);
+
+    const romRouteSource = await readFile(
+      path.join(process.cwd(), "src/app/api/rom/[id]/route.ts"),
+      "utf8"
+    );
+    expect(romRouteSource).not.toMatch(/^import\s+.*7zip-bin/m);
+    expect(romRouteSource).not.toMatch(/^import\s+.*normalizer/m);
   });
 });
 
@@ -222,5 +281,24 @@ describe("Cloud Sync Zod Validation & API Rate Limiting", () => {
     const blocked = checkRateLimit(key, 2, 0.01);
     expect(blocked.allowed).toBe(false);
     expect(blocked.retryAfterSeconds).toBeGreaterThanOrEqual(1);
+  });
+
+  it("compresses and decompresses 1 MiB high-entropy Save States without WHATWG stream backpressure deadlock", async () => {
+    const bigState = new Uint8Array(1024 * 1024);
+    for (let i = 0; i < bigState.byteLength; i++) {
+      bigState[i] = (Math.imul(i, 2654435761) >>> 16) & 0xff;
+    }
+    const { encoded, compressed } = await compressSavePayload(bigState);
+    expect(compressed).toBe(true);
+    expect(encoded.startsWith("gz:")).toBe(true);
+
+    const roundtrip = await decompressSavePayload(encoded);
+    expect(roundtrip.byteLength).toBe(bigState.byteLength);
+    expect(Array.from(roundtrip.subarray(0, 16))).toEqual(
+      Array.from(bigState.subarray(0, 16))
+    );
+    expect(Array.from(roundtrip.subarray(-16))).toEqual(
+      Array.from(bigState.subarray(-16))
+    );
   });
 });

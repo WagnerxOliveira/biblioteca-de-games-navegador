@@ -37,10 +37,12 @@ import {
 } from "@/lib/emulation/adapter";
 import { createEmbeddedTestNesRom } from "@/lib/emulation/libretro-adapter";
 import { probeHardwareCapabilities } from "@/lib/emulation/hardware-probe";
+import { buildRomStreamUrl } from "@/lib/emulation/stream-url";
 import { buildDefaultControllerProfile } from "@/lib/input/keybindings";
 import {
   decompressSavePayload,
   getCustomBiosBlobUrl,
+  getLatestSramBytesForGame,
   listSaveSlotsForGame,
   loadControllerProfile,
   recordPlaySession,
@@ -53,13 +55,26 @@ interface TheatrePlayerProps {
   entry: CatalogEntry;
 }
 
+function isInteractiveInputTarget(target: EventTarget | null): boolean {
+  if (!(target instanceof HTMLElement)) return false;
+  const tag = target.tagName;
+  return (
+    tag === "INPUT" ||
+    tag === "SELECT" ||
+    tag === "TEXTAREA" ||
+    target.isContentEditable
+  );
+}
+
 export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement {
   const profile = CONSOLE_REGISTRY[entry.consoleId];
   const stageRef = useRef<HTMLDivElement | null>(null);
   const mountRef = useRef<HTMLDivElement | null>(null);
   const adapterRef = useRef<EmulatorEngineAdapter | null>(null);
   const startTimestampRef = useRef<number>(0);
-  const customBlobUrlsRef = useRef<string[]>([]);
+  const biosBlobUrlsRef = useRef<string[]>([]);
+  const activeUserBlobUrlRef = useRef<string | null>(null);
+  const customFileNameRef = useRef<string | null>(null);
 
   const [hardware, setHardware] = useState<HardwareCapabilities | null>(null);
   const [shader, setShader] = useState<VideoShaderPreset>("clean");
@@ -73,8 +88,11 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const [streamError, setStreamError] = useState<string | null>(null);
   const [preparingLocalIso, setPreparingLocalIso] = useState(false);
-  const [activeStreamUrl, setActiveStreamUrl] = useState<string>(
-    `/api/rom/${encodeURIComponent(entry.id)}`
+  const [activeStreamUrl, setActiveStreamUrl] = useState<string>(() =>
+    buildRomStreamUrl(entry, {
+      m3uPlaylist:
+        entry.consoleId === "ps1" && entry.isMultiDisc && entry.discs.length > 1,
+    })
   );
   const [overrideConsoleForDemo, setOverrideConsoleForDemo] = useState<boolean>(false);
 
@@ -82,6 +100,7 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     useState<ControllerBindingProfile>(() =>
       buildDefaultControllerProfile(entry.consoleId, entry.isGuitarHero)
     );
+  const controllerProfileRef = useRef<ControllerBindingProfile>(controllerProfile);
 
   const [telemetry, setTelemetry] = useState<EmulatorTelemetrySnapshot>({
     engineKind: profile.engine,
@@ -104,6 +123,28 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     }, 3200);
   }, []);
 
+  const persistSramBytes = useCallback(
+    async (sramBytes: Uint8Array | null) => {
+      if (!sramBytes || sramBytes.byteLength === 0) return;
+      const kind =
+        entry.consoleId === "gba"
+          ? "flash128k"
+          : entry.consoleId === "ps1" || entry.consoleId === "ps2"
+            ? "memcard"
+            : "sram";
+      await saveSlotToIndexedDb({
+        gameId: entry.id,
+        consoleId: entry.consoleId,
+        slotIndex: 0,
+        kind,
+        label: "Auto-Save SRAM / Memory Card",
+        bytes: sramBytes,
+      });
+      setSaveSlots(await listSaveSlotsForGame(entry.id));
+    },
+    [entry.consoleId, entry.id]
+  );
+
   // Load hardware telemetry, touch defaults & saved slots
   useEffect(() => {
     void probeHardwareCapabilities().then((hw) => {
@@ -122,6 +163,22 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     });
   }, [entry.id, entry.consoleId, entry.isGuitarHero]);
 
+  // Keep live adapter synchronized when user remaps keys or switches Guitar Hero preset
+  useEffect(() => {
+    controllerProfileRef.current = controllerProfile;
+    adapterRef.current?.setControllerProfile(controllerProfile);
+  }, [controllerProfile]);
+
+  // Cleanup any user-selected local/demo blob URL only on final unmount
+  useEffect(() => {
+    return () => {
+      if (activeUserBlobUrlRef.current) {
+        URL.revokeObjectURL(activeUserBlobUrlRef.current);
+        activeUserBlobUrlRef.current = null;
+      }
+    };
+  }, []);
+
   // Boot polymorphic EmulatorEngineAdapter (`LibretroWasmAdapter` or `PS2WasmAdapter`)
   const bootAdapter = useCallback(
     async (streamUrl: string, demoNesMode = false) => {
@@ -138,44 +195,54 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
       const adapter = await createEmulatorAdapter(targetConsole);
       adapterRef.current = adapter;
 
-      const bios = await getCustomBiosBlobUrl(targetConsole);
-      if (bios) {
-        customBlobUrlsRef.current.push(bios.blobUrl);
-      }
+      const [bios, initialSramBytes, hw] = await Promise.all([
+        getCustomBiosBlobUrl(targetConsole),
+        demoNesMode ? Promise.resolve(null) : getLatestSramBytesForGame(entry.id),
+        hardware ? Promise.resolve(hardware) : probeHardwareCapabilities(),
+      ]);
 
-      const hw = hardware ?? (await probeHardwareCapabilities());
+      if (bios) {
+        biosBlobUrlsRef.current.push(bios.blobUrl);
+      }
 
       await adapter.mount(container, {
         entry,
         romStreamUrl: streamUrl,
+        customFileName: customFileNameRef.current,
         shader,
         biosBlobUrl: bios?.blobUrl ?? null,
+        initialSramBytes,
+        controllerProfile: controllerProfileRef.current,
         hardware: hw,
         onReady: () => {
-          notify(`${entry.title} iniciado via ${adapter.coreName}!`);
+          if (!demoNesMode) {
+            startTimestampRef.current = Date.now();
+            void recordPlaySession(
+              {
+                gameId: entry.id,
+                slug: entry.slug,
+                consoleId: entry.consoleId,
+                title: entry.title,
+                coverUrl: entry.coverUrl,
+              },
+              1
+            );
+          }
+          notify(
+            demoNesMode
+              ? `Benchmark 6502 WASM iniciado em 60FPS via ${adapter.coreName}!`
+              : `${entry.title} iniciado via ${adapter.coreName}!`
+          );
         },
         onError: (errMsg) => {
           setStreamError(errMsg);
         },
         onSramAutosave: (sramBytes) => {
-          const kind =
-            entry.consoleId === "gba"
-              ? "flash128k"
-              : entry.consoleId === "ps1" || entry.consoleId === "ps2"
-                ? "memcard"
-                : "sram";
-          void saveSlotToIndexedDb({
-            gameId: entry.id,
-            consoleId: entry.consoleId,
-            slotIndex: 0,
-            kind,
-            label: "Auto-Save SRAM / Memory Card",
-            bytes: sramBytes,
-          }).then(() => listSaveSlotsForGame(entry.id).then(setSaveSlots));
+          void persistSramBytes(sramBytes);
         },
       });
     },
-    [entry, hardware, notify, shader]
+    [entry, hardware, notify, persistSramBytes, shader]
   );
 
   useEffect(() => {
@@ -189,7 +256,7 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
       }
     }, 750);
 
-    const flushHistory = () => {
+    const flushHistoryAndSram = () => {
       const elapsedSec = Math.max(
         1,
         Math.round((Date.now() - startTimestampRef.current) / 1000)
@@ -197,39 +264,60 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
       startTimestampRef.current = Date.now();
       void recordPlaySession(
         {
-          gameId: entry.slug,
+          gameId: entry.id,
+          slug: entry.slug,
           consoleId: entry.consoleId,
           title: entry.title,
           coverUrl: entry.coverUrl,
         },
         elapsedSec
       );
+      if (adapterRef.current && !overrideConsoleForDemo) {
+        void adapterRef.current.exportSram().then((bytes) => {
+          if (bytes && bytes.byteLength > 0) {
+            void persistSramBytes(bytes);
+          }
+        });
+      }
     };
 
     const onVisibilityChange = () => {
       if (document.visibilityState === "hidden") {
-        flushHistory();
+        flushHistoryAndSram();
       }
     };
+    const onPageHide = () => {
+      flushHistoryAndSram();
+    };
+
+    const periodicHistoryTimer = window.setInterval(() => {
+      if (adapterRef.current && !overrideConsoleForDemo) {
+        flushHistoryAndSram();
+      }
+    }, 20000);
+
     document.addEventListener("visibilitychange", onVisibilityChange);
+    window.addEventListener("pagehide", onPageHide);
 
     return () => {
       window.clearInterval(telTimer);
+      window.clearInterval(periodicHistoryTimer);
       document.removeEventListener("visibilitychange", onVisibilityChange);
-      flushHistory();
+      window.removeEventListener("pagehide", onPageHide);
+      flushHistoryAndSram();
       if (adapterRef.current) {
         void adapterRef.current.destroy();
         adapterRef.current = null;
       }
-      for (const u of customBlobUrlsRef.current) {
+      for (const u of biosBlobUrlsRef.current) {
         URL.revokeObjectURL(u);
       }
-      customBlobUrlsRef.current = [];
+      biosBlobUrlsRef.current = [];
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [activeStreamUrl, overrideConsoleForDemo]);
 
-  // Keyboard & Physical Gamepad Bridge to Active Adapter
+  // Parent-window Keyboard & Physical Gamepad Bridge (including Analog Sticks)
   useEffect(() => {
     const codeToControl = new Map<string, string>();
     for (const [ctrl, code] of Object.entries(controllerProfile.keyboardMap)) {
@@ -237,26 +325,49 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     }
 
     const onKeyDown = (e: KeyboardEvent) => {
+      if (controlsOpen || isInteractiveInputTarget(e.target)) return;
       const ctrl = codeToControl.get(e.code);
-      if (ctrl && adapterRef.current) {
-        adapterRef.current.sendVirtualInput(ctrl, true);
-      }
+      if (!ctrl || !adapterRef.current) return;
+      e.preventDefault();
+      if (e.repeat) return;
+      adapterRef.current.sendVirtualInput(ctrl, true);
     };
     const onKeyUp = (e: KeyboardEvent) => {
+      if (controlsOpen || isInteractiveInputTarget(e.target)) return;
       const ctrl = codeToControl.get(e.code);
-      if (ctrl && adapterRef.current) {
-        adapterRef.current.sendVirtualInput(ctrl, false);
-      }
+      if (!ctrl || !adapterRef.current) return;
+      e.preventDefault();
+      adapterRef.current.sendVirtualInput(ctrl, false);
     };
 
     window.addEventListener("keydown", onKeyDown);
     window.addEventListener("keyup", onKeyUp);
 
-    // Poll physical Web Gamepad API at 60Hz for PS2WasmAdapter & HUD responsiveness
+    // Poll physical Web Gamepad API at 60Hz (buttons + DualShock/Xbox analog sticks)
     const prevPressed = new Set<string>();
+    const prevAnalog = new Map<string, number>();
     let raf = 0;
+
+    const syncAnalogDir = (dirId: string, magnitude: number) => {
+      const active = magnitude > 0.22;
+      const prevMag = prevAnalog.get(dirId) ?? 0;
+      if (active) {
+        if (Math.abs(magnitude - prevMag) > 0.04) {
+          prevAnalog.set(dirId, magnitude);
+          adapterRef.current?.sendVirtualInput(dirId, true, magnitude);
+        }
+      } else if (prevMag > 0) {
+        prevAnalog.delete(dirId);
+        adapterRef.current?.sendVirtualInput(dirId, false, 0);
+      }
+    };
+
     const pollPads = () => {
-      if (typeof navigator.getGamepads === "function" && adapterRef.current) {
+      if (
+        !controlsOpen &&
+        typeof navigator.getGamepads === "function" &&
+        adapterRef.current
+      ) {
         const pad = navigator.getGamepads()[0];
         if (pad && pad.connected) {
           for (const [ctrl, btnIdx] of Object.entries(controllerProfile.gamepadMap)) {
@@ -270,6 +381,19 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
               adapterRef.current.sendVirtualInput(ctrl, false);
             }
           }
+
+          const lx = pad.axes[0] ?? 0;
+          const ly = pad.axes[1] ?? 0;
+          const rx = pad.axes[2] ?? 0;
+          const ry = pad.axes[3] ?? 0;
+          syncAnalogDir("ls_left", lx < 0 ? Math.abs(lx) : 0);
+          syncAnalogDir("ls_right", lx > 0 ? lx : 0);
+          syncAnalogDir("ls_up", ly < 0 ? Math.abs(ly) : 0);
+          syncAnalogDir("ls_down", ly > 0 ? ly : 0);
+          syncAnalogDir("rs_left", rx < 0 ? Math.abs(rx) : 0);
+          syncAnalogDir("rs_right", rx > 0 ? rx : 0);
+          syncAnalogDir("rs_up", ry < 0 ? Math.abs(ry) : 0);
+          syncAnalogDir("rs_down", ry > 0 ? ry : 0);
         }
       }
       raf = window.requestAnimationFrame(pollPads);
@@ -281,7 +405,15 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
       window.removeEventListener("keyup", onKeyUp);
       window.cancelAnimationFrame(raf);
     };
-  }, [controllerProfile]);
+  }, [controllerProfile, controlsOpen]);
+
+  const replaceActiveUserBlobUrl = (nextBlobUrl: string, fileName: string) => {
+    if (activeUserBlobUrlRef.current && activeUserBlobUrlRef.current !== nextBlobUrl) {
+      URL.revokeObjectURL(activeUserBlobUrlRef.current);
+    }
+    activeUserBlobUrlRef.current = nextBlobUrl;
+    customFileNameRef.current = fileName;
+  };
 
   const handleSaveState = async () => {
     if (!adapterRef.current) return;
@@ -321,7 +453,7 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     const file = e.target.files?.[0];
     if (!file) return;
     const blobUrl = URL.createObjectURL(file);
-    customBlobUrlsRef.current.push(blobUrl);
+    replaceActiveUserBlobUrl(blobUrl, file.name);
     setOverrideConsoleForDemo(false);
     setActiveStreamUrl(blobUrl);
     notify(`Carregando "${file.name}" diretamente na memória local (Zero-Upload)!`);
@@ -333,7 +465,7 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     copy.set(romBytes);
     const blob = new Blob([copy], { type: "application/octet-stream" });
     const blobUrl = URL.createObjectURL(blob);
-    customBlobUrlsRef.current.push(blobUrl);
+    replaceActiveUserBlobUrl(blobUrl, "ArcadeVault_Benchmark_60FPS.nes");
     setOverrideConsoleForDemo(true);
     setActiveStreamUrl(blobUrl);
   };
@@ -466,13 +598,22 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
             </button>
           </div>
 
-          {/* Multi-Disc Selector (PS1) */}
+          {/* Multi-Disc Selector (PS1 / PS2) */}
           {entry.isMultiDisc && entry.discs.length > 1 && (
             <select
               aria-label="Trocar disco"
               onChange={(e) => {
                 const idx = Number(e.target.value);
+                const selectedDisc = entry.discs[idx];
                 void adapterRef.current?.swapDisc(idx);
+                if (selectedDisc && !activeStreamUrl.includes(".m3u")) {
+                  void adapterRef.current?.exportSram().then((bytes) => {
+                    if (bytes) void persistSramBytes(bytes);
+                    setActiveStreamUrl(
+                      buildRomStreamUrl(entry, { discNumber: selectedDisc.discNumber })
+                    );
+                  });
+                }
                 notify(`Disco ${idx + 1} inserido!`);
               }}
               className="rounded-xl border border-cyan-400/30 bg-cyan-950/40 px-2.5 py-1.5 text-xs font-bold text-cyan-200"

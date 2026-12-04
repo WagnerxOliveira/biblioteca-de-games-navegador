@@ -341,20 +341,20 @@ export function VirtualTouchPad({
               <VirtualAnalogStick
                 label="L3"
                 axisDirections={{
-                  up: "up",
-                  down: "down",
-                  left: "left",
-                  right: "right",
+                  up: "ls_up",
+                  down: "ls_down",
+                  left: "ls_left",
+                  right: "ls_right",
                 }}
                 onInput={onInput}
               />
               <VirtualAnalogStick
                 label="R3"
                 axisDirections={{
-                  up: "x",
-                  down: "b",
-                  left: "y",
-                  right: "a",
+                  up: "rs_up",
+                  down: "rs_down",
+                  left: "rs_left",
+                  right: "rs_right",
                 }}
                 onInput={onInput}
               />

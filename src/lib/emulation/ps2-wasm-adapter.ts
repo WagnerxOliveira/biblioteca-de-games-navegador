@@ -1,4 +1,8 @@
-import type { ConsoleId, HardwareCapabilities } from "@/types/library";
+import type {
+  ConsoleId,
+  ControllerBindingProfile,
+  HardwareCapabilities,
+} from "@/types/library";
 import type {
   EmulatorEngineAdapter,
   EmulatorMountOptions,
@@ -57,6 +61,9 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
 
     this.shader = options.shader;
     this.hardware = options.hardware ?? (await probeHardwareCapabilities());
+    if (options.initialSramBytes && options.initialSramBytes.byteLength > 0) {
+      await this.importSram(options.initialSramBytes);
+    }
 
     const slotCount = this.hardware.ps2Preset.cacheBlocksCount;
     const blockBytes = this.hardware.ps2Preset.blockSizeBytes || PS2_DEFAULT_BLOCK_BYTES;
@@ -402,6 +409,11 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
   public setShader(shader: VideoShaderPreset): void {
     this.shader = shader;
     this.applyCanvasShaderStyle();
+  }
+
+  public setControllerProfile(_profile: ControllerBindingProfile): void {
+    // Parent TheatrePlayer bridges keyboard & gamepad events directly via sendVirtualInput
+    void _profile;
   }
 
   public async exportSaveState(): Promise<{

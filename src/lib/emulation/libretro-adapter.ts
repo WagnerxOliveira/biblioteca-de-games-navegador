@@ -1,5 +1,6 @@
-import type { ConsoleId } from "@/types/library";
+import type { ConsoleId, ControllerBindingProfile } from "@/types/library";
 import { CONSOLE_REGISTRY } from "@/lib/consoles/registry";
+import { buildDefaultControllerProfile } from "@/lib/input/keybindings";
 import type {
   EmulatorEngineAdapter,
   EmulatorMountOptions,
@@ -8,7 +9,7 @@ import type {
 } from "./adapter";
 
 /**
- * Generates a valid, playable 40 KiB iNES (Mapper 0 NROM-128) 6502 homebrew test cartridge
+ * Generates a valid, playable 24 KiB iNES (Mapper 0 NROM-128) 6502 homebrew test cartridge
  * ("ARCADE CLOUD BENCHMARK 60FPS") in pure TypeScript memory!
  * Used when verifying live WebAssembly execution on Vercel before Cloudflare R2 upload.
  */
@@ -114,7 +115,7 @@ export function createEmbeddedTestNesRom(): Uint8Array {
   return rom;
 }
 
-const VIRTUAL_CONTROL_TO_EJS_INDEX: Record<string, number> = {
+export const VIRTUAL_CONTROL_TO_EJS_INDEX: Record<string, number> = {
   b: 0,
   y: 1,
   select: 2,
@@ -131,7 +132,27 @@ const VIRTUAL_CONTROL_TO_EJS_INDEX: Record<string, number> = {
   r2: 13,
   l3: 14,
   r3: 15,
+  // DualShock / N64 Smooth Analog Stick Axes (EmulatorJS `initControlVars` indices 16..23)
+  ls_right: 16,
+  ls_left: 17,
+  ls_down: 18,
+  ls_up: 19,
+  rs_right: 20,
+  rs_left: 21,
+  rs_down: 22,
+  rs_up: 23,
 };
+
+function buildCodeToEjsIndexMap(profile: ControllerBindingProfile): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const [ctrl, code] of Object.entries(profile.keyboardMap)) {
+    const idx = VIRTUAL_CONTROL_TO_EJS_INDEX[ctrl.toLowerCase()];
+    if (idx !== undefined && code) {
+      out[code] = idx;
+    }
+  }
+  return out;
+}
 
 /**
  * Libretro / RetroArch WebAssembly Adapter powered by EmulatorJS inside an isolated
@@ -170,7 +191,7 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
       process.env.NEXT_PUBLIC_EMULATORJS_CDN?.trim() ||
       "https://cdn.emulatorjs.org/stable/data/";
 
-    // Probe stream URL availability & latency via lightweight Range 0-63 probe
+    // Probe stream URL availability & latency via lightweight Range 0-63 probe (skip for local blob: URLs)
     let effectiveGameUrl = options.romStreamUrl;
     const t0 = performance.now();
     if (!effectiveGameUrl.startsWith("blob:")) {
@@ -208,23 +229,45 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
         options.onError?.(msg);
         return;
       }
+    } else {
+      this.streamingPingMs = 1;
     }
 
-    // Resolve absolute URL for iframe context
+    // Resolve absolute URL for iframe srcdoc context
     if (effectiveGameUrl.startsWith("/")) {
       effectiveGameUrl = `${window.location.origin}${effectiveGameUrl}`;
     }
 
-    const coreOptionsJson = JSON.stringify(profile.specialCoreOptions ?? {});
+    const mergedCoreOptions: Record<string, string> = {
+      ...(profile.specialCoreOptions ?? {}),
+    };
+    if (this.consoleId === "gba" && options.biosBlobUrl) {
+      mergedCoreOptions.mgba_use_bios = "ON";
+    }
+
+    const coreOptionsJson = JSON.stringify(mergedCoreOptions);
     const biosUrlJson = JSON.stringify(options.biosBlobUrl ?? "");
+
+    const activeCtrlProfile =
+      options.controllerProfile ??
+      buildDefaultControllerProfile(this.consoleId, options.entry.isGuitarHero);
+    const initialCodeMapJson = JSON.stringify(buildCodeToEjsIndexMap(activeCtrlProfile));
 
     const iframe = document.createElement("iframe");
     iframe.style.width = "100%";
     iframe.style.height = "100%";
     iframe.style.border = "0";
     iframe.style.backgroundColor = "#000";
-    iframe.setAttribute("allow", "autoplay; fullscreen; gamepad");
+    iframe.setAttribute(
+      "allow",
+      "cross-origin-isolated; autoplay; fullscreen; gamepad"
+    );
     this.iframe = iframe;
+
+    const initialSramToRestore =
+      options.initialSramBytes && options.initialSramBytes.byteLength > 0
+        ? new Uint8Array(options.initialSramBytes)
+        : null;
 
     this.messageHandler = (ev: MessageEvent) => {
       if (ev.source !== iframe.contentWindow) return;
@@ -240,6 +283,9 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
         this.running = true;
         this.statusText = `Executando via ${this.coreName} (WebAssembly 60Hz)`;
         this.setShader(options.shader);
+        if (initialSramToRestore) {
+          void this.importSram(initialSramToRestore);
+        }
         options.onReady?.();
       } else if (data.type === "BGN_STATE_EXPORTED") {
         const resolver = this.pendingStateResolvers.shift();
@@ -270,7 +316,14 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
 
     window.addEventListener("message", this.messageHandler);
 
-    const safeGameName = options.entry.title.replace(/[<>"']/g, "");
+    const defaultExt = profile.acceptedInnerExtensions[0] ?? ".rom";
+    const baseCleanName = options.entry.title.replace(/[<>"'/#?\\:*|]/g, "").trim() || "game";
+    // When loading from a `blob:` URL, EmulatorJS derives `this.fileName` from `EJS_gameName`,
+    // so preserving a valid ROM extension in `EJS_gameName` is critical!
+    const effectiveGameName = effectiveGameUrl.startsWith("blob:")
+      ? (options.customFileName?.replace(/[<>"']/g, "").trim() || `${baseCleanName}${defaultExt}`)
+      : baseCleanName;
+
     iframe.srcdoc = `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -300,15 +353,65 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
 <body>
 <div id="game"></div>
 <script>
+  var activeCodeToIndex = ${initialCodeMapJson};
+  var lastExportedSramSignature = "";
+
+  function uint8ToDataUrlPng(u8) {
+    var bin = "";
+    var chunk = 0x8000;
+    for (var i = 0; i < u8.byteLength; i += chunk) {
+      bin += String.fromCharCode.apply(null, u8.subarray(i, i + chunk));
+    }
+    return "data:image/png;base64," + btoa(bin);
+  }
+
+  function computeFastChecksum(u8) {
+    if (!u8 || !u8.byteLength) return "";
+    var h = 2166136261;
+    var nonZeroOrFF = false;
+    for (var i = 0; i < u8.byteLength; i++) {
+      var b = u8[i];
+      if (b !== 0 && b !== 255) nonZeroOrFF = true;
+      h ^= b;
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    return nonZeroOrFF ? (u8.byteLength + ":" + h) : "";
+  }
+
+  function writeSaveBytesToFs(gm, rawBytes) {
+    if (!gm || !gm.FS || !gm.getSaveFilePath || !rawBytes || !rawBytes.byteLength) return false;
+    var savePath = gm.getSaveFilePath();
+    if (!savePath) return false;
+    var parts = savePath.split("/");
+    var cp = "";
+    for (var i = 0; i < parts.length - 1; i++) {
+      if (!parts[i]) continue;
+      cp += "/" + parts[i];
+      if (!gm.FS.analyzePath(cp).exists) {
+        gm.FS.mkdir(cp);
+      }
+    }
+    if (gm.FS.analyzePath(savePath).exists) {
+      try { gm.FS.unlink(savePath); } catch (_) {}
+    }
+    var copy = new Uint8Array(rawBytes);
+    gm.FS.writeFile(savePath, copy);
+    lastExportedSramSignature = computeFastChecksum(copy) || lastExportedSramSignature;
+    if (gm.loadSaveFiles) gm.loadSaveFiles();
+    return true;
+  }
+
   window.EJS_player = "#game";
   window.EJS_core = ${JSON.stringify(this.coreName)};
-  window.EJS_gameName = ${JSON.stringify(safeGameName)};
+  window.EJS_gameName = ${JSON.stringify(effectiveGameName)};
   window.EJS_gameUrl = ${JSON.stringify(effectiveGameUrl)};
   window.EJS_pathtodata = ${JSON.stringify(cdnDataUrl)};
   window.EJS_startOnLoaded = true;
   window.EJS_color = ${JSON.stringify(profile.theme.accentHex)};
   window.EJS_backgroundColor = "#000000";
   window.EJS_defaultOptions = ${coreOptionsJson};
+  // Disable conflicting built-in keyboard hotkeys (like 1/2/3 QuickSave) so custom & Guitar Hero profiles own keyboard IO
+  window.EJS_defaultControls = { 0: {}, 1: {}, 2: {}, 3: {} };
   if (${biosUrlJson}) {
     window.EJS_biosUrl = ${biosUrlJson};
   }
@@ -331,18 +434,69 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
     screenshot: false,
     cacheManager: false
   };
+
   window.EJS_onGameStart = function () {
+    try {
+      var emu = window.EJS_emulator;
+      var gm = emu && emu.gameManager;
+      if (gm && gm.setKeyboardEnabled) {
+        gm.setKeyboardEnabled(false);
+      }
+      if (emu && emu.on) {
+        emu.on("saveSaveFiles", function (saveBytes) {
+          if (saveBytes && saveBytes.byteLength > 0) {
+            var sig = computeFastChecksum(saveBytes);
+            if (sig && sig !== lastExportedSramSignature) {
+              lastExportedSramSignature = sig;
+              parent.postMessage({ type: "BGN_SRAM_EXPORTED", bytes: new Uint8Array(saveBytes) }, "*");
+            }
+          }
+        });
+      }
+      // Periodic 12s non-intrusive SRAM / Flash128K / MemoryCard auto-sync check
+      setInterval(function () {
+        try {
+          var g = window.EJS_emulator && window.EJS_emulator.gameManager;
+          if (!g || !g.getSaveFile) return;
+          var bytes = g.getSaveFile( true );
+          var sig = computeFastChecksum(bytes);
+          if (sig && sig !== lastExportedSramSignature) {
+            lastExportedSramSignature = sig;
+            parent.postMessage({ type: "BGN_SRAM_EXPORTED", bytes: new Uint8Array(bytes) }, "*");
+          }
+        } catch (_) {}
+      }, 12000);
+    } catch (_) {}
     parent.postMessage({ type: "BGN_GAME_START" }, "*");
   };
-  window.EJS_onSaveUpdate = function (ev) {
+
+  window.EJS_onSaveSave = function (ev) {
     try {
       if (ev && ev.save) {
-        parent.postMessage({ type: "BGN_SRAM_EXPORTED", bytes: ev.save }, "*");
+        parent.postMessage({ type: "BGN_SRAM_EXPORTED", bytes: new Uint8Array(ev.save) }, "*");
       }
     } catch (_) {}
   };
 
-  window.addEventListener("message", function (event) {
+  // Unified keyboard handler inside iframe so clicking the canvas preserves custom & Guitar Hero 5-Fret bindings
+  window.addEventListener("keydown", function (ev) {
+    var idx = activeCodeToIndex[ev.code];
+    if (idx === undefined) return;
+    ev.preventDefault();
+    if (ev.repeat) return;
+    var gm = window.EJS_emulator && window.EJS_emulator.gameManager;
+    if (gm && gm.simulateInput) gm.simulateInput(0, idx, 1);
+  });
+
+  window.addEventListener("keyup", function (ev) {
+    var idx = activeCodeToIndex[ev.code];
+    if (idx === undefined) return;
+    ev.preventDefault();
+    var gm = window.EJS_emulator && window.EJS_emulator.gameManager;
+    if (gm && gm.simulateInput) gm.simulateInput(0, idx, 0);
+  });
+
+  window.addEventListener("message", async function (event) {
     var cmd = event.data;
     if (!cmd || !cmd.action) return;
     var emu = window.EJS_emulator;
@@ -356,14 +510,30 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
       if (cmd.action === "SHADER") {
         document.body.className = "shader-" + cmd.shader;
       }
+      if (cmd.action === "SET_KEYMAP" && cmd.codeMap) {
+        activeCodeToIndex = cmd.codeMap;
+      }
       if (cmd.action === "EXPORT_STATE") {
         if (gm && gm.getState) {
           var stateBytes = gm.getState();
           var shot = null;
-          try {
-            var cvs = document.querySelector("canvas");
-            if (cvs) shot = cvs.toDataURL("image/jpeg", 0.55);
-          } catch (_) {}
+          if (gm.screenshot) {
+            try {
+              var pngBytes = await Promise.race([
+                gm.screenshot(),
+                new Promise(function (r) { setTimeout(function () { r(null); }, 1200); })
+              ]);
+              if (pngBytes && pngBytes.byteLength > 100) {
+                shot = uint8ToDataUrlPng(pngBytes);
+              }
+            } catch (_) {}
+          }
+          if (!shot) {
+            try {
+              var cvs = document.querySelector("canvas");
+              if (cvs) shot = cvs.toDataURL("image/jpeg", 0.6);
+            } catch (_) {}
+          }
           parent.postMessage({ type: "BGN_STATE_EXPORTED", bytes: stateBytes, screenshot: shot }, "*");
         } else {
           parent.postMessage({ type: "BGN_STATE_EXPORTED", bytes: null, screenshot: null }, "*");
@@ -374,26 +544,34 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
       }
       if (cmd.action === "EXPORT_SRAM") {
         if (gm && gm.getSaveFile) {
-          parent.postMessage({ type: "BGN_SRAM_EXPORTED", bytes: gm.getSaveFile() }, "*");
+          var sram = gm.getSaveFile(true);
+          var sig = computeFastChecksum(sram);
+          parent.postMessage({ type: "BGN_SRAM_EXPORTED", bytes: sig ? new Uint8Array(sram) : null }, "*");
         } else {
           parent.postMessage({ type: "BGN_SRAM_EXPORTED", bytes: null }, "*");
         }
       }
-      if (cmd.action === "IMPORT_SRAM" && gm && gm.Module && gm.getSaveFilePath && cmd.bytes) {
-        var savePath = gm.getSaveFilePath();
-        if (savePath && gm.FS) {
-          gm.FS.writeFile(savePath, new Uint8Array(cmd.bytes));
-          if (gm.loadSaveFiles) gm.loadSaveFiles();
-        }
+      if (cmd.action === "IMPORT_SRAM" && gm && cmd.bytes) {
+        writeSaveBytesToFs(gm, cmd.bytes);
       }
-      if (cmd.action === "SWAP_DISC" && gm && gm.setCurrentDisc) {
-        gm.setCurrentDisc(cmd.discIndex);
+      if (cmd.action === "SWAP_DISC" && gm) {
+        if (gm.setCurrentDisk) {
+          gm.setCurrentDisk(cmd.discIndex);
+        } else if (gm.setCurrentDisc) {
+          gm.setCurrentDisc(cmd.discIndex);
+        }
       }
       if (cmd.action === "INPUT" && gm && gm.simulateInput) {
         gm.simulateInput(0, cmd.buttonIndex, cmd.value);
       }
     } catch (err) {
-      parent.postMessage({ type: "BGN_ERROR", message: String(err) }, "*");
+      if (cmd.action === "EXPORT_STATE") {
+        parent.postMessage({ type: "BGN_STATE_EXPORTED", bytes: null, screenshot: null }, "*");
+      } else if (cmd.action === "EXPORT_SRAM") {
+        parent.postMessage({ type: "BGN_SRAM_EXPORTED", bytes: null }, "*");
+      } else {
+        parent.postMessage({ type: "BGN_ERROR", message: String(err) }, "*");
+      }
     }
   });
 </script>
@@ -438,6 +616,13 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
     this.postToFrame({ action: "SHADER", shader });
   }
 
+  public setControllerProfile(profile: ControllerBindingProfile): void {
+    this.postToFrame({
+      action: "SET_KEYMAP",
+      codeMap: buildCodeToEjsIndexMap(profile),
+    });
+  }
+
   public exportSaveState(): Promise<{
     bytes: Uint8Array;
     screenshotDataUrl: string | null;
@@ -462,7 +647,7 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
   public exportSram(): Promise<Uint8Array | null> {
     if (!this.iframe) return Promise.resolve(null);
     return new Promise((resolve) => {
-      const timer = setTimeout(() => resolve(null), 3000);
+      const timer = setTimeout(() => resolve(null), 2500);
       this.pendingSramResolvers.push((val) => {
         clearTimeout(timer);
         resolve(val);
@@ -472,7 +657,7 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
   }
 
   public async importSram(bytes: Uint8Array): Promise<boolean> {
-    if (!this.iframe) return false;
+    if (!this.iframe || bytes.byteLength === 0) return false;
     this.postToFrame({ action: "IMPORT_SRAM", bytes });
     return true;
   }
@@ -490,7 +675,14 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
   ): void {
     const idx = VIRTUAL_CONTROL_TO_EJS_INDEX[controlId.toLowerCase()];
     if (idx === undefined) return;
-    const val = pressed ? (analogValue !== undefined ? Math.round(analogValue * 32767) : 1) : 0;
+    const isAnalogAxis = idx >= 16 && idx <= 23;
+    const val = pressed
+      ? analogValue !== undefined
+        ? Math.round(Math.min(1, Math.max(0, analogValue)) * 32767)
+        : isAnalogAxis
+          ? 32767
+          : 1
+      : 0;
     this.postToFrame({ action: "INPUT", buttonIndex: idx, value: val });
   }
 

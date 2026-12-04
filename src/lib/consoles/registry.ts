@@ -103,7 +103,7 @@ export const CONSOLE_REGISTRY: Record<ConsoleId, ConsoleProfile> = {
       mgba_solar_sensor_level: "0",
       mgba_force_gbp: "OFF",
       mgba_idle_optimization: "Remove Known",
-      mgba_use_bios: "ON",
+      mgba_use_bios: "OFF",
       mgba_skip_bios: "ON",
     },
     theme: {
@@ -146,7 +146,6 @@ export const CONSOLE_REGISTRY: Record<ConsoleId, ConsoleProfile> = {
     specialCoreOptions: {
       pcsx_rearmed_pad1type: "analog",
       pcsx_rearmed_pad2type: "analog",
-      pcsx_rearmed_drc: "enabled",
       pcsx_rearmed_neon_interlace_enable: "disabled",
     },
     theme: {

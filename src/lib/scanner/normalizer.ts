@@ -2,7 +2,6 @@ import { mkdir, readdir, stat, writeFile, rm } from "node:fs/promises";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import path from "node:path";
-import { path7za } from "7zip-bin";
 import type { CatalogEntry } from "@/types/library";
 import { joinRuntimePath } from "@/lib/storage/runtime-root";
 import { decodeEcmFileStreaming } from "./unecm";
@@ -16,22 +15,42 @@ export interface NormalizationResult {
   cached: boolean;
 }
 
+async function extractArchiveToDir(archivePath: string, targetDir: string): Promise<void> {
+  const tarBin = process.platform === "win32" ? "tar.exe" : "tar";
+  try {
+    await execFileAsync(tarBin, ["-xf", archivePath, "-C", targetDir], {
+      timeout: 15 * 60 * 1000,
+      maxBuffer: 4 * 1024 * 1024,
+    });
+    return;
+  } catch {
+    // Lazy-load 7zip-bin only on local CLI/host fallback so serverless bundles never require it
+    const { path7za } = await import("7zip-bin");
+    await execFileAsync(path7za, ["x", "-y", `-o${targetDir}`, archivePath], {
+      timeout: 15 * 60 * 1000,
+      maxBuffer: 4 * 1024 * 1024,
+    });
+  }
+}
+
 /**
- * Extracts and normalizes heavy archives (.zip, .7z, .rar, .zip.7z, .bin.ecm)
+ * Extracts and normalizes heavy archives (.zip, .7z, .rar, .zip.7z, .bin.ecm, nested .7z)
  * onto local disk using streaming subprocesses (zero large Node.js heap buffers),
  * producing HTTP 206 Range-ready disc/ROM images inside `.normalized-media/`.
  */
 export async function normalizeEntryForStreaming(
   workspaceRoot: string,
-  entry: CatalogEntry
+  entry: CatalogEntry,
+  discNumber = 1
 ): Promise<NormalizationResult> {
-  const sourcePath = joinRuntimePath(workspaceRoot, entry.relativePath);
-  const outDir = joinRuntimePath(
-    workspaceRoot,
-    ".normalized-media",
-    entry.consoleId,
-    entry.slug
-  );
+  const discMember =
+    entry.discs.find((d) => d.discNumber === discNumber) ?? entry.discs[0];
+  const relPath = discMember?.relativePath ?? entry.relativePath;
+  const sourcePath = joinRuntimePath(workspaceRoot, relPath);
+  const discSuffix = entry.discs.length > 1 ? `disc-${discNumber}` : "";
+  const outDir = discSuffix
+    ? joinRuntimePath(workspaceRoot, ".normalized-media", entry.consoleId, entry.slug, discSuffix)
+    : joinRuntimePath(workspaceRoot, ".normalized-media", entry.consoleId, entry.slug);
 
   await mkdir(outDir, { recursive: true });
 
@@ -66,28 +85,22 @@ export async function normalizeEntryForStreaming(
     };
   }
 
-  // Extract archive to outDir via bsdtar (handles RAR5, RAR4, 7z, ZIP, ZIP64) or 7za fallback
-  const tarBin = process.platform === "win32" ? "tar.exe" : "tar";
-  let extractedOk = false;
-  try {
-    await execFileAsync(tarBin, ["-xf", sourcePath, "-C", outDir], {
-      timeout: 15 * 60 * 1000,
-      maxBuffer: 4 * 1024 * 1024,
-    });
-    extractedOk = true;
-  } catch {
-    await execFileAsync(path7za, ["x", "-y", `-o${outDir}`, sourcePath], {
-      timeout: 15 * 60 * 1000,
-      maxBuffer: 4 * 1024 * 1024,
-    });
-    extractedOk = true;
+  await extractArchiveToDir(sourcePath, outDir);
+
+  // Handle nested sub-archives (e.g., `Tekken 3 (E) [SCES-01237].rar` -> `Track 1.7z`)
+  const firstPassFiles = await listFilesRecursive(outDir);
+  for (const fPath of firstPassFiles) {
+    if (/\.(7z|zip|rar)$/i.test(fPath)) {
+      try {
+        await extractArchiveToDir(fPath, path.dirname(fPath));
+        await rm(fPath, { force: true });
+      } catch {
+        // Keep outer files if nested extraction fails
+      }
+    }
   }
 
-  if (!extractedOk) {
-    throw new Error(`Failed to extract archive: ${entry.relativePath}`);
-  }
-
-  // Walk extracted files to handle `.bin.ecm` sector reconstruction and optional `chdman`
+  // Walk extracted files to handle `.bin.ecm` sector reconstruction
   const allFiles = await listFilesRecursive(outDir);
   for (const fPath of allFiles) {
     if (fPath.toLowerCase().endsWith(".ecm")) {
@@ -114,7 +127,7 @@ export async function normalizeEntryForStreaming(
 
   const ready = await findReadyArtifactInDir(outDir);
   if (!ready) {
-    throw new Error(`No streamable ROM/ISO artifact found after extracting ${entry.relativePath}`);
+    throw new Error(`No streamable ROM/ISO artifact found after extracting ${relPath}`);
   }
 
   return { ...ready, cached: false };
@@ -161,6 +174,7 @@ async function findReadyArtifactInDir(
       { ext: ".pbp", format: "pbp" },
       { ext: ".iso", format: "iso" },
       { ext: ".bin", format: "bin" },
+      { ext: ".img", format: "bin" },
       { ext: ".nes", format: "direct" },
       { ext: ".sfc", format: "direct" },
       { ext: ".smc", format: "direct" },

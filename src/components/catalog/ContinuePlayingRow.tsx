@@ -41,7 +41,7 @@ export function ContinuePlayingRow({
           return (
             <Link
               key={item.gameId}
-              href={`/play/${item.gameId}`}
+              href={`/play/${item.slug ?? item.gameId}`}
               className="group flex min-w-[260px] max-w-[300px] items-center gap-3 rounded-xl border border-white/10 bg-slate-900/80 p-3 transition hover:border-cyan-400/40 hover:bg-slate-900"
             >
               <div

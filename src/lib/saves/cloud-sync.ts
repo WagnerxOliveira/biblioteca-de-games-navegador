@@ -1,8 +1,12 @@
-import type { SaveSlotRecord } from "@/types/library";
+import type { ConsoleId, SaveSlotRecord } from "@/types/library";
 import {
+  decompressSavePayload,
   getFavoriteGameIds,
+  listAllControllerProfiles,
   listContinuePlaying,
+  listSaveSlotsForGame,
   markSaveSlotSynced,
+  saveSlotToIndexedDb,
 } from "./indexeddb-store";
 
 export interface CloudSyncStatus {
@@ -67,11 +71,74 @@ export async function pushSaveSlotToCloud(
   }
 }
 
+/**
+ * Pulls newer Cloud Save Slots from `/api/cloud/saves` into local IndexedDB (bidirectional sync).
+ */
+export async function pullCloudSavesForGame(
+  gameId: string,
+  authToken?: string | null
+): Promise<SaveSlotRecord[]> {
+  if (!authToken) return listSaveSlotsForGame(gameId);
+  try {
+    const res = await fetch(`/api/cloud/saves?gameId=${encodeURIComponent(gameId)}`, {
+      headers: { Authorization: `Bearer ${authToken}` },
+    });
+    if (!res.ok) return listSaveSlotsForGame(gameId);
+    const data = (await res.json()) as {
+      configured?: boolean;
+      slots?: Array<{
+        slot_key: string;
+        game_id: string;
+        console_id: ConsoleId;
+        slot_index: number;
+        save_kind: SaveSlotRecord["kind"];
+        label: string;
+        screenshot_data_url: string | null;
+        payload_base64: string;
+        updated_at: string;
+      }>;
+    };
+    if (!data.configured || !Array.isArray(data.slots)) {
+      return listSaveSlotsForGame(gameId);
+    }
+
+    const localByKey = new Map(
+      (await listSaveSlotsForGame(gameId)).map((s) => [`${s.kind}:${s.slotIndex}`, s])
+    );
+
+    for (const remote of data.slots) {
+      const key = `${remote.save_kind}:${remote.slot_index}`;
+      const existing = localByKey.get(key);
+      if (!existing || remote.updated_at > existing.updatedAt) {
+        const rawBytes = await decompressSavePayload(remote.payload_base64);
+        const saved = await saveSlotToIndexedDb({
+          gameId: remote.game_id,
+          consoleId: remote.console_id,
+          slotIndex: remote.slot_index,
+          kind: remote.save_kind,
+          label: remote.label,
+          bytes: rawBytes,
+          screenshotDataUrl: remote.screenshot_data_url,
+        });
+        await markSaveSlotSynced(saved.id);
+      }
+    }
+
+    return listSaveSlotsForGame(gameId);
+  } catch {
+    return listSaveSlotsForGame(gameId);
+  }
+}
+
 export async function pushLibraryProfileToCloud(authToken?: string | null): Promise<boolean> {
   if (!authToken) return false;
   try {
-    const favorites = Array.from(await getFavoriteGameIds());
-    const history = await listContinuePlaying(50);
+    const [favSet, history, controllerProfiles] = await Promise.all([
+      getFavoriteGameIds(),
+      listContinuePlaying(50),
+      listAllControllerProfiles(),
+    ]);
+    const favorites = Array.from(favSet);
     const res = await fetch("/api/cloud/profile", {
       method: "POST",
       headers: {
@@ -81,7 +148,7 @@ export async function pushLibraryProfileToCloud(authToken?: string | null): Prom
       body: JSON.stringify({
         favorites,
         history,
-        controllerProfiles: [],
+        controllerProfiles,
       }),
     });
     return res.ok;

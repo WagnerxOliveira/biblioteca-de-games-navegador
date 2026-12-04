@@ -81,16 +81,17 @@ export function base64ToUint8(b64: string): Uint8Array {
   return out;
 }
 
-async function compressSavePayload(raw: Uint8Array): Promise<{ encoded: string; compressed: boolean }> {
+export async function compressSavePayload(
+  raw: Uint8Array
+): Promise<{ encoded: string; compressed: boolean }> {
   if (typeof CompressionStream !== "undefined") {
     try {
-      const cs = new CompressionStream("gzip");
-      const writer = cs.writable.getWriter();
       const copy = new Uint8Array(raw.byteLength);
       copy.set(raw);
-      await writer.write(copy);
-      await writer.close();
-      const ab = await new Response(cs.readable).arrayBuffer();
+      const compressedStream = new Blob([copy])
+        .stream()
+        .pipeThrough(new CompressionStream("gzip"));
+      const ab = await new Response(compressedStream).arrayBuffer();
       return { encoded: `gz:${uint8ToBase64(new Uint8Array(ab))}`, compressed: true };
     } catch {
       // Fallback to raw base64
@@ -102,13 +103,12 @@ async function compressSavePayload(raw: Uint8Array): Promise<{ encoded: string; 
 export async function decompressSavePayload(encoded: string): Promise<Uint8Array> {
   if (encoded.startsWith("gz:") && typeof DecompressionStream !== "undefined") {
     const gzBytes = base64ToUint8(encoded.slice(3));
-    const ds = new DecompressionStream("gzip");
-    const writer = ds.writable.getWriter();
     const copy = new Uint8Array(gzBytes.byteLength);
     copy.set(gzBytes);
-    await writer.write(copy);
-    await writer.close();
-    const ab = await new Response(ds.readable).arrayBuffer();
+    const decompressedStream = new Blob([copy])
+      .stream()
+      .pipeThrough(new DecompressionStream("gzip"));
+    const ab = await new Response(decompressedStream).arrayBuffer();
     return new Uint8Array(ab);
   }
   if (encoded.startsWith("raw:")) {
@@ -171,6 +171,21 @@ export async function listSaveSlotsForGame(gameId: string): Promise<SaveSlotReco
     return items.sort((a, b) => a.slotIndex - b.slotIndex);
   } catch {
     return [];
+  }
+}
+
+export async function getLatestSramBytesForGame(
+  gameId: string
+): Promise<Uint8Array | null> {
+  const slots = await listSaveSlotsForGame(gameId);
+  const sramSlot = slots
+    .filter((s) => s.kind !== "state")
+    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
+  if (!sramSlot) return null;
+  try {
+    return await decompressSavePayload(sramSlot.payloadBase64);
+  } catch {
+    return null;
   }
 }
 
@@ -313,6 +328,23 @@ export async function loadControllerProfile(
     return res;
   } catch {
     return null;
+  }
+}
+
+export async function listAllControllerProfiles(): Promise<ControllerBindingProfile[]> {
+  try {
+    const db = await openLocalDb();
+    const all = await new Promise<ControllerBindingProfile[]>((resolve, reject) => {
+      const tx = db.transaction(STORE_PROFILES, "readonly");
+      const req = tx.objectStore(STORE_PROFILES).getAll();
+      req.onsuccess = () =>
+        resolve((req.result as ControllerBindingProfile[]) ?? []);
+      req.onerror = () => reject(req.error);
+    });
+    db.close();
+    return all;
+  } catch {
+    return [];
   }
 }
 

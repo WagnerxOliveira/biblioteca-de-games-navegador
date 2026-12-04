@@ -224,6 +224,7 @@ export interface SaveSlotRecord {
 
 export interface PlayHistoryItem {
   gameId: string;
+  slug?: string;
   consoleId: ConsoleId;
   title: string;
   coverUrl: string;

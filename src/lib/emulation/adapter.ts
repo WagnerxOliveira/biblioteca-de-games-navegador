@@ -1,4 +1,10 @@
-import type { CatalogEntry, ConsoleId, EngineKind, HardwareCapabilities } from "@/types/library";
+import type {
+  CatalogEntry,
+  ConsoleId,
+  ControllerBindingProfile,
+  EngineKind,
+  HardwareCapabilities,
+} from "@/types/library";
 import { CONSOLE_REGISTRY } from "@/lib/consoles/registry";
 
 export type VideoShaderPreset = "clean" | "crt-scanlines" | "pixel-integer" | "smooth-bilinear";
@@ -23,9 +29,12 @@ export interface EmulatorTelemetrySnapshot {
 export interface EmulatorMountOptions {
   entry: CatalogEntry;
   romStreamUrl: string;
+  customFileName?: string | null;
   discUrls?: string[];
   shader: VideoShaderPreset;
   biosBlobUrl?: string | null;
+  initialSramBytes?: Uint8Array | null;
+  controllerProfile?: ControllerBindingProfile;
   hardware?: HardwareCapabilities;
   onReady?: () => void;
   onError?: (message: string) => void;
@@ -48,6 +57,7 @@ export interface EmulatorEngineAdapter {
   setVolume(volume0to1: number): void;
   setFastForward(enabled: boolean): void;
   setShader(shader: VideoShaderPreset): void;
+  setControllerProfile(profile: ControllerBindingProfile): void;
   exportSaveState(): Promise<{ bytes: Uint8Array; screenshotDataUrl: string | null } | null>;
   importSaveState(bytes: Uint8Array): Promise<boolean>;
   exportSram(): Promise<Uint8Array | null>;

@@ -2,6 +2,7 @@ import { access } from "node:fs/promises";
 import path from "node:path";
 import { NextResponse } from "next/server";
 import { findGameByIdOrSlug } from "@/lib/catalog/load-catalog";
+import { resolveExpectedStreamFileName } from "@/lib/emulation/stream-url";
 import {
   buildStreamingCorsHeaders,
   serveLocalFileWithRange,
@@ -10,7 +11,6 @@ import {
   joinRuntimePath,
   resolveRuntimeLocalRomsRoot,
 } from "@/lib/storage/runtime-root";
-import { normalizeEntryForStreaming } from "@/lib/scanner/normalizer";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -33,23 +33,23 @@ export async function OPTIONS(): Promise<Response> {
 
 export async function HEAD(
   request: Request,
-  context: { params: Promise<{ id: string }> }
+  context: { params: Promise<{ id: string; filename?: string }> }
 ): Promise<Response> {
   return handleRomStreamRequest(request, context);
 }
 
 export async function GET(
   request: Request,
-  context: { params: Promise<{ id: string }> }
+  context: { params: Promise<{ id: string; filename?: string }> }
 ): Promise<Response> {
   return handleRomStreamRequest(request, context);
 }
 
-async function handleRomStreamRequest(
+export async function handleRomStreamRequest(
   request: Request,
-  context: { params: Promise<{ id: string }> }
+  context: { params: Promise<{ id: string; filename?: string }> }
 ): Promise<Response> {
-  const { id } = await context.params;
+  const { id, filename } = await context.params;
   const entry = findGameByIdOrSlug(id);
 
   if (!entry) {
@@ -72,13 +72,37 @@ async function handleRomStreamRequest(
   }
 
   const url = new URL(request.url);
+
+  // Dynamic `.m3u` playlist endpoint for multi-disc PlayStation titles
+  if (
+    (url.searchParams.get("m3u") === "1" || filename?.toLowerCase().endsWith(".m3u")) &&
+    entry.discs.length > 0
+  ) {
+    const r2PublicBase = process.env.NEXT_PUBLIC_R2_PUBLIC_URL?.trim();
+    const lines = entry.discs.map((d) => {
+      if (r2PublicBase) {
+        return `${r2PublicBase.replace(/\/+$/, "")}/${d.r2Key}`;
+      }
+      const discFile = resolveExpectedStreamFileName(entry, d.discNumber);
+      return `${url.origin}/api/rom/${encodeURIComponent(entry.id)}/${encodeURIComponent(discFile)}?disc=${d.discNumber}`;
+    });
+    const m3uBody = `${lines.join("\n")}\n`;
+    return new Response(request.method === "HEAD" ? null : m3uBody, {
+      status: 200,
+      headers: buildStreamingCorsHeaders({
+        "Content-Type": "audio/x-mpegurl; charset=utf-8",
+        "Content-Length": String(Buffer.byteLength(m3uBody, "utf8")),
+      }),
+    });
+  }
+
   const discParam = Number(url.searchParams.get("disc") ?? "1");
   const discMember =
     entry.discs.find((d) => d.discNumber === discParam) ?? entry.discs[0];
   const targetRelPath = discMember?.relativePath ?? entry.relativePath;
   const targetR2Key = discMember?.r2Key ?? entry.r2Key;
 
-  // 1. Production Cloudflare R2 CDN Plane (Preserves HTTP 206 Range via 307 Redirect or Upstream Proxy)
+  // 1. Production Cloudflare R2 CDN Plane (Preserves HTTP 206 Range via 307 Redirect)
   const r2PublicBase = process.env.NEXT_PUBLIC_R2_PUBLIC_URL?.trim();
   if (r2PublicBase) {
     const cleanBase = r2PublicBase.replace(/\/+$/, "");
@@ -110,7 +134,8 @@ async function handleRomStreamRequest(
       entry.slug
     );
     if (await fileExists(normCheckDir)) {
-      const norm = await normalizeEntryForStreaming(workspaceRoot, entry);
+      const { normalizeEntryForStreaming } = await import("@/lib/scanner/normalizer");
+      const norm = await normalizeEntryForStreaming(workspaceRoot, entry, discParam);
       if (await fileExists(norm.outputFilePath)) {
         return serveLocalFileWithRange(
           norm.outputFilePath,
@@ -123,16 +148,19 @@ async function handleRomStreamRequest(
     // Fall back to raw archive below
   }
 
-  // Auto-normalize `.rar` or `.bin.ecm` on local disk for PS1 Libretro compatibility if small enough (< 750 MB)
+  // Auto-normalize PS1 `.7z`, `.rar`, or `.bin.ecm` (< 750 MB) on local disk so browser never stalls on JS LZMA!
   if (
     (await fileExists(rawCandidate)) &&
     entry.consoleId === "ps1" &&
-    (entry.containerFormat === "rar4" ||
+    entry.sizeBytes < 750 * 1024 * 1024 &&
+    (entry.containerFormat === "7z" ||
+      entry.containerFormat === "rar4" ||
       entry.containerFormat === "rar5" ||
       entry.innerExtension === ".bin.ecm")
   ) {
     try {
-      const norm = await normalizeEntryForStreaming(workspaceRoot, entry);
+      const { normalizeEntryForStreaming } = await import("@/lib/scanner/normalizer");
+      const norm = await normalizeEntryForStreaming(workspaceRoot, entry, discParam);
       return serveLocalFileWithRange(
         norm.outputFilePath,
         request,
@@ -144,7 +172,6 @@ async function handleRomStreamRequest(
   }
 
   if (await fileExists(rawCandidate)) {
-    // Sanitize download filename (strips trailing spaces before extension)
     const cleanDownloadName = path
       .basename(rawCandidate)
       .replace(/\s+(\.[a-z0-9]+)$/i, "$1");

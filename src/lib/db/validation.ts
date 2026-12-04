@@ -40,6 +40,7 @@ export const ProfileSyncSchema = z.object({
     .array(
       z.object({
         gameId: z.string().min(4).max(64),
+        slug: z.string().min(2).max(120).optional(),
         consoleId: ConsoleIdSchema,
         title: z.string().min(1).max(200),
         coverUrl: z.string().max(600),

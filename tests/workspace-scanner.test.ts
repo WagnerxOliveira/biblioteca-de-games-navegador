@@ -89,6 +89,17 @@ describe("Real 148-File Workspace Audit & Anomaly Classification", () => {
     );
     expect(emerald?.specialHardware).toContain("Flash 128KB");
     expect(emerald?.specialHardware).toContain("Real-Time Clock (RTC)");
+
+    // 9. Cover URLs use verified raw.githubusercontent.com/libretro-thumbnails CDN and scope by consoleId
+    expect(emerald?.coverUrl).toContain(
+      "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/"
+    );
+    const gbaDkc3 = catalog.games.find(
+      (g) => g.consoleId === "gba" && g.rawFileName.includes("Donkey Kong Country 3")
+    );
+    expect(gbaDkc3?.coverUrl).toContain(
+      "Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Donkey%20Kong%20Country%203%20(USA).png"
+    );
   });
 
   it("achieves 148/148 O(1) incremental cache hits against the live lockfile", async () => {
@@ -157,6 +168,26 @@ describe("Incremental Delta Sync & Future Console Auto-Discovery (Synthetic Temp
       expect(run3.cacheMisses).toBe(1);
       expect(run3.catalog.activeConsoles).toEqual(["nes", "n64", "megadrive"]);
       expect(run3.catalog.totalPlayableGames).toBe(3);
+
+      // Run 4: multi-disc PS1 siblings (Disc 1 Leon + Disc 2 Claire) merge into 1 entry with 2 discs
+      const ps1Dir = path.join(tmpRoot, "PlayStation 1");
+      await mkdir(ps1Dir, { recursive: true });
+      await writeFile(
+        path.join(ps1Dir, "Resident_Evil_2(E)(Disc_1)(Leon)[SLES-00972].iso"),
+        Buffer.alloc(4096, 0x11)
+      );
+      await writeFile(
+        path.join(ps1Dir, "Resident_Evil_2(E)(Disc_2)(Claire)[SLES-00973].iso"),
+        Buffer.alloc(4096, 0x22)
+      );
+      const run4 = await runLibrarySyncPipeline({
+        workspaceRoot: tmpRoot,
+        writeOutputs: true,
+      });
+      const re2 = run4.catalog.games.find((g) => g.consoleId === "ps1");
+      expect(re2?.isMultiDisc).toBe(true);
+      expect(re2?.discs).toHaveLength(2);
+      expect(re2?.discs.map((d) => d.discNumber)).toEqual([1, 2]);
     } finally {
       await rm(tmpRoot, { recursive: true, force: true });
     }
