@@ -1,0 +1,2062 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-04T22:49:18.542Z",
+  "entries": {
+    "Game Boy Advance/Bomber-Man Tournament GBA.zip": {
+      "relativePath": "Game Boy Advance/Bomber-Man Tournament GBA.zip",
+      "sizeBytes": 2484780,
+      "mtimeMs": 1729816190672,
+      "partialSha256": "c234dce012febd528aac279db376529660d78440642e9b9616d070eb6f9b7821",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Bomber-Man Tournament # GBA.GBA",
+      "innerFiles": [
+        "Bomber-Man Tournament # GBA.GBA"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Classic NES - Donkey Kong GBA.zip": {
+      "relativePath": "Game Boy Advance/Classic NES - Donkey Kong GBA.zip",
+      "sizeBytes": 4052449,
+      "mtimeMs": 1729815692206,
+      "partialSha256": "ea0f928a7500499f0064a318e66e59d34e0332971ff373914042a8b507f69cbb",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Classic NES - Donkey Kong # GBA.GBA",
+      "innerFiles": [
+        "Classic NES - Donkey Kong # GBA.GBA"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Digimon Battle Spirit GBA.zip": {
+      "relativePath": "Game Boy Advance/Digimon Battle Spirit GBA.zip",
+      "sizeBytes": 1233850,
+      "mtimeMs": 1729815379015,
+      "partialSha256": "cd0fd7ad066c3b25ac05019e36cbe6e0daab6b78e927d4fa95b8f4001331f46f",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Digimon Battle Spirit # GBA.GBA",
+      "innerFiles": [
+        "Digimon Battle Spirit # GBA.GBA"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Donkey Kong Country 3 GBA.zip": {
+      "relativePath": "Game Boy Advance/Donkey Kong Country 3 GBA.zip",
+      "sizeBytes": 11955637,
+      "mtimeMs": 1729815858924,
+      "partialSha256": "1387e10571a9baf6a405d6bb9069ea350ae16f22cec962899e2ba9b087206c95",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Donkey Kong Country 3 # GBA.GBA",
+      "innerFiles": [
+        "Donkey Kong Country 3 # GBA.GBA"
+      ],
+      "uncompressedBytes": 16777216,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Grand Theft Auto Advance (U).zip": {
+      "relativePath": "Game Boy Advance/Grand Theft Auto Advance (U).zip",
+      "sizeBytes": 5936360,
+      "mtimeMs": 1729810113918,
+      "partialSha256": "8d57acc741f1ddb3fb40dcaa569d1082289b714e1da109de6a7841a64c7facb5",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Grand Theft Auto Advance (U).gba",
+      "innerFiles": [
+        "Grand Theft Auto Advance (U).gba"
+      ],
+      "uncompressedBytes": 16777216,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Jackie Chan Adventures - Legend of The Dark Hand (U) [!].zip": {
+      "relativePath": "Game Boy Advance/Jackie Chan Adventures - Legend of The Dark Hand (U) [!].zip",
+      "sizeBytes": 2283490,
+      "mtimeMs": 1729816144148,
+      "partialSha256": "c948cc3020c4b40483c5003dcc12e953162f8e82f4a164f6faa1adb936676c96",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Jackie Chan Adventures - Legend of The Dark Hand (U) [!].gba",
+      "innerFiles": [
+        "Jackie Chan Adventures - Legend of The Dark Hand (U) [!].gba"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Legend of Zelda, The - The Minish Cap (U).zip": {
+      "relativePath": "Game Boy Advance/Legend of Zelda, The - The Minish Cap (U).zip",
+      "sizeBytes": 7586161,
+      "mtimeMs": 1729809814390,
+      "partialSha256": "d9301b3d4784b7bb2cd5b466a0228fe15887d1aafc8c049980bc7c8cf31fe080",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Legend of Zelda, The - The Minish Cap (U).gba",
+      "innerFiles": [
+        "Legend of Zelda, The - The Minish Cap (U).gba"
+      ],
+      "uncompressedBytes": 16777216,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/LEGO Star Wars - The Video Game (UE) (M7).zip": {
+      "relativePath": "Game Boy Advance/LEGO Star Wars - The Video Game (UE) (M7).zip",
+      "sizeBytes": 12870101,
+      "mtimeMs": 1729815631784,
+      "partialSha256": "c9979ac7912cea312aadaca0c3126186ba53e018c0896dc67c55e01764b96f83",
+      "containerFormat": "zip",
+      "primaryInnerFile": "LEGO Star Wars - The Video Game (UE) (M7).gba",
+      "innerFiles": [
+        "LEGO Star Wars - The Video Game (UE) (M7).gba"
+      ],
+      "uncompressedBytes": 16777216,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon - Emerald Version (U).zip": {
+      "relativePath": "Game Boy Advance/Pokemon - Emerald Version (U).zip",
+      "sizeBytes": 13958095,
+      "mtimeMs": 1729809357209,
+      "partialSha256": "24e9c7fa0cce2a6fc5116f6ca0830c807807ce2f0f6ae2e3e1510e88eba26e10",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Pokemon - Emerald Version (U).gba",
+      "innerFiles": [
+        "Pokemon - Emerald Version (U).gba",
+        "1986 - Pokemon Emerald (U)(TrashMan).gba"
+      ],
+      "uncompressedBytes": 33554432,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon - Fire Red Version (U) (V1.1).zip": {
+      "relativePath": "Game Boy Advance/Pokemon - Fire Red Version (U) (V1.1).zip",
+      "sizeBytes": 5328420,
+      "mtimeMs": 1729809184853,
+      "partialSha256": "e3630a0ffa05c54c382cb3e0ea60a89dc28beb1a2165e489a972095c86901ad5",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Pokemon - Fire Red Version (U) (V1.1).gba",
+      "innerFiles": [
+        "Pokemon - Fire Red Version (U) (V1.1).gba"
+      ],
+      "uncompressedBytes": 16777216,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon - Leaf Green Version (U) (V1.1).zip": {
+      "relativePath": "Game Boy Advance/Pokemon - Leaf Green Version (U) (V1.1).zip",
+      "sizeBytes": 5329069,
+      "mtimeMs": 1729809707623,
+      "partialSha256": "3e4fb020c8bb258f615f8e61b19914cca442eaf13c9035c6c075b2fd2f9dbde5",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Pokemon - Leaf Green Version (U) (V1.1).gba",
+      "innerFiles": [
+        "Pokemon - Leaf Green Version (U) (V1.1).gba"
+      ],
+      "uncompressedBytes": 16777216,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon - Ruby Version (U) (V1.1).zip": {
+      "relativePath": "Game Boy Advance/Pokemon - Ruby Version (U) (V1.1).zip",
+      "sizeBytes": 4939029,
+      "mtimeMs": 1729809618218,
+      "partialSha256": "57cf9bc50ac55f9d0ffa547e8a99789e901e687f66a89dd309ebac27c13c5f79",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Pokemon - Ruby Version (U) (V1.1).gba",
+      "innerFiles": [
+        "Pokemon - Ruby Version (U) (V1.1).gba"
+      ],
+      "uncompressedBytes": 16777216,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon - Sapphire Version (U) (V1.1).zip": {
+      "relativePath": "Game Boy Advance/Pokemon - Sapphire Version (U) (V1.1).zip",
+      "sizeBytes": 5342200,
+      "mtimeMs": 1729814680906,
+      "partialSha256": "5a29a6159b81eddcd7da886c7390d64f64d45f3f54f319744e3d3eec652d0f25",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Pokemon - Sapphire Version (U) (V1.1).gba",
+      "innerFiles": [
+        "Pokemon - Sapphire Version (U) (V1.1).gba",
+        "Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2.zip"
+      ],
+      "uncompressedBytes": 17179082,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2.zip": {
+      "relativePath": "Game Boy Advance/Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2.zip",
+      "sizeBytes": 401866,
+      "mtimeMs": 1729814672128,
+      "partialSha256": "2c656c2b6713c3877e7ddbfb2880bef3e39f6ee8d47da8a09a477d829e6bb704",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Goomba V2.2 - Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack).gba",
+      "innerFiles": [
+        "Goomba V2.2 - Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack).gba"
+      ],
+      "uncompressedBytes": 1092512,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon Jupiter - 6.04 (Ruby Hack).zip": {
+      "relativePath": "Game Boy Advance/Pokemon Jupiter - 6.04 (Ruby Hack).zip",
+      "sizeBytes": 2179492,
+      "mtimeMs": 1729809753130,
+      "partialSha256": "10d7912f0e118dd47e90bbeaf1e1842e1f64db95f116acc485f1444b03001d33",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Pokmon Jupiter Version 6.ips",
+      "innerFiles": [
+        "Pokmon Jupiter Version 6.ips"
+      ],
+      "uncompressedBytes": 3904094,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon White Version by MB Hacks (Blue Hack)_GoombaV2.2 .zip": {
+      "relativePath": "Game Boy Advance/Pokemon White Version by MB Hacks (Blue Hack)_GoombaV2.2 .zip",
+      "sizeBytes": 400446,
+      "mtimeMs": 1729814933165,
+      "partialSha256": "463438f1e7ca2642514f07f14e04af0264530a31e42c3fe09cf26b1811d43090",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Goomba V2.2 - Pokemon White Version by MB Hacks (Blue Hack).gba",
+      "innerFiles": [
+        "Goomba V2.2 - Pokemon White Version by MB Hacks (Blue Hack).gba"
+      ],
+      "uncompressedBytes": 1092512,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Pokemon-Ultra-Violet-Rom-v1.22-GBA-65637.zip": {
+      "relativePath": "Game Boy Advance/Pokemon-Ultra-Violet-Rom-v1.22-GBA-65637.zip",
+      "sizeBytes": 21228868,
+      "mtimeMs": 1729809567562,
+      "partialSha256": "2f3bbca5967279934ccc3fd1915ce07a2de6e625304d2db31e8de7472cc620d2",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Setup_10024.exe",
+      "innerFiles": [
+        "Setup_10024.exe"
+      ],
+      "uncompressedBytes": 69713832,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Prince of Persia - The Sands of Time (U) (M3).zip": {
+      "relativePath": "Game Boy Advance/Prince of Persia - The Sands of Time (U) (M3).zip",
+      "sizeBytes": 5172201,
+      "mtimeMs": 1729815437529,
+      "partialSha256": "a81ca707bb514e378b7c7092e3555c2b721a48f7e4e5167bce4aa81d9d8ee2b2",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Prince of Persia - The Sands of Time (U) (M3).gba",
+      "innerFiles": [
+        "Prince of Persia - The Sands of Time (U) (M3).gba"
+      ],
+      "uncompressedBytes": 8388608,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Super Mario Advance 2 - Super Mario World (U) [!].zip": {
+      "relativePath": "Game Boy Advance/Super Mario Advance 2 - Super Mario World (U) [!].zip",
+      "sizeBytes": 1568207,
+      "mtimeMs": 1729810007528,
+      "partialSha256": "fc65e52a478548d943f262a6d2166db0a128cbf41906553e8e7a376c9199a5fd",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario Advance 2 - Super Mario World (U) [!].gba",
+      "innerFiles": [
+        "Super Mario Advance 2 - Super Mario World (U) [!].gba"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Super Mario Advance 3 - Yoshi's Island (U) [!].zip": {
+      "relativePath": "Game Boy Advance/Super Mario Advance 3 - Yoshi's Island (U) [!].zip",
+      "sizeBytes": 2601131,
+      "mtimeMs": 1729815282364,
+      "partialSha256": "a6a8c83f9157fbdb957c0d901227489c04774c631ec10803af7b0f71649fc72e",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario Advance 3 - Yoshi's Island (U) [!].gba",
+      "innerFiles": [
+        "Super Mario Advance 3 - Yoshi's Island (U) [!].gba"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Super Mario Advance 4 - Super Mario Bros. 3 (U) (V1.1).zip": {
+      "relativePath": "Game Boy Advance/Super Mario Advance 4 - Super Mario Bros. 3 (U) (V1.1).zip",
+      "sizeBytes": 2435218,
+      "mtimeMs": 1729809784685,
+      "partialSha256": "5c764c16d496205a568984089f871fd9bd9553a556ba6b59304a483d066514c4",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario Advance 4 - Super Mario Bros. 3 (U) (V1.1).gba",
+      "innerFiles": [
+        "Super Mario Advance 4 - Super Mario Bros. 3 (U) (V1.1).gba"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "gba"
+    },
+    "Game Boy Advance/Teenage Mutant Ninja Turtles Double Pack (U) (M5).zip": {
+      "relativePath": "Game Boy Advance/Teenage Mutant Ninja Turtles Double Pack (U) (M5).zip",
+      "sizeBytes": 7958370,
+      "mtimeMs": 1729815997778,
+      "partialSha256": "a1d3769e8f7888768664daa8e60ac86dca3974fa5bdfba4ce10816b9139ff9db",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Teenage Mutant Ninja Turtles Double Pack (U) (M5).gba",
+      "innerFiles": [
+        "Teenage Mutant Ninja Turtles Double Pack (U) (M5).gba"
+      ],
+      "uncompressedBytes": 16777216,
+      "detectedConsoleId": "gba"
+    },
+    "Nintendo/1200-in-1 (J) [p1].zip": {
+      "relativePath": "Nintendo/1200-in-1 (J) [p1].zip",
+      "sizeBytes": 324038,
+      "mtimeMs": 1730300722420,
+      "partialSha256": "7be2fa17d95841217b9c5d1a4077803b829a540acec69e8d5f7f1aaceb825c02",
+      "containerFormat": "zip",
+      "primaryInnerFile": "1200-in-1 (J) [p1].nes",
+      "innerFiles": [
+        "1200-in-1 (J) [p1].nes"
+      ],
+      "uncompressedBytes": 524304,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/64-in-1 (J) [p1].zip": {
+      "relativePath": "Nintendo/64-in-1 (J) [p1].zip",
+      "sizeBytes": 970864,
+      "mtimeMs": 1730300695621,
+      "partialSha256": "1e6eda7a39b3bc49a89010a1ccb148da80db3c1cc44a60f3a9ba0cdf7eb44ca8",
+      "containerFormat": "zip",
+      "primaryInnerFile": "64-in-1 (J) [p1].nes",
+      "innerFiles": [
+        "64-in-1 (J) [p1].nes"
+      ],
+      "uncompressedBytes": 1572880,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Contra (U).zip": {
+      "relativePath": "Nintendo/Contra (U).zip",
+      "sizeBytes": 89904,
+      "mtimeMs": 1730300744471,
+      "partialSha256": "5a1652ef4cc44b5f2d2a96a15d55ec09ceca1bbbd7785f85792b31dca1ca2064",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Contra (U).nes",
+      "innerFiles": [
+        "Contra (U).nes"
+      ],
+      "uncompressedBytes": 131088,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Donkey Kong Classics (U).zip": {
+      "relativePath": "Nintendo/Donkey Kong Classics (U).zip",
+      "sizeBytes": 31614,
+      "mtimeMs": 1730301184236,
+      "partialSha256": "8a13c97018dfd0c78d7a524e0b7b463aed1fb84854dd4d798b5e4e06a5c7edca",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Donkey Kong Classics (U).nes",
+      "innerFiles": [
+        "Donkey Kong Classics (U).nes"
+      ],
+      "uncompressedBytes": 65552,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Kirby's Adventure (E).nes": {
+      "relativePath": "Nintendo/Kirby's Adventure (E).nes",
+      "sizeBytes": 786448,
+      "mtimeMs": 1730301237061,
+      "partialSha256": "160e21056ea89a5fa632d6186f5290ee9d19bcf3dbc582572c72b6557f6c49ee",
+      "containerFormat": "nes",
+      "primaryInnerFile": "Kirby's Adventure (E).nes",
+      "innerFiles": [],
+      "uncompressedBytes": 786448,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Street Fighter 3.zip": {
+      "relativePath": "Nintendo/Street Fighter 3.zip",
+      "sizeBytes": 307568,
+      "mtimeMs": 1730301064459,
+      "partialSha256": "4a5062854f41be9fd3e313efd867ec0eb68d93b0e670ff75637c4fb17de109bd",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Street Fighter 3.nes",
+      "innerFiles": [
+        "Street Fighter 3.nes"
+      ],
+      "uncompressedBytes": 655376,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Super Mario Bros (E).zip": {
+      "relativePath": "Nintendo/Super Mario Bros (E).zip",
+      "sizeBytes": 31529,
+      "mtimeMs": 1730300619802,
+      "partialSha256": "fa39a950cb86550907ac0e81f67337853278052e269117150d8995c675c1e21f",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario Bros (E).nes",
+      "innerFiles": [
+        "Super Mario Bros (E).nes"
+      ],
+      "uncompressedBytes": 40976,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Super Mario Bros 2 (E) [!].zip": {
+      "relativePath": "Nintendo/Super Mario Bros 2 (E) [!].zip",
+      "sizeBytes": 78092,
+      "mtimeMs": 1730300874496,
+      "partialSha256": "0ce339a090b7ff925bab6295e523651541e542b04a22f13ff1ebc05bb67bff00",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario Bros 2 (E) [!].nes",
+      "innerFiles": [
+        "Super Mario Bros 2 (E) [!].nes"
+      ],
+      "uncompressedBytes": 262160,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Super Mario Bros 3 (PC10).zip": {
+      "relativePath": "Nintendo/Super Mario Bros 3 (PC10).zip",
+      "sizeBytes": 231781,
+      "mtimeMs": 1730301086270,
+      "partialSha256": "d66497f6285c13f83bc1ad0fb57aed6af3c26ad6ed9f5d76863cafcae2269f66",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario Bros 3 (PC10).nes",
+      "innerFiles": [
+        "Super Mario Bros 3 (PC10).nes"
+      ],
+      "uncompressedBytes": 401424,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Super Mario World.zip": {
+      "relativePath": "Nintendo/Super Mario World.zip",
+      "sizeBytes": 463412,
+      "mtimeMs": 1730301370689,
+      "partialSha256": "7b1bf4e3da2647c27c7e621c34b7fa9ee82e592277af68543ceb2f2b70a09b6a",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario World.nes",
+      "innerFiles": [
+        "Super Mario World.nes",
+        "Donkey Kong Classics (U).zip",
+        "Super Mario Bros 3 (PC10).zip"
+      ],
+      "uncompressedBytes": 1049843,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Tetris (U) [!].zip": {
+      "relativePath": "Nintendo/Tetris (U) [!].zip",
+      "sizeBytes": 25361,
+      "mtimeMs": 1730300899704,
+      "partialSha256": "dc67329a85f4cdac6defdc19e59278675b0e6337b7954d419b0ea2b92c88d424",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Tetris (U) [!].nes",
+      "innerFiles": [
+        "Tetris (U) [!].nes"
+      ],
+      "uncompressedBytes": 49168,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/VS Super Mario Bros (VS).zip": {
+      "relativePath": "Nintendo/VS Super Mario Bros (VS).zip",
+      "sizeBytes": 36606,
+      "mtimeMs": 1730300825824,
+      "partialSha256": "6251a06800398a45e805a820a93776b92011965f55e92fde87a50f8e768c6a15",
+      "containerFormat": "zip",
+      "primaryInnerFile": "VS Super Mario Bros (VS).nes",
+      "innerFiles": [
+        "VS Super Mario Bros (VS).nes"
+      ],
+      "uncompressedBytes": 49168,
+      "detectedConsoleId": "nes"
+    },
+    "Nintendo/Zelda - The Legend of Zelda.zip": {
+      "relativePath": "Nintendo/Zelda - The Legend of Zelda.zip",
+      "sizeBytes": 65862,
+      "mtimeMs": 1730300805241,
+      "partialSha256": "7a4b737841e02f2e977f75cc694c9c753ab042435df05c4e23fdb5b21307e0ff",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Legend of Zelda, The (U) (PRG1) [!].nes",
+      "innerFiles": [
+        "Legend of Zelda, The (U) (PRG1) [!].nes",
+        "freeroms.htm"
+      ],
+      "uncompressedBytes": 131485,
+      "detectedConsoleId": "nes"
+    },
+    "PlayStation 1/007 - The World Is Not Enough (USA).7z": {
+      "relativePath": "PlayStation 1/007 - The World Is Not Enough (USA).7z",
+      "sizeBytes": 398245496,
+      "mtimeMs": 1729789928000,
+      "partialSha256": "6f41126cca03db07542c3d0e41b51859044abcdcc2b1862d9d3c1b34738a7fc2",
+      "containerFormat": "7z",
+      "primaryInnerFile": "007 - The World Is Not Enough (USA).cue",
+      "innerFiles": [
+        "007 - The World Is Not Enough (USA).bin",
+        "007 - The World Is Not Enough (USA).cue"
+      ],
+      "uncompressedBytes": 726429413,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Bomberman - Party Edition (USA).7z": {
+      "relativePath": "PlayStation 1/Bomberman - Party Edition (USA).7z",
+      "sizeBytes": 231414318,
+      "mtimeMs": 1731085685344,
+      "partialSha256": "b259e90ad83c00daa34b80a11b378e0da6b21f4cc7f231803845030d99f43aa3",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Bomberman - Party Edition (USA).cue",
+      "innerFiles": [
+        "Bomberman - Party Edition (USA).bin",
+        "Bomberman - Party Edition (USA).cue"
+      ],
+      "uncompressedBytes": 660770977,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Bomberman World [NTSC-U] [SLUS-00680].7z": {
+      "relativePath": "PlayStation 1/Bomberman World [NTSC-U] [SLUS-00680].7z",
+      "sizeBytes": 302534845,
+      "mtimeMs": 1729784937000,
+      "partialSha256": "cba804a231cb2ca43a1f9676c0c9b192847e2f71ae9b855106df5410b7d20d01",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Bomberman World (USA).cue",
+      "innerFiles": [
+        "Bomberman World (USA).bin",
+        "Bomberman World (USA).cue"
+      ],
+      "uncompressedBytes": 657809799,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Castlevania-Symphony of the Night[U] [SLUS-00067].rar": {
+      "relativePath": "PlayStation 1/Castlevania-Symphony of the Night[U] [SLUS-00067].rar",
+      "sizeBytes": 368509351,
+      "mtimeMs": 1730371532028,
+      "partialSha256": "bdb31ee404eb9250baf009285f9c1f8940436096452a2042b734b565fc15b9b4",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Castlevania - Symphony of the Night (USA).cue",
+      "innerFiles": [
+        "Castlevania - Symphony of the Night (USA) (Track 1).bin",
+        "Castlevania - Symphony of the Night (USA) (Track 2).bin",
+        "Castlevania - Symphony of the Night (USA).cue"
+      ],
+      "uncompressedBytes": 583331532,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Crash Bandicoot - Warped (USA).7z": {
+      "relativePath": "PlayStation 1/Crash Bandicoot - Warped (USA).7z",
+      "sizeBytes": 80640246,
+      "mtimeMs": 1729373053435,
+      "partialSha256": "c07f0ef66831065e2646e95fc0de96ee15b1aee840d1cefdc65510265e50867d",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Crash Bandicoot - Warped (USA)/Crash Bandicoot - Warped (USA).cue",
+      "innerFiles": [
+        "Crash Bandicoot - Warped (USA)/Crash Bandicoot - Warped (USA).bin",
+        "Crash Bandicoot - Warped (USA)/Crash Bandicoot - Warped (USA).cue",
+        "Vimm's Lair.txt"
+      ],
+      "uncompressedBytes": 285131115,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Crash Bandicoot [NTSC-U] [SCUS-94900].rar": {
+      "relativePath": "PlayStation 1/Crash Bandicoot [NTSC-U] [SCUS-94900].rar",
+      "sizeBytes": 429315186,
+      "mtimeMs": 1729786187000,
+      "partialSha256": "b9c2cbf6716255623159913799112a604f07d4466ed520eaf257680ad700f5b5",
+      "containerFormat": "rar4",
+      "primaryInnerFile": "Crash Bandicoot [NTSC-U] [SCUS-94900].cue",
+      "innerFiles": [
+        "Crash Bandicoot [NTSC-U] [SCUS-94900].bin.ecm",
+        "Crash Bandicoot [NTSC-U] [SCUS-94900].cue"
+      ],
+      "uncompressedBytes": 556297189,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Crash Bash (USA).7z": {
+      "relativePath": "PlayStation 1/Crash Bash (USA).7z",
+      "sizeBytes": 49573142,
+      "mtimeMs": 1729372129905,
+      "partialSha256": "4e2c92f909fbe15f9e8dd07c2add1647f5c255380d52116513b39edc1c8cd585",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Crash Bash (USA)/Crash Bash (USA).cue",
+      "innerFiles": [
+        "Crash Bash (USA)/Crash Bash (USA).bin",
+        "Crash Bash (USA)/Crash Bash (USA).cue",
+        "Vimm's Lair.txt"
+      ],
+      "uncompressedBytes": 178220913,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Crash Team Racing [U] [SCUS-94426].rar": {
+      "relativePath": "PlayStation 1/Crash Team Racing [U] [SCUS-94426].rar",
+      "sizeBytes": 280789156,
+      "mtimeMs": 1729953620068,
+      "partialSha256": "f327fdde490120468fa3d0dbfab11f588b60c829908f6202d0d1c4c2c4266f59",
+      "containerFormat": "7z",
+      "primaryInnerFile": "CTR - Crash Team Racing (USA).cue",
+      "innerFiles": [
+        "CTR - Crash Team Racing (USA).bin",
+        "CTR - Crash Team Racing (USA).cue"
+      ],
+      "uncompressedBytes": 605698895,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Demolition Racer [U] [SLUS-00969].rar": {
+      "relativePath": "PlayStation 1/Demolition Racer [U] [SLUS-00969].rar",
+      "sizeBytes": 190566452,
+      "mtimeMs": 1730160556953,
+      "partialSha256": "5db9b5d786f8b556937cd5af547cb713db59c65fce532bd28f10cb893d01c96e",
+      "containerFormat": "rar4",
+      "primaryInnerFile": "Demolition Racer [U] [SLUS-00969]/SLUS00969/EBOOT.PBP",
+      "innerFiles": [
+        "Demolition Racer [U] [SLUS-00969]/Demolition Racer [U] [SLUS-00969]-front.jpg",
+        "Demolition Racer [U] [SLUS-00969]/SLUS00969/EBOOT.PBP"
+      ],
+      "uncompressedBytes": 190566071,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Digimon World 3 [NTSC-U] [SLUS-01436].7z": {
+      "relativePath": "PlayStation 1/Digimon World 3 [NTSC-U] [SLUS-01436].7z",
+      "sizeBytes": 354706869,
+      "mtimeMs": 1730057752546,
+      "partialSha256": "a927a0bb181ff3c4ab6b7206913aae5e3a1eedd28397d4b6ee150d8919b4f9a7",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Digimon World 3 (USA).cue",
+      "innerFiles": [
+        "Digimon World 3 (USA).bin",
+        "Digimon World 3 (USA).cue"
+      ],
+      "uncompressedBytes": 647526855,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Dragon Ball GT -Final_Bout_(E)_[SLES-03735].7z": {
+      "relativePath": "PlayStation 1/Dragon Ball GT -Final_Bout_(E)_[SLES-03735].7z",
+      "sizeBytes": 53678050,
+      "mtimeMs": 1730569008219,
+      "partialSha256": "ae41667c7f78452a9aad24c1a6037936eaa41fa395f136038ab508c82c09a595",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Dragon Ball GT - Final Bout (USA).cue",
+      "innerFiles": [
+        "Dragon Ball GT - Final Bout (USA).bin",
+        "Dragon Ball GT - Final Bout (USA).cue"
+      ],
+      "uncompressedBytes": 158811843,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Dragon Warrior VII (USA) (Disc 1).zip": {
+      "relativePath": "PlayStation 1/Dragon Warrior VII (USA) (Disc 1).zip",
+      "sizeBytes": 549351960,
+      "mtimeMs": 1730213953611,
+      "partialSha256": "1992c2a7c48710fa62f535f94fa956d2e2aadd212d0144ca061eb3dc7e8833ad",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Dragon Warrior VII (USA) (Disc 1)/Dragon Warrior VII (USA) (Disc 1).cue",
+      "innerFiles": [
+        "Dragon Warrior VII (USA) (Disc 1)/Dragon Warrior VII (USA) (Disc 1).bin",
+        "Dragon Warrior VII (USA) (Disc 1)/Dragon Warrior VII (USA) (Disc 1).cue"
+      ],
+      "uncompressedBytes": 711567123,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Driver (E) [SLES-01816].7z": {
+      "relativePath": "PlayStation 1/Driver (E) [SLES-01816].7z",
+      "sizeBytes": 312799745,
+      "mtimeMs": 1730054352833,
+      "partialSha256": "be75b7c815a75882b1f2f03065bf4c62f6c2ae98c4ee9b5ffb59d54ad7e69fbd",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Driver (E) [SLES-01816].bin.ecm",
+      "innerFiles": [
+        "Driver (E) [SLES-01816].bin.ecm"
+      ],
+      "uncompressedBytes": 666939385,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Driver_2_[Disc1of2]_[U]_[SLUS-01161] (1).rar": {
+      "relativePath": "PlayStation 1/Driver_2_[Disc1of2]_[U]_[SLUS-01161] (1).rar",
+      "sizeBytes": 357212520,
+      "mtimeMs": 1729693009813,
+      "partialSha256": "b2ca006c031e590624f791b6d34b01a09b93b3cb012f1a647f505be85410ffc5",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Driver 2 (USA) (Disc 1) (v1.0).cue",
+      "innerFiles": [
+        "Driver 2 (USA) (Disc 1) (v1.0).bin",
+        "Driver 2 (USA) (Disc 1) (v1.0).cue"
+      ],
+      "uncompressedBytes": 647265792,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Final Fantasy VII (E)_(Disc_1)_[SCES-00867].7z": {
+      "relativePath": "PlayStation 1/Final Fantasy VII (E)_(Disc_1)_[SCES-00867].7z",
+      "sizeBytes": 416900518,
+      "mtimeMs": 1729548016000,
+      "partialSha256": "3487de517222c0af4be52c65e7d88b675eb49814252b597e97a6529574f7a73a",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Final Fantasy VII (E) (Disc 1) [SCES-00867].bin.ecm",
+      "innerFiles": [
+        "Final Fantasy VII (E) (Disc 1) [SCES-00867].bin.ecm"
+      ],
+      "uncompressedBytes": 662632957,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Front Mission 3 (USA).7z": {
+      "relativePath": "PlayStation 1/Front Mission 3 (USA).7z",
+      "sizeBytes": 320620655,
+      "mtimeMs": 1731099341863,
+      "partialSha256": "fcf49377ce3d6b040907f54a95c7ffaa9f2f5116683acd6c5b10ab75d92813e1",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Front Mission 3 (USA).cue",
+      "innerFiles": [
+        "Front Mission 3 (USA).bin",
+        "Front Mission 3 (USA).cue"
+      ],
+      "uncompressedBytes": 616837959,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Gran Turismo 2 - Simulation Mode [NTSC-U] [SCUS-94488].rar": {
+      "relativePath": "PlayStation 1/Gran Turismo 2 - Simulation Mode [NTSC-U] [SCUS-94488].rar",
+      "sizeBytes": 426038026,
+      "mtimeMs": 1730033123702,
+      "partialSha256": "5c6c1823c11dabeba810b8dde4311710309547444c2727ebb4246e20de5839c3",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Gran Turismo 2 (USA) (Simulation Mode) (v1.0).cue",
+      "innerFiles": [
+        "Gran Turismo 2 (USA) (Simulation Mode) (v1.0).bin",
+        "Gran Turismo 2 (USA) (Simulation Mode) (v1.0).cue"
+      ],
+      "uncompressedBytes": 680497215,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Grand Theft Auto 2 [NTSC-U] [SLUS-00789].rar": {
+      "relativePath": "PlayStation 1/Grand Theft Auto 2 [NTSC-U] [SLUS-00789].rar",
+      "sizeBytes": 373153626,
+      "mtimeMs": 1729719778754,
+      "partialSha256": "9585062964fdfaa9f46eadb6ba5eb97cc8bbc747620f4412ba3910e5c8d92167",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Grand Theft Auto 2 (USA).cue",
+      "innerFiles": [
+        "Grand Theft Auto 2 (USA).bin",
+        "Grand Theft Auto 2 (USA).cue"
+      ],
+      "uncompressedBytes": 545798154,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Grand_Theft_Auto__NTSC-U___SLUS-00106_.rar": {
+      "relativePath": "PlayStation 1/Grand_Theft_Auto__NTSC-U___SLUS-00106_.rar",
+      "sizeBytes": 620744573,
+      "mtimeMs": 1730057398659,
+      "partialSha256": "5afab6d06c624a35404a424d7a5fb529c2486b9361a7529e080cec98e39aca54",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Grand Theft Auto (USA).cue",
+      "innerFiles": [
+        "Grand Theft Auto (USA) (Track 01).bin",
+        "Grand Theft Auto (USA) (Track 02).bin",
+        "Grand Theft Auto (USA) (Track 03).bin",
+        "Grand Theft Auto (USA) (Track 04).bin",
+        "Grand Theft Auto (USA) (Track 05).bin",
+        "Grand Theft Auto (USA) (Track 06).bin",
+        "Grand Theft Auto (USA) (Track 07).bin",
+        "Grand Theft Auto (USA) (Track 08).bin",
+        "Grand Theft Auto (USA) (Track 09).bin",
+        "Grand Theft Auto (USA) (Track 10).bin",
+        "Grand Theft Auto (USA) (Track 11).bin",
+        "Grand Theft Auto (USA).cue"
+      ],
+      "uncompressedBytes": 715672533,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Harry Potter and the Chamber of Secrets (E) (En,Fr,Es).7z": {
+      "relativePath": "PlayStation 1/Harry Potter and the Chamber of Secrets (E) (En,Fr,Es).7z",
+      "sizeBytes": 345609099,
+      "mtimeMs": 1730407159094,
+      "partialSha256": "3b8435d8f05538f953b612ef4082d25ab75715bb13891ff64b5086108c97a259",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Harry Potter and the Chamber of Secrets (USA) (En,Fr,Es).cue",
+      "innerFiles": [
+        "Harry Potter and the Chamber of Secrets (USA) (En,Fr,Es).bin",
+        "Harry Potter and the Chamber of Secrets (USA) (En,Fr,Es).cue"
+      ],
+      "uncompressedBytes": 706420970,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Hugo (Germany).7z": {
+      "relativePath": "PlayStation 1/Hugo (Germany).7z",
+      "sizeBytes": 174669668,
+      "mtimeMs": 1730197442214,
+      "partialSha256": "5996114b59106edbbb726f4df7edc4121697605eb942afd9babaefa9e7727468",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Hugo (Germany).cue",
+      "innerFiles": [
+        "Hugo (Germany) (Track 2).bin",
+        "Hugo (Germany) (Track 3).bin",
+        "Hugo (Germany) (Track 4).bin",
+        "Hugo (Germany) (Track 5).bin",
+        "Hugo (Germany) (Track 1).bin",
+        "Hugo (Germany).cue"
+      ],
+      "uncompressedBytes": 356702490,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Inuyasha - A Feudal Fairy Tale (USA) (v1.1).7z": {
+      "relativePath": "PlayStation 1/Inuyasha - A Feudal Fairy Tale (USA) (v1.1).7z",
+      "sizeBytes": 232877861,
+      "mtimeMs": 1730409728153,
+      "partialSha256": "b328e1568449a1340ae4ec6d24a2fc90eb44d2bd50f0fa7e4c3cb4f0b198096a",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Inuyasha - A Feudal Fairy Tale (USA) (v1.1).cue",
+      "innerFiles": [
+        "Inuyasha - A Feudal Fairy Tale (USA) (v1.1).bin",
+        "Inuyasha - A Feudal Fairy Tale (USA) (v1.1).cue"
+      ],
+      "uncompressedBytes": 666629821,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Jackie Chan Stuntmaster [NTSC-U] [SLUS-00684].7z": {
+      "relativePath": "PlayStation 1/Jackie Chan Stuntmaster [NTSC-U] [SLUS-00684].7z",
+      "sizeBytes": 390501614,
+      "mtimeMs": 1729733250265,
+      "partialSha256": "bf2985417adbe0453d280fede0dc38a13db2ebbe44cdf2144ea6416bca1baa81",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Jackie Chan Stuntmaster (USA).cue",
+      "innerFiles": [
+        "Jackie Chan Stuntmaster (USA).bin",
+        "Jackie Chan Stuntmaster (USA).cue"
+      ],
+      "uncompressedBytes": 627972335,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Marvel vs. Capcom - Clashofthe SuperHeroes[01059].rar": {
+      "relativePath": "PlayStation 1/Marvel vs. Capcom - Clashofthe SuperHeroes[01059].rar",
+      "sizeBytes": 239373533,
+      "mtimeMs": 1730038422124,
+      "partialSha256": "198315dc55d00bd7943b02eab3b8f5f4bbd7710eb36fc67708564da4dab028a3",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Marvel vs. Capcom - Clash of Super Heroes (USA).cue",
+      "innerFiles": [
+        "Marvel vs. Capcom - Clash of Super Heroes (USA).bin",
+        "Marvel vs. Capcom - Clash of Super Heroes (USA).cue"
+      ],
+      "uncompressedBytes": 428212289,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Medal of Honor - Underground (USA).7z": {
+      "relativePath": "PlayStation 1/Medal of Honor - Underground (USA).7z",
+      "sizeBytes": 473239639,
+      "mtimeMs": 1729786382000,
+      "partialSha256": "b9165439837c9ff6cf051316f18320918d03afd1a90ba16157691ee1b700355e",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Medal of Honor - Underground (USA).cue",
+      "innerFiles": [
+        "Medal of Honor - Underground (USA).bin",
+        "Medal of Honor - Underground (USA).cue"
+      ],
+      "uncompressedBytes": 748001956,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Metal Slug X (U) [SLUS-01212].7z": {
+      "relativePath": "PlayStation 1/Metal Slug X (U) [SLUS-01212].7z",
+      "sizeBytes": 37077344,
+      "mtimeMs": 1730040326962,
+      "partialSha256": "0f5f60d5510d11bf2f2e82da47cbde9d9fc0eccd444219fe7942450df519a6ea",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Metal Slug X.ccd",
+      "innerFiles": [
+        "Metal Slug X.ccd",
+        "Metal Slug X.img",
+        "Metal Slug X.sub"
+      ],
+      "uncompressedBytes": 108579363,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Mickeys Wild Adventure (Europe).zip": {
+      "relativePath": "PlayStation 1/Mickeys Wild Adventure (Europe).zip",
+      "sizeBytes": 56599241,
+      "mtimeMs": 1730143669000,
+      "partialSha256": "d8c0a21994685ab6f8655a3e5f93dcf88004506cd5377cfa9885bd2b1ba3ba8c",
+      "containerFormat": "zip",
+      "primaryInnerFile": "NPEF00203/EBOOT.PBP",
+      "innerFiles": [
+        "NPEF00203/DOCUMENT.DAT",
+        "NPEF00203/EBOOT.PBP",
+        "NPEF00203/KEYS.BIN"
+      ],
+      "uncompressedBytes": 60619651,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Monster Rancher 2 (USA).7z": {
+      "relativePath": "PlayStation 1/Monster Rancher 2 (USA).7z",
+      "sizeBytes": 104106135,
+      "mtimeMs": 1730143412000,
+      "partialSha256": "03711065a88fc98f2fd953441838ad1b026ac205d8f1b59899c0c150c50edf0c",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Monster Rancher 2 (USA).cue",
+      "innerFiles": [
+        "Monster Rancher 2 (USA).bin",
+        "Monster Rancher 2 (USA).cue"
+      ],
+      "uncompressedBytes": 451280681,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Mortal Kombat Trilogy (U) [SLUS-00330].rar": {
+      "relativePath": "PlayStation 1/Mortal Kombat Trilogy (U) [SLUS-00330].rar",
+      "sizeBytes": 320189868,
+      "mtimeMs": 1730373782834,
+      "partialSha256": "5500b52956a6a24deecdfa8598c8b545b454bca18f443a0b09d72c6f33c1a45e",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Mortal Kombat Trilogy (USA) (v1.1).cue",
+      "innerFiles": [
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 01).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 02).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 03).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 04).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 05).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 06).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 07).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 08).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 09).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 10).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 11).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 12).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 13).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 14).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 15).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 16).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 17).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 18).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 19).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 20).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 21).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 22).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 23).bin",
+        "Mortal Kombat Trilogy (USA) (v1.1) (Track 24).bin"
+      ],
+      "uncompressedBytes": 577194060,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Pepsiman (Japan).zip": {
+      "relativePath": "PlayStation 1/Pepsiman (Japan).zip",
+      "sizeBytes": 142142836,
+      "mtimeMs": 1730374379528,
+      "partialSha256": "7c562a3e73ae9f45e1256220526d3218e5ecaba17d55b2d769479f9524d79d2c",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Pepsiman (Japan)/Pepsiman (Japan).cue",
+      "innerFiles": [
+        "Pepsiman (Japan)/Pepsiman (Japan).cue",
+        "Pepsiman (Japan)/Pepsiman (Japan) (Track 8).bin",
+        "Pepsiman (Japan)/Pepsiman (Japan) (Track 7).bin",
+        "Pepsiman (Japan)/Pepsiman (Japan) (Track 6).bin",
+        "Pepsiman (Japan)/Pepsiman (Japan) (Track 5).bin",
+        "Pepsiman (Japan)/Pepsiman (Japan) (Track 4).bin",
+        "Pepsiman (Japan)/Pepsiman (Japan) (Track 3).bin",
+        "Pepsiman (Japan)/Pepsiman (Japan) (Track 2).bin",
+        "Pepsiman (Japan)/Pepsiman (Japan) (Track 1).bin"
+      ],
+      "uncompressedBytes": 216629470,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Resident Evil 3 - Nemesis [U] [SLUS-00923].7z": {
+      "relativePath": "PlayStation 1/Resident Evil 3 - Nemesis [U] [SLUS-00923].7z",
+      "sizeBytes": 281091660,
+      "mtimeMs": 1729777625000,
+      "partialSha256": "0352f54ea91cc8339ce63cbb0f013ef6e210f83e309e7b93b390ae9f1cd59f7f",
+      "containerFormat": "7z",
+      "primaryInnerFile": "resident evil 3.cue",
+      "innerFiles": [
+        "resident evil 3.bin",
+        "resident evil 3.cue"
+      ],
+      "uncompressedBytes": 722165222,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Resident_Evil_2(E)(Disc_1)(Leon)[SLES-00972].rar": {
+      "relativePath": "PlayStation 1/Resident_Evil_2(E)(Disc_1)(Leon)[SLES-00972].rar",
+      "sizeBytes": 388807337,
+      "mtimeMs": 1729782112000,
+      "partialSha256": "59f134b75970538e022549e033374d85901db666dbe6b02b7ee98828b8bfeb99",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Resident Evil 2 (USA) (Disc 1).cue",
+      "innerFiles": [
+        "Resident Evil 2 (USA) (Disc 1) (Track 1).bin",
+        "Resident Evil 2 (USA) (Disc 1) (Track 2).bin",
+        "Resident Evil 2 (USA) (Disc 1).cue"
+      ],
+      "uncompressedBytes": 656887958,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Sim Theme Park (USA).7z": {
+      "relativePath": "PlayStation 1/Sim Theme Park (USA).7z",
+      "sizeBytes": 268721926,
+      "mtimeMs": 1730207098824,
+      "partialSha256": "d10525a58cd2531b4b09ed96aabc155f527af31735a000b72b2d6c36c329bffa",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Sim Theme Park (USA).cue",
+      "innerFiles": [
+        "Sim Theme Park (USA).bin",
+        "Sim Theme Park (USA).cue"
+      ],
+      "uncompressedBytes": 517040246,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/SimCity 2000 (USA).7z": {
+      "relativePath": "PlayStation 1/SimCity 2000 (USA).7z",
+      "sizeBytes": 34102019,
+      "mtimeMs": 1729780034000,
+      "partialSha256": "72620b52ef95149b826fa483c76bd830ea4ba9e597e8970df098cb48f9fa17f2",
+      "containerFormat": "7z",
+      "primaryInnerFile": "SimCity 2000 (USA).cue",
+      "innerFiles": [
+        "SimCity 2000 (USA).bin",
+        "SimCity 2000 (USA).cue"
+      ],
+      "uncompressedBytes": 100247028,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Space Invaders [NTSC-U] [SLUS-00928].rar": {
+      "relativePath": "PlayStation 1/Space Invaders [NTSC-U] [SLUS-00928].rar",
+      "sizeBytes": 137265172,
+      "mtimeMs": 1730197174199,
+      "partialSha256": "1be7518a9e8d3b4cfc96c269e919b9d50c40cc90b9a1e78a42f4fcec5144a3d4",
+      "containerFormat": "rar4",
+      "primaryInnerFile": "Space Invaders [NTSC-U] [SLUS-00928]/SLUS00928/EBOOT.PBP",
+      "innerFiles": [
+        "Space Invaders [NTSC-U] [SLUS-00928]/SLUS00928/EBOOT.PBP",
+        "Space Invaders [NTSC-U] [SLUS-00928]/Space Invaders [U] [SLUS-00928]-front.jpg"
+      ],
+      "uncompressedBytes": 137264781,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Super Bomberman 5 (Japan).zip": {
+      "relativePath": "PlayStation 1/Super Bomberman 5 (Japan).zip",
+      "sizeBytes": 1181712,
+      "mtimeMs": 1729563740000,
+      "partialSha256": "6e67712504cbf5e143e1212a7c8faed2550adb7248d587042a4f6f63fc4f572b",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Bomberman 5 (Japan).sfc",
+      "innerFiles": [
+        "Super Bomberman 5 (Japan).sfc"
+      ],
+      "uncompressedBytes": 2097152,
+      "detectedConsoleId": "snes"
+    },
+    "PlayStation 1/Syphon Filter (USA) (v1.1).7z": {
+      "relativePath": "PlayStation 1/Syphon Filter (USA) (v1.1).7z",
+      "sizeBytes": 373979368,
+      "mtimeMs": 1729787734000,
+      "partialSha256": "9bd900f0491b6b2b547f2054cb65df31f8bf1d6da1edd7383272c39c71b811d1",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Syphon Filter (USA) (v1.1).cue",
+      "innerFiles": [
+        "Syphon Filter (USA) (v1.1).bin",
+        "Syphon Filter (USA) (v1.1).cue"
+      ],
+      "uncompressedBytes": 733506572,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Tekken 3 (E) [SCES-01237].rar": {
+      "relativePath": "PlayStation 1/Tekken 3 (E) [SCES-01237].rar",
+      "sizeBytes": 420634508,
+      "mtimeMs": 1730556192305,
+      "partialSha256": "16666a7e66a0d6add5c1c9245b29d8965567d898112c15d0572078e46217d1f9",
+      "containerFormat": "rar4",
+      "primaryInnerFile": "Tekken 3 (E) [SCES-01237]/Tekken 3 (E) (Track 1) [SCES-01237].7z",
+      "innerFiles": [
+        "Tekken 3 (E) [SCES-01237]/Tekken 3 (E) (Track 1) [SCES-01237].7z",
+        "Tekken 3 (E) [SCES-01237]/Tekken 3 (E) (Track 2) [SCES-01237].ape",
+        "Tekken 3 (E) [SCES-01237]/Tekken 3 (E) (Track 3) [SCES-01237].ape"
+      ],
+      "uncompressedBytes": 420634132,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Tony Hawk's Pro Skater 2 (USA).7z": {
+      "relativePath": "PlayStation 1/Tony Hawk's Pro Skater 2 (USA).7z",
+      "sizeBytes": 481700533,
+      "mtimeMs": 1729724552216,
+      "partialSha256": "c264b70b75b7ad2bb3c9256b59813ca8a6483b13681cf3dd425b125d1fb5a185",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Tony Hawk's Pro Skater 2 (USA).cue",
+      "innerFiles": [
+        "Tony Hawk's Pro Skater 2 (USA).bin",
+        "Tony Hawk's Pro Skater 2 (USA).cue"
+      ],
+      "uncompressedBytes": 748037232,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Tony Hawk's Pro Skater 4 (USA).7z": {
+      "relativePath": "PlayStation 1/Tony Hawk's Pro Skater 4 (USA).7z",
+      "sizeBytes": 496955133,
+      "mtimeMs": 1730158150389,
+      "partialSha256": "7b0f2ae3bac807bb8826a64a2a6f42e458781e4b8835b60190664feaa34628b6",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Tony Hawk's Pro Skater 4 (USA).cue",
+      "innerFiles": [
+        "Tony Hawk's Pro Skater 4 (USA).bin",
+        "Tony Hawk's Pro Skater 4 (USA).cue"
+      ],
+      "uncompressedBytes": 747317520,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Vigilante 8 - 2nd Offense (USA).7z": {
+      "relativePath": "PlayStation 1/Vigilante 8 - 2nd Offense (USA).7z",
+      "sizeBytes": 598945446,
+      "mtimeMs": 1729782248000,
+      "partialSha256": "e4c48098268a3fb520241bb9d8d509c5f9eb6c1d78abaffea691b4ef642d6189",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Vigilante 8 - 2nd Offense (USA).cue",
+      "innerFiles": [
+        "Vigilante 8 - 2nd Offense (USA) (Track 01).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 02).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 03).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 04).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 05).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 06).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 07).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 08).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 09).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 10).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 11).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 12).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 13).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 14).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 15).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 16).bin",
+        "Vigilante 8 - 2nd Offense (USA) (Track 17).bin",
+        "Vigilante 8 - 2nd Offense (USA).cue"
+      ],
+      "uncompressedBytes": 718152396,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/WipEout 3 (USA).7z": {
+      "relativePath": "PlayStation 1/WipEout 3 (USA).7z",
+      "sizeBytes": 536472385,
+      "mtimeMs": 1730205732500,
+      "partialSha256": "cb72b3736bca4cefca9125a3b8c212404fdf3b02ba5374c2819beaaef5f7122b",
+      "containerFormat": "7z",
+      "primaryInnerFile": "WipEout 3 (USA)/WipEout 3 (USA).cue",
+      "innerFiles": [
+        "CDRomance.url",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 01).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 02).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 03).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 04).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 05).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 06).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 07).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 08).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 09).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 10).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 11).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 12).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 13).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA) (Track 14).bin",
+        "WipEout 3 (USA)/WipEout 3 (USA).cue"
+      ],
+      "uncompressedBytes": 604943090,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/World Soccer Winning Eleven 2002 (Japan).zip": {
+      "relativePath": "PlayStation 1/World Soccer Winning Eleven 2002 (Japan).zip",
+      "sizeBytes": 210197663,
+      "mtimeMs": 1729990854000,
+      "partialSha256": "964faaa172684db404e87ec4d79aa0d1bf3c158b1b3057ae4131ed7c8739d673",
+      "containerFormat": "zip",
+      "primaryInnerFile": "World Soccer Winning Eleven 2002 (Japan)/World Soccer Winning Eleven 2002 (Japan).cue",
+      "innerFiles": [
+        "World Soccer Winning Eleven 2002 (Japan)/World Soccer Winning Eleven 2002 (Japan).cue",
+        "World Soccer Winning Eleven 2002 (Japan)/World Soccer Winning Eleven 2002 (Japan).bin",
+        "World Soccer Winning Eleven 2002 (Japan)/readme.html"
+      ],
+      "uncompressedBytes": 307189512,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Yu-Gi-Oh! Forbidden Memories - 2024-10-20T095606.483.zip.7z": {
+      "relativePath": "PlayStation 1/Yu-Gi-Oh! Forbidden Memories - 2024-10-20T095606.483.zip.7z",
+      "sizeBytes": 96798065,
+      "mtimeMs": 1729429224000,
+      "partialSha256": "fc70f4344dd30f0fc7803557d1a2a4aed842995d3187b726f84920f7a60dd085",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Yu-Gi-Oh! Forbidden Memories (USA)/Yu-Gi-Oh! Forbidden Memories (USA).cue",
+      "innerFiles": [
+        "Yu-Gi-Oh! Forbidden Memories (USA)/Yu-Gi-Oh! Forbidden Memories (USA).bin",
+        "Yu-Gi-Oh! Forbidden Memories (USA)/Yu-Gi-Oh! Forbidden Memories (USA).cue"
+      ],
+      "uncompressedBytes": 517872868,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 1/Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).7z": {
+      "relativePath": "PlayStation 1/Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).7z",
+      "sizeBytes": 30969310,
+      "mtimeMs": 1730156203043,
+      "partialSha256": "4883538dc70965e99bc88b1b3d2ad76abe6a35541a80f979552bff3a61edc505",
+      "containerFormat": "7z",
+      "primaryInnerFile": "Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).cue",
+      "innerFiles": [
+        "Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).bin",
+        "readme.html",
+        "Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).cue"
+      ],
+      "uncompressedBytes": 171501628,
+      "detectedConsoleId": "ps1"
+    },
+    "PlayStation 2/007 - Everything or Nothing (USA).zip": {
+      "relativePath": "PlayStation 2/007 - Everything or Nothing (USA).zip",
+      "sizeBytes": 1991913877,
+      "mtimeMs": 1731950845944,
+      "partialSha256": "e1c934dacc94bbfb59d6980e5075f3c78f248321035c0f2b31a9e62718d592df",
+      "containerFormat": "zip",
+      "primaryInnerFile": "007 - Everything or Nothing (USA).iso",
+      "innerFiles": [
+        "007 - Everything or Nothing (USA).iso"
+      ],
+      "uncompressedBytes": 3489366016,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Bomberman Battles (Japan).zip": {
+      "relativePath": "PlayStation 2/Bomberman Battles (Japan).zip",
+      "sizeBytes": 259327261,
+      "mtimeMs": 1731951219809,
+      "partialSha256": "569cca0944a9ee36cd8fb6a67628df6713c5ca2dbe477d0c4e5b1cc16fc2a994",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Bomberman Battles (Japan).cue",
+      "innerFiles": [
+        "Bomberman Battles (Japan).bin",
+        "Bomberman Battles (Japan).cue"
+      ],
+      "uncompressedBytes": 602838859,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Bomberman Hardball (Europe).zip": {
+      "relativePath": "PlayStation 2/Bomberman Hardball (Europe).zip",
+      "sizeBytes": 277128380,
+      "mtimeMs": 1731952110166,
+      "partialSha256": "2483e0f22da62ac2956ac057237103babaa6cf2f2cca57bc8827d10bfc2bf44c",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Bomberman Hardball (Europe).cue",
+      "innerFiles": [
+        "Bomberman Hardball (Europe).bin",
+        "Bomberman Hardball (Europe).cue"
+      ],
+      "uncompressedBytes": 624159741,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Bomberman Jetters (Japan).zip": {
+      "relativePath": "PlayStation 2/Bomberman Jetters (Japan).zip",
+      "sizeBytes": 732944236,
+      "mtimeMs": 1731952085503,
+      "partialSha256": "19d683caf6cc57e70dddcd6c9b24787db2c20c3819508ac18ad652585e77575e",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Bomberman Jetters (Japan).iso",
+      "innerFiles": [
+        "Bomberman Jetters (Japan).iso"
+      ],
+      "uncompressedBytes": 1274970112,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Bomberman Kart (Japan).zip": {
+      "relativePath": "PlayStation 2/Bomberman Kart (Japan).zip",
+      "sizeBytes": 234760332,
+      "mtimeMs": 1731952200547,
+      "partialSha256": "d1a83301445049d23f6472eb7eb98e3301c67e2d7d5c20e3a5719806a1a4a628",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Bomberman Kart (Japan).cue",
+      "innerFiles": [
+        "Bomberman Kart (Japan).bin",
+        "Bomberman Kart (Japan).cue"
+      ],
+      "uncompressedBytes": 624237352,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Bomberman Land 2 - Game Shijou Saidai no Theme Park (Japan).zip": {
+      "relativePath": "PlayStation 2/Bomberman Land 2 - Game Shijou Saidai no Theme Park (Japan).zip",
+      "sizeBytes": 368094142,
+      "mtimeMs": 1731952298402,
+      "partialSha256": "6741b664f08a91edb32f0eb4f750101edb2c4bc014c2be891944ebde19f2dcb5",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Bomberman Land 2 - Game Shijou Saidai no Theme Park (Japan).cue",
+      "innerFiles": [
+        "Bomberman Land 2 - Game Shijou Saidai no Theme Park (Japan).bin",
+        "Bomberman Land 2 - Game Shijou Saidai no Theme Park (Japan).cue"
+      ],
+      "uncompressedBytes": 668859533,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Bomberman Land 3 (Japan).zip": {
+      "relativePath": "PlayStation 2/Bomberman Land 3 (Japan).zip",
+      "sizeBytes": 590974014,
+      "mtimeMs": 1731952325851,
+      "partialSha256": "5e791fa911317725d400abb99f7fbf85d81c17f8e2d61412972e981025d730e6",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Bomberman Land 3 (Japan).cue",
+      "innerFiles": [
+        "Bomberman Land 3 (Japan).bin",
+        "Bomberman Land 3 (Japan).cue"
+      ],
+      "uncompressedBytes": 683773530,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Burnout 3 - Takedown (USA).zip": {
+      "relativePath": "PlayStation 2/Burnout 3 - Takedown (USA).zip",
+      "sizeBytes": 2036552920,
+      "mtimeMs": 1731952623363,
+      "partialSha256": "f7fbb97303d4109749aa0f396e6f4a6475dc490dcffd1b1d88a7c5bc9c062adc",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Burnout 3 - Takedown (USA).iso",
+      "innerFiles": [
+        "Burnout 3 - Takedown (USA).iso"
+      ],
+      "uncompressedBytes": 2867822592,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01).zip": {
+      "relativePath": "PlayStation 2/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01).zip",
+      "sizeBytes": 418655874,
+      "mtimeMs": 1731077327394,
+      "partialSha256": "30c6cc6c54fad43b761b50e1508198028c949ee83ef2498b9e52c9105f99ad26",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01).cue",
+      "innerFiles": [
+        "Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01).cue",
+        "Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01).bin"
+      ],
+      "uncompressedBytes": 538161237,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Crash Twinsanity (USA) (v2.00).zip": {
+      "relativePath": "PlayStation 2/Crash Twinsanity (USA) (v2.00).zip",
+      "sizeBytes": 1424659315,
+      "mtimeMs": 1731952867893,
+      "partialSha256": "de416a6f17ee257ee57b1daeb75f7a848d904da7d7f9c864414d16e248c8651a",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Crash Twinsanity (USA) (v2.00).iso",
+      "innerFiles": [
+        "Crash Twinsanity (USA) (v2.00).iso"
+      ],
+      "uncompressedBytes": 2108489728,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Destruction Derby Arenas (USA).zip": {
+      "relativePath": "PlayStation 2/Destruction Derby Arenas (USA).zip",
+      "sizeBytes": 2476745546,
+      "mtimeMs": 1731953163065,
+      "partialSha256": "2a6b042e03856bbff7ed221b6798f71d5ba74620f48260104aa6ed30450a66f8",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Destruction Derby Arenas (USA).iso",
+      "innerFiles": [
+        "Destruction Derby Arenas (USA).iso"
+      ],
+      "uncompressedBytes": 2641854464,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Dragon Ball Z - Budokai Tenkaichi 3 (USA) (En,Ja).zip": {
+      "relativePath": "PlayStation 2/Dragon Ball Z - Budokai Tenkaichi 3 (USA) (En,Ja).zip",
+      "sizeBytes": 1910525110,
+      "mtimeMs": 1731112025960,
+      "partialSha256": "6bbb8f6ec7dbdb9a504c492e7c52e5843bc9b6773aa8ed8a4c9e3a67610d4a62",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Dragon Ball Z - Budokai Tenkaichi 3 (USA) (En,Ja).iso",
+      "innerFiles": [
+        "Dragon Ball Z - Budokai Tenkaichi 3 (USA) (En,Ja).iso"
+      ],
+      "uncompressedBytes": 3020816384,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Dragon Ball Z - Sagas (USA).zip": {
+      "relativePath": "PlayStation 2/Dragon Ball Z - Sagas (USA).zip",
+      "sizeBytes": 1203635009,
+      "mtimeMs": 1731953222861,
+      "partialSha256": "3e26e82940690cf9f2586383928e8f8412deeff0a78acf3ea71686b4fad7ddac",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Dragon Ball Z - Sagas (USA).iso",
+      "innerFiles": [
+        "Dragon Ball Z - Sagas (USA).iso"
+      ],
+      "uncompressedBytes": 1365147648,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/FlatOut 2 (USA).zip": {
+      "relativePath": "PlayStation 2/FlatOut 2 (USA).zip",
+      "sizeBytes": 2561041718,
+      "mtimeMs": 1731953318682,
+      "partialSha256": "c9633a079c88d7362792055a3689901f4e3db3fc152c067328de83e84fffb541",
+      "containerFormat": "zip",
+      "primaryInnerFile": "FlatOut 2 (USA).iso",
+      "innerFiles": [
+        "FlatOut 2 (USA).iso"
+      ],
+      "uncompressedBytes": 4036034560,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/GameShark 2 V2 - Video Game Enhancer (USA) (En,Fr,Es,Pt) (Unl) (v2.22).zip": {
+      "relativePath": "PlayStation 2/GameShark 2 V2 - Video Game Enhancer (USA) (En,Fr,Es,Pt) (Unl) (v2.22).zip",
+      "sizeBytes": 6147983,
+      "mtimeMs": 1731953396461,
+      "partialSha256": "e8bbd270cd30bc9e6cf1612f9d1ae390f8fb3e40e142c2b652db1d2ac630e103",
+      "containerFormat": "zip",
+      "primaryInnerFile": "GameShark 2 V2 - Video Game Enhancer (USA) (En,Fr,Es,Pt) (Unl) (v2.22).cue",
+      "innerFiles": [
+        "GameShark 2 V2 - Video Game Enhancer (USA) (En,Fr,Es,Pt) (Unl) (v2.22).bin",
+        "GameShark 2 V2 - Video Game Enhancer (USA) (En,Fr,Es,Pt) (Unl) (v2.22).cue"
+      ],
+      "uncompressedBytes": 761692984,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/God of War (USA).zip": {
+      "relativePath": "PlayStation 2/God of War (USA).zip",
+      "sizeBytes": 7490349129,
+      "mtimeMs": 1731957326480,
+      "partialSha256": "b96cdbf13a980458c69bf91c3348130700f12a76c09c3b694ca08ded18fc797c",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "God of War (USA).iso",
+      "innerFiles": [
+        "God of War (USA).iso"
+      ],
+      "uncompressedBytes": 8522792960,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/God of War II (USA).zip": {
+      "relativePath": "PlayStation 2/God of War II (USA).zip",
+      "sizeBytes": 7141866810,
+      "mtimeMs": 1731966290949,
+      "partialSha256": "c82c685b65d9fd361f72365e68c2032085d1f8d6147d70a0902448f2c31ee090",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "God of War II (USA).iso",
+      "innerFiles": [
+        "God of War II (USA).iso"
+      ],
+      "uncompressedBytes": 8533671936,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Grand Theft Auto - Liberty City Stories (USA).zip": {
+      "relativePath": "PlayStation 2/Grand Theft Auto - Liberty City Stories (USA).zip",
+      "sizeBytes": 1131532108,
+      "mtimeMs": 1731953978942,
+      "partialSha256": "7f8753caa783cc2a5e02e9bf1f5dceb6e3a2482c2f983e7283642d7e1f4b194c",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Grand Theft Auto - Liberty City Stories (USA).iso",
+      "innerFiles": [
+        "Grand Theft Auto - Liberty City Stories (USA).iso"
+      ],
+      "uncompressedBytes": 4010016768,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Grand Theft Auto - San Andreas (USA) (v3.00).zip": {
+      "relativePath": "PlayStation 2/Grand Theft Auto - San Andreas (USA) (v3.00).zip",
+      "sizeBytes": 3116912154,
+      "mtimeMs": 1731950353136,
+      "partialSha256": "cae1686ed3945d1979f8fc683f9930de5a9bba8c5bbec10578def9b8ad6fe3cd",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Grand Theft Auto - San Andreas (USA) (v3.00).iso",
+      "innerFiles": [
+        "Grand Theft Auto - San Andreas (USA) (v3.00).iso"
+      ],
+      "uncompressedBytes": 4517036032,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Grand Theft Auto - Vice City (USA) (v4.00).zip": {
+      "relativePath": "PlayStation 2/Grand Theft Auto - Vice City (USA) (v4.00).zip",
+      "sizeBytes": 2186310905,
+      "mtimeMs": 1731956844797,
+      "partialSha256": "dbc1b05d7198a2df83a7f25ad5dafbe63e4c48ea67e6c8438f5f1b2e215b1ee1",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Grand Theft Auto - Vice City (USA) (v4.00).iso",
+      "innerFiles": [
+        "Grand Theft Auto - Vice City (USA) (v4.00).iso"
+      ],
+      "uncompressedBytes": 3837526016,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Grand Theft Auto - Vice City Stories (USA).zip": {
+      "relativePath": "PlayStation 2/Grand Theft Auto - Vice City Stories (USA).zip",
+      "sizeBytes": 1381578665,
+      "mtimeMs": 1731957384523,
+      "partialSha256": "7cccda4771c3af4af0513f6e8a2d91148090fa4e25d01084be7cd2712cb00f30",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Grand Theft Auto - Vice City Stories (USA).iso",
+      "innerFiles": [
+        "Grand Theft Auto - Vice City Stories (USA).iso"
+      ],
+      "uncompressedBytes": 4149182464,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero - Aerosmith (USA) (En,Fr).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero - Aerosmith (USA) (En,Fr).zip",
+      "sizeBytes": 2479407101,
+      "mtimeMs": 1731963824832,
+      "partialSha256": "63a8e522a1c177ddd67d3391c51cb7116abb8f42488e8aeafdc7ed0650567a94",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Guitar Hero - Aerosmith (USA) (En,Fr).iso",
+      "innerFiles": [
+        "Guitar Hero - Aerosmith (USA) (En,Fr).iso"
+      ],
+      "uncompressedBytes": 4685070336,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero - Greatest Hits (Europe, Australia) (En,Fr,De,Es,It).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero - Greatest Hits (Europe, Australia) (En,Fr,De,Es,It).zip",
+      "sizeBytes": 3035423287,
+      "mtimeMs": 1731964248806,
+      "partialSha256": "42c8354720c6bf8471220b2a6cca9664ceee8d5cd475627e96615b2baf67559c",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Guitar Hero - Greatest Hits (Europe, Australia) (En,Fr,De,Es,It).iso",
+      "innerFiles": [
+        "Guitar Hero - Greatest Hits (Europe, Australia) (En,Fr,De,Es,It).iso"
+      ],
+      "uncompressedBytes": 4622057472,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero - Metallica (USA).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero - Metallica (USA).zip",
+      "sizeBytes": 5501295740,
+      "mtimeMs": 1731964868132,
+      "partialSha256": "7d4278ab4f4df314088a564244fb253540ad08cdeaf439bcbd167f1b57c7d833",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Guitar Hero - Metallica (USA).iso",
+      "innerFiles": [
+        "Guitar Hero - Metallica (USA).iso"
+      ],
+      "uncompressedBytes": 8539766784,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero - Van Halen (USA) (En,Fr).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero - Van Halen (USA) (En,Fr).zip",
+      "sizeBytes": 3624729557,
+      "mtimeMs": 1731964414738,
+      "partialSha256": "5202a76bf5603d28b9dd74620c50cd9dba9ee032075a143d30482242194a685b",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Guitar Hero - Van Halen (USA) (En,Fr).iso",
+      "innerFiles": [
+        "Guitar Hero - Van Halen (USA) (En,Fr).iso"
+      ],
+      "uncompressedBytes": 8535900160,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero (USA).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero (USA).zip",
+      "sizeBytes": 1896368230,
+      "mtimeMs": 1731960817640,
+      "partialSha256": "a3042a6fefdd12de906efbfce73d557a7e058b864a9c1a0051270eb1436e3d0c",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Guitar Hero (USA).iso",
+      "innerFiles": [
+        "Guitar Hero (USA).iso"
+      ],
+      "uncompressedBytes": 2300313600,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero 5 (USA) (En,Fr).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero 5 (USA) (En,Fr).zip",
+      "sizeBytes": 4274600518,
+      "mtimeMs": 1731964413434,
+      "partialSha256": "eece6705dd18a8ad44873eb9b40dbe3f689fb81e6fe867ab2e322fe23774985d",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Guitar Hero 5 (USA) (En,Fr).iso",
+      "innerFiles": [
+        "Guitar Hero 5 (USA) (En,Fr).iso"
+      ],
+      "uncompressedBytes": 8526725120,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero Encore - Rocks the 80s (USA).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero Encore - Rocks the 80s (USA).zip",
+      "sizeBytes": 1541264608,
+      "mtimeMs": 1731964381355,
+      "partialSha256": "94a11e2c4a928440011bb1922dd0872ba0f39caa440a36bf44aa42f6ec73f19f",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Guitar Hero Encore - Rocks the 80s (USA).iso",
+      "innerFiles": [
+        "Guitar Hero Encore - Rocks the 80s (USA).iso"
+      ],
+      "uncompressedBytes": 1901821952,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero II (USA).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero II (USA).zip",
+      "sizeBytes": 3369084193,
+      "mtimeMs": 1731961027488,
+      "partialSha256": "1cb515f2c882cd5baa28f8031cf60a1ecf9b3767649e39a314b620ede347ff9d",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Guitar Hero II (USA).iso",
+      "innerFiles": [
+        "Guitar Hero II (USA).iso"
+      ],
+      "uncompressedBytes": 4646305792,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Guitar Hero III - Legends of Rock (USA).zip": {
+      "relativePath": "PlayStation 2/Guitar Hero III - Legends of Rock (USA).zip",
+      "sizeBytes": 3155943029,
+      "mtimeMs": 1731962610188,
+      "partialSha256": "dbfd57bb50bd84d59348e2b5818fb7c0ffb295154c9163f5d80e4cd78fef06bf",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Guitar Hero III - Legends of Rock (USA).iso",
+      "innerFiles": [
+        "Guitar Hero III - Legends of Rock (USA).iso"
+      ],
+      "uncompressedBytes": 4334649344,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Shin Megami Tensei - Persona 4 (USA) (Demo).zip": {
+      "relativePath": "PlayStation 2/Shin Megami Tensei - Persona 4 (USA) (Demo).zip",
+      "sizeBytes": 2872584380,
+      "mtimeMs": 1731957284350,
+      "partialSha256": "dac65b6e3937b1525dc421804265b906cc41b8fbe1d770f6185682c532f79ce9",
+      "containerFormat": "zip64",
+      "primaryInnerFile": "Shin Megami Tensei - Persona 4 (USA) (Demo).iso",
+      "innerFiles": [
+        "Shin Megami Tensei - Persona 4 (USA) (Demo).iso"
+      ],
+      "uncompressedBytes": 4411817984,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Tony Hawk's Pro Skater 3 (USA).zip": {
+      "relativePath": "PlayStation 2/Tony Hawk's Pro Skater 3 (USA).zip",
+      "sizeBytes": 2951951762,
+      "mtimeMs": 1731958922797,
+      "partialSha256": "be268b28c4bdc516caba59ae0092d099efc11fcc354a188294524c92c3b6d3d1",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Tony Hawk's Pro Skater 3 (USA).iso",
+      "innerFiles": [
+        "Tony Hawk's Pro Skater 3 (USA).iso"
+      ],
+      "uncompressedBytes": 3240886272,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Tony Hawk's Pro Skater 4 (USA) (v2.01).zip": {
+      "relativePath": "PlayStation 2/Tony Hawk's Pro Skater 4 (USA) (v2.01).zip",
+      "sizeBytes": 2935022282,
+      "mtimeMs": 1731960175839,
+      "partialSha256": "bd448ef83a969f1453c0b87a163a3b1a25942941275d29f549dd7bcb14a18fba",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Tony Hawk's Pro Skater 4 (USA) (v2.01).iso",
+      "innerFiles": [
+        "Tony Hawk's Pro Skater 4 (USA) (v2.01).iso"
+      ],
+      "uncompressedBytes": 3393847296,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Tony Hawk's Project 8 (USA).zip": {
+      "relativePath": "PlayStation 2/Tony Hawk's Project 8 (USA).zip",
+      "sizeBytes": 3351963151,
+      "mtimeMs": 1731959366507,
+      "partialSha256": "3b7a4731270b362e1b228c89553f462dc468ae587a98133d33b8b13275a57f84",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Tony Hawk's Project 8 (USA).iso",
+      "innerFiles": [
+        "Tony Hawk's Project 8 (USA).iso"
+      ],
+      "uncompressedBytes": 3947560960,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Tony Hawk's Underground 2 (USA).zip": {
+      "relativePath": "PlayStation 2/Tony Hawk's Underground 2 (USA).zip",
+      "sizeBytes": 2631480620,
+      "mtimeMs": 1731959522190,
+      "partialSha256": "54ee301d6d349cab7bca8db50fefe3da8c3bf53e8e9c8e36c955bfde4e8c5814",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Tony Hawk's Underground 2 (USA).iso",
+      "innerFiles": [
+        "Tony Hawk's Underground 2 (USA).iso"
+      ],
+      "uncompressedBytes": 3364945920,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/World Soccer Winning Eleven 2010 (Japan, Asia) (En,Ja).zip": {
+      "relativePath": "PlayStation 2/World Soccer Winning Eleven 2010 (Japan, Asia) (En,Ja).zip",
+      "sizeBytes": 2509740305,
+      "mtimeMs": 1731959765591,
+      "partialSha256": "fcb78e262591b7b91efe4390d10ff82270cec6749cfeeb81096ffd0f303ba5d6",
+      "containerFormat": "zip",
+      "primaryInnerFile": "World Soccer Winning Eleven 2010 (Japan, Asia) (En,Ja).iso",
+      "innerFiles": [
+        "World Soccer Winning Eleven 2010 (Japan, Asia) (En,Ja).iso"
+      ],
+      "uncompressedBytes": 2800025600,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/World Soccer Winning Eleven 7 - International (USA) (En,Es).zip": {
+      "relativePath": "PlayStation 2/World Soccer Winning Eleven 7 - International (USA) (En,Es).zip",
+      "sizeBytes": 2738431375,
+      "mtimeMs": 1731960523657,
+      "partialSha256": "74fe3d68bc4654aa1d6d3a3f55d362b58e5ec06601551b9f34a2dbf3a77504a7",
+      "containerFormat": "zip",
+      "primaryInnerFile": "World Soccer Winning Eleven 7 - International (USA) (En,Es).iso",
+      "innerFiles": [
+        "World Soccer Winning Eleven 7 - International (USA) (En,Es).iso"
+      ],
+      "uncompressedBytes": 2983460864,
+      "detectedConsoleId": "ps2"
+    },
+    "PlayStation 2/Yu-Gi-Oh The Duelists of the Roses (USA).zip": {
+      "relativePath": "PlayStation 2/Yu-Gi-Oh The Duelists of the Roses (USA).zip",
+      "sizeBytes": 1050670021,
+      "mtimeMs": 1731066947461,
+      "partialSha256": "a0740fda696cb381699e8448f11e8f3f8627c153b78b412edd16f1009db1652b",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Yu-Gi-Oh! The Duelists of the Roses (USA).iso",
+      "innerFiles": [
+        "Yu-Gi-Oh! The Duelists of the Roses (USA).iso"
+      ],
+      "uncompressedBytes": 2112782336,
+      "detectedConsoleId": "ps2"
+    },
+    "Super Nintendo/Aladdin (USA).zip": {
+      "relativePath": "Super Nintendo/Aladdin (USA).zip",
+      "sizeBytes": 825030,
+      "mtimeMs": 1729206854336,
+      "partialSha256": "ab635d56c5f45ca7b2a45740121cbe116f17eb93323e559c005f7113c05cb148",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Aladdin (USA).sfc",
+      "innerFiles": [
+        "Aladdin (USA).sfc"
+      ],
+      "uncompressedBytes": 1310720,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Chrono Trigger (U) [!].zip": {
+      "relativePath": "Super Nintendo/Chrono Trigger (U) [!].zip",
+      "sizeBytes": 3084463,
+      "mtimeMs": 1729207629447,
+      "partialSha256": "25fa566999e94f171bc0a5c645ab6fa8b8a72fa7377d20c4b59e6a75ef65fb5b",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Chrono Trigger (U) [!].smc",
+      "innerFiles": [
+        "Chrono Trigger (U) [!].smc"
+      ],
+      "uncompressedBytes": 4194816,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Contra III - The Alien Wars (U) [!].zip": {
+      "relativePath": "Super Nintendo/Contra III - The Alien Wars (U) [!].zip",
+      "sizeBytes": 753549,
+      "mtimeMs": 1729207676438,
+      "partialSha256": "9e464b1fc56fe8bc44e5bdbed924fbce7d94a15bc8e40cd5bdc64820f8297d6d",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Contra III - The Alien Wars (U) [!].smc",
+      "innerFiles": [
+        "Contra III - The Alien Wars (U) [!].smc"
+      ],
+      "uncompressedBytes": 1048576,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Dixie Kong's Double Trouble (U).zip": {
+      "relativePath": "Super Nintendo/Dixie Kong's Double Trouble (U).zip",
+      "sizeBytes": 3206654,
+      "mtimeMs": 1729207309320,
+      "partialSha256": "4e1e235037cb436a8f62ce9ae2b7a9f2d9b86f15e36b6449f7b98c62383e4310",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Dixie Kong's Double Trouble (U).smc",
+      "innerFiles": [
+        "Dixie Kong's Double Trouble (U).smc"
+      ],
+      "uncompressedBytes": 4194816,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Donkey Kong Country (U) (V1.2) [!].zip": {
+      "relativePath": "Super Nintendo/Donkey Kong Country (U) (V1.2) [!].zip",
+      "sizeBytes": 2557476,
+      "mtimeMs": 1729206176295,
+      "partialSha256": "1e8e6ff481ccf8e243ea1555b7fd7a878a0fd7e1eb18172f5cb7725f9e93d221",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Donkey Kong Country (U) (V1.2) [!].smc",
+      "innerFiles": [
+        "Donkey Kong Country (U) (V1.2) [!].smc"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Donkey Kong Country 2-Diddys Kong Quest(U)1.1[!].zip": {
+      "relativePath": "Super Nintendo/Donkey Kong Country 2-Diddys Kong Quest(U)1.1[!].zip",
+      "sizeBytes": 2993308,
+      "mtimeMs": 1729206678928,
+      "partialSha256": "8ef7960b639883f03f2e6670e9860d6da93b238e020639d903393afe842370ee",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Donkey Kong Country 2 - Diddy's Kong Quest (U) (V1.1) [!].smc",
+      "innerFiles": [
+        "Donkey Kong Country 2 - Diddy's Kong Quest (U) (V1.1) [!].smc"
+      ],
+      "uncompressedBytes": 4194816,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Doom (U) [!].zip": {
+      "relativePath": "Super Nintendo/Doom (U) [!].zip",
+      "sizeBytes": 1366981,
+      "mtimeMs": 1729208740185,
+      "partialSha256": "4ade79bf69f988d6634e44e435b3e01a245af086d85f6db6cea24804bcf4d787",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Doom (U) [!].smc",
+      "innerFiles": [
+        "Doom (U) [!].smc"
+      ],
+      "uncompressedBytes": 2097152,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Killer Instinct (U) (V1.1) [!].zip": {
+      "relativePath": "Super Nintendo/Killer Instinct (U) (V1.1) [!].zip",
+      "sizeBytes": 3214267,
+      "mtimeMs": 1729208055808,
+      "partialSha256": "ad21a1c1da5606c9fcb9913e2a99522c9e54ef336f33ab57d9a63f2993b0fe69",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Killer Instinct (U) (V1.1) [!].smc",
+      "innerFiles": [
+        "Killer Instinct (U) (V1.1) [!].smc"
+      ],
+      "uncompressedBytes": 4194816,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Kirby Super Star (U) [!].zip": {
+      "relativePath": "Super Nintendo/Kirby Super Star (U) [!].zip",
+      "sizeBytes": 2840951,
+      "mtimeMs": 1729207507904,
+      "partialSha256": "d49c66d69db7404117d1d10ee4eb8be23f781110472e4703bc941ac3a989ebfe",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Kirby Super Star (U) [!].smc",
+      "innerFiles": [
+        "Kirby Super Star (U) [!].smc"
+      ],
+      "uncompressedBytes": 4194304,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Legend of Zelda, The - A Link to the Past (U) [!].zip": {
+      "relativePath": "Super Nintendo/Legend of Zelda, The - A Link to the Past (U) [!].zip",
+      "sizeBytes": 706300,
+      "mtimeMs": 1729206444458,
+      "partialSha256": "c272f1f09f56fe9ba44f66311ac7b1ee91d4e8deab731fcc0d2bc0dbcbf44a91",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Legend of Zelda, The - A Link to the Past (U) [!].smc",
+      "innerFiles": [
+        "Legend of Zelda, The - A Link to the Past (U) [!].smc"
+      ],
+      "uncompressedBytes": 1049088,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Lion King, The (U).zip": {
+      "relativePath": "Super Nintendo/Lion King, The (U).zip",
+      "sizeBytes": 2157977,
+      "mtimeMs": 1729208918843,
+      "partialSha256": "205b7de6bc2ca2f5737adc33b8c9e63e191fa929c4bfceee18f213c46f83270d",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Lion King, The (U).smc",
+      "innerFiles": [
+        "Lion King, The (U).smc"
+      ],
+      "uncompressedBytes": 3146240,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Mega Man X (E).zip": {
+      "relativePath": "Super Nintendo/Mega Man X (E).zip",
+      "sizeBytes": 940891,
+      "mtimeMs": 1729206918252,
+      "partialSha256": "21032be659108ab876ef5b593900edef9ee977f40307867133a2303b60a681b7",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Mega Man X (E).smc",
+      "innerFiles": [
+        "Mega Man X (E).smc"
+      ],
+      "uncompressedBytes": 1573376,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Mighty Morphin Power Rangers - The Movie (U).zip": {
+      "relativePath": "Super Nintendo/Mighty Morphin Power Rangers - The Movie (U).zip",
+      "sizeBytes": 949182,
+      "mtimeMs": 1729208285617,
+      "partialSha256": "20fc0635844aa82bbde24fefb7d75a748bfe0d466a5fa4968c7c2c4aedb90f9b",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Mighty Morphin Power Rangers - The Movie (U).smc",
+      "innerFiles": [
+        "Mighty Morphin Power Rangers - The Movie (U).smc"
+      ],
+      "uncompressedBytes": 1573376,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Mortal Kombat (E).zip": {
+      "relativePath": "Super Nintendo/Mortal Kombat (E).zip",
+      "sizeBytes": 1704221,
+      "mtimeMs": 1729207104170,
+      "partialSha256": "bc2da875b96a9cbe76e81b3a452e3b38d829b3009990b2dc94fd5bf4345fcca1",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Mortal Kombat (E).smc",
+      "innerFiles": [
+        "Mortal Kombat (E).smc"
+      ],
+      "uncompressedBytes": 2097664,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Mortal Kombat II (U) (V1.1).zip": {
+      "relativePath": "Super Nintendo/Mortal Kombat II (U) (V1.1).zip",
+      "sizeBytes": 2652185,
+      "mtimeMs": 1729207936235,
+      "partialSha256": "bbd766dd6d0a9165393af0bae33a042fd0917dd6f141f6381ea610c0fee8bedf",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Mortal Kombat II (U) (V1.1).smc",
+      "innerFiles": [
+        "Mortal Kombat II (U) (V1.1).smc"
+      ],
+      "uncompressedBytes": 3146240,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Pokemon (PD).zip": {
+      "relativePath": "Super Nintendo/Pokemon (PD).zip",
+      "sizeBytes": 855077,
+      "mtimeMs": 1729207995199,
+      "partialSha256": "060dc72312e0f7f3cd3a831b5d39b6d2b36e82a250cf902b5650348e89343396",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Pokemon (PD).smc",
+      "innerFiles": [
+        "Pokemon (PD).smc"
+      ],
+      "uncompressedBytes": 2097152,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Street Fighter II - The World Warrior (U) [!].zip": {
+      "relativePath": "Super Nintendo/Street Fighter II - The World Warrior (U) [!].zip",
+      "sizeBytes": 1328449,
+      "mtimeMs": 1729208635419,
+      "partialSha256": "9f2a7db0fb6c41f07224335f14e23bd6ca6691c7399d91c16e2c131183fb93a5",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Street Fighter II - The World Warrior (U) [!].smc",
+      "innerFiles": [
+        "Street Fighter II - The World Warrior (U) [!].smc"
+      ],
+      "uncompressedBytes": 2097664,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Street Fighter II Turbo U.zip": {
+      "relativePath": "Super Nintendo/Street Fighter II Turbo U.zip",
+      "sizeBytes": 1673433,
+      "mtimeMs": 1729206666338,
+      "partialSha256": "481825132755d5fe3e1861a2e97e038a6c9030c988b3ff2e9fd05f8d32b68d95",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Street Fighter II Turbo (U).smc",
+      "innerFiles": [
+        "Street Fighter II Turbo (U).smc"
+      ],
+      "uncompressedBytes": 2621952,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Sunset Riders (U).zip": {
+      "relativePath": "Super Nintendo/Sunset Riders (U).zip",
+      "sizeBytes": 772151,
+      "mtimeMs": 1729208803863,
+      "partialSha256": "937137d480d880c0884179a6bb6e041ac6fdd4bf8035d56006f7fc344e9be9cf",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Sunset Riders (U).smc",
+      "innerFiles": [
+        "Sunset Riders (U).smc"
+      ],
+      "uncompressedBytes": 1049088,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Super Bomberman 3 (E).zip": {
+      "relativePath": "Super Nintendo/Super Bomberman 3 (E).zip",
+      "sizeBytes": 845878,
+      "mtimeMs": 1729207848019,
+      "partialSha256": "f706f606f6a0bd8990d978331132077d277b5fcb15a7e7bba4f8bc07b3a59ce0",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Bomberman 3 (E).fig",
+      "innerFiles": [
+        "Super Bomberman 3 (E).fig"
+      ],
+      "uncompressedBytes": 1573376,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Super Bomberman 4 (Japan).zip": {
+      "relativePath": "Super Nintendo/Super Bomberman 4 (Japan).zip",
+      "sizeBytes": 912498,
+      "mtimeMs": 1729206498850,
+      "partialSha256": "dd594a52fb1da54f220bf552319624a781c840365f5b25a8d8cbf515c7b41465",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Bomberman 4 (Japan).sfc",
+      "innerFiles": [
+        "Super Bomberman 4 (Japan).sfc"
+      ],
+      "uncompressedBytes": 2097152,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Super Bomberman 5 (Japan).zip": {
+      "relativePath": "Super Nintendo/Super Bomberman 5 (Japan).zip",
+      "sizeBytes": 1181712,
+      "mtimeMs": 1729207212100,
+      "partialSha256": "6e67712504cbf5e143e1212a7c8faed2550adb7248d587042a4f6f63fc4f572b",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Bomberman 5 (Japan).sfc",
+      "innerFiles": [
+        "Super Bomberman 5 (Japan).sfc"
+      ],
+      "uncompressedBytes": 2097152,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Super Mario All-Stars (U) [!].zip": {
+      "relativePath": "Super Nintendo/Super Mario All-Stars (U) [!].zip",
+      "sizeBytes": 976385,
+      "mtimeMs": 1729206289458,
+      "partialSha256": "4e3a8b51514df6ee06453f64a654e61496a0acb10a1b1a4c0c1c80448ab91496",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario All-Stars (U) [!].smc",
+      "innerFiles": [
+        "Super Mario All-Stars (U) [!].smc"
+      ],
+      "uncompressedBytes": 2097664,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Super Mario Kart (U) [!].zip": {
+      "relativePath": "Super Nintendo/Super Mario Kart (U) [!].zip",
+      "sizeBytes": 355387,
+      "mtimeMs": 1729206367980,
+      "partialSha256": "8fbb86effa876a57687db60cad07236bf368627da8f437b38c32448977b0eef2",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario Kart (U) [!].smc",
+      "innerFiles": [
+        "Super Mario Kart (U) [!].smc"
+      ],
+      "uncompressedBytes": 524800,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Super Mario World (U) [!].zip": {
+      "relativePath": "Super Nintendo/Super Mario World (U) [!].zip",
+      "sizeBytes": 347370,
+      "mtimeMs": 1729205879012,
+      "partialSha256": "d0ee41b08681b1085d0f45bd34af22a9def939b2341df94d6de0a9c661b3fa9b",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Mario World (U) [!].smc",
+      "innerFiles": [
+        "Super Mario World (U) [!].smc"
+      ],
+      "uncompressedBytes": 524800,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Super Mario World 2 - Yoshi's Island (U) (M3) (V1.1).smc": {
+      "relativePath": "Super Nintendo/Super Mario World 2 - Yoshi's Island (U) (M3) (V1.1).smc",
+      "sizeBytes": 2097152,
+      "mtimeMs": 1729208361337,
+      "partialSha256": "6c82ccdf965570017fe2aa893f6b8d3352f8e9821224f384f552817fa8251dc6",
+      "containerFormat": "snes-rom",
+      "primaryInnerFile": "Super Mario World 2 - Yoshi's Island (U) (M3) (V1.1).smc",
+      "innerFiles": [],
+      "uncompressedBytes": 2097152,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Super Metroid (E) [!].zip": {
+      "relativePath": "Super Nintendo/Super Metroid (E) [!].zip",
+      "sizeBytes": 1572924,
+      "mtimeMs": 1729207431518,
+      "partialSha256": "dda1a47c8cd6aee18129065f428e8b317fb53c269f1ad95ec8fcd0997407e86f",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Super Metroid (E) [!].smc",
+      "innerFiles": [
+        "Super Metroid (E) [!].smc"
+      ],
+      "uncompressedBytes": 3146240,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Teenage Mutant Ninja Turtles IV - Turtles in Time (U) [!].zip": {
+      "relativePath": "Super Nintendo/Teenage Mutant Ninja Turtles IV - Turtles in Time (U) [!].zip",
+      "sizeBytes": 810103,
+      "mtimeMs": 1729207567134,
+      "partialSha256": "fe6791bf71daeffcb04611b7f6c27494a16b3b3ae70b0c4aa9a489d16db8335c",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Teenage Mutant Ninja Turtles IV - Turtles in Time (U) [!].smc",
+      "innerFiles": [
+        "Teenage Mutant Ninja Turtles IV - Turtles in Time (U) [!].smc"
+      ],
+      "uncompressedBytes": 1049088,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Top Gear (USA).zip": {
+      "relativePath": "Super Nintendo/Top Gear (USA).zip",
+      "sizeBytes": 312376,
+      "mtimeMs": 1729207154078,
+      "partialSha256": "89a706ab06e69d988e739c01380304cb2a75edadd5e2cc307c83fd03bb6760b8",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Top Gear (USA).sfc",
+      "innerFiles": [
+        "Top Gear (USA).sfc"
+      ],
+      "uncompressedBytes": 524288,
+      "detectedConsoleId": "snes"
+    },
+    "Super Nintendo/Ultimate Mortal Kombat 3 (U).zip": {
+      "relativePath": "Super Nintendo/Ultimate Mortal Kombat 3 (U).zip",
+      "sizeBytes": 3451827,
+      "mtimeMs": 1729207040740,
+      "partialSha256": "3b2ab40d335aa60735bb84f52e310178209281d88394cf66a67b077f43472d8c",
+      "containerFormat": "zip",
+      "primaryInnerFile": "Ultimate Mortal Kombat 3 (U).smc",
+      "innerFiles": [
+        "Ultimate Mortal Kombat 3 (U).smc"
+      ],
+      "uncompressedBytes": 4194816,
+      "detectedConsoleId": "snes"
+    }
+  }
+}

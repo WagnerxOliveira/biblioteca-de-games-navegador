@@ -1,0 +1,37 @@
+# Never upload local physical ROMs, caches, or build artifacts to Vercel CLI
+node_modules
+.next
+.git
+.normalized-media
+.cache
+.rom-cache
+coverage
+Nintendo
+Super Nintendo
+Game Boy Advance
+PlayStation 1
+PlayStation 2
+Nintendo 64
+Mega Drive
+Game Boy Color
+Nintendo DS
+PSP
+Atari 2600
+Arcade
+*.zip
+*.7z
+*.rar
+*.iso
+*.chd
+*.bin
+*.cue
+*.pbp
+*.ecm
+*.nes
+*.smc
+*.sfc
+*.fig
+*.gba
+*.gb
+*.gbc
+*.exe

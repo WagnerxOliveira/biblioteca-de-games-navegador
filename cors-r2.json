@@ -1,0 +1,30 @@
+[
+  {
+    "AllowedOrigins": [
+      "http://localhost:3000",
+      "https://*.vercel.app",
+      "*"
+    ],
+    "AllowedMethods": [
+      "GET",
+      "HEAD"
+    ],
+    "AllowedHeaders": [
+      "Range",
+      "If-Range",
+      "If-None-Match",
+      "Content-Type",
+      "Origin",
+      "Accept"
+    ],
+    "ExposeHeaders": [
+      "Accept-Ranges",
+      "Content-Range",
+      "Content-Length",
+      "ETag",
+      "Content-Type",
+      "Cross-Origin-Resource-Policy"
+    ],
+    "MaxAgeSeconds": 86400
+  }
+]

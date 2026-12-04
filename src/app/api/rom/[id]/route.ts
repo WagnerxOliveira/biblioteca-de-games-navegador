@@ -1,0 +1,163 @@
+import { access } from "node:fs/promises";
+import path from "node:path";
+import { NextResponse } from "next/server";
+import { findGameByIdOrSlug } from "@/lib/catalog/load-catalog";
+import {
+  buildStreamingCorsHeaders,
+  serveLocalFileWithRange,
+} from "@/lib/storage/range-stream";
+import {
+  joinRuntimePath,
+  resolveRuntimeLocalRomsRoot,
+} from "@/lib/storage/runtime-root";
+import { normalizeEntryForStreaming } from "@/lib/scanner/normalizer";
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
+async function fileExists(filePath: string): Promise<boolean> {
+  try {
+    await access(filePath);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export async function OPTIONS(): Promise<Response> {
+  return new Response(null, {
+    status: 204,
+    headers: buildStreamingCorsHeaders(),
+  });
+}
+
+export async function HEAD(
+  request: Request,
+  context: { params: Promise<{ id: string }> }
+): Promise<Response> {
+  return handleRomStreamRequest(request, context);
+}
+
+export async function GET(
+  request: Request,
+  context: { params: Promise<{ id: string }> }
+): Promise<Response> {
+  return handleRomStreamRequest(request, context);
+}
+
+async function handleRomStreamRequest(
+  request: Request,
+  context: { params: Promise<{ id: string }> }
+): Promise<Response> {
+  const { id } = await context.params;
+  const entry = findGameByIdOrSlug(id);
+
+  if (!entry) {
+    return NextResponse.json(
+      { code: "GAME_NOT_FOUND", error: `Jogo '${id}' não encontrado no catálogo.` },
+      { status: 404, headers: buildStreamingCorsHeaders() }
+    );
+  }
+
+  if (!entry.playable) {
+    return NextResponse.json(
+      {
+        code: "QUARANTINED_ASSET",
+        error:
+          entry.quarantineReason ??
+          "Arquivo bloqueado pela auditoria de segurança por não ser uma ROM válida.",
+      },
+      { status: 403, headers: buildStreamingCorsHeaders() }
+    );
+  }
+
+  const url = new URL(request.url);
+  const discParam = Number(url.searchParams.get("disc") ?? "1");
+  const discMember =
+    entry.discs.find((d) => d.discNumber === discParam) ?? entry.discs[0];
+  const targetRelPath = discMember?.relativePath ?? entry.relativePath;
+  const targetR2Key = discMember?.r2Key ?? entry.r2Key;
+
+  // 1. Production Cloudflare R2 CDN Plane (Preserves HTTP 206 Range via 307 Redirect or Upstream Proxy)
+  const r2PublicBase = process.env.NEXT_PUBLIC_R2_PUBLIC_URL?.trim();
+  if (r2PublicBase) {
+    const cleanBase = r2PublicBase.replace(/\/+$/, "");
+    const cdnUrl = `${cleanBase}/${targetR2Key}`;
+    return NextResponse.redirect(cdnUrl, {
+      status: 307,
+      headers: buildStreamingCorsHeaders(),
+    });
+  }
+
+  // 2. Local / Hybrid Development Plane (Direct HTTP 206 Partial Content from Workspace)
+  const workspaceRoot = joinRuntimePath(resolveRuntimeLocalRomsRoot());
+
+  // Prevent path traversal outside workspaceRoot
+  const rawCandidate = joinRuntimePath(workspaceRoot, targetRelPath);
+  if (!rawCandidate.toLowerCase().startsWith(workspaceRoot.toLowerCase())) {
+    return NextResponse.json(
+      { code: "INVALID_PATH", error: "Caminho fora do workspace." },
+      { status: 400, headers: buildStreamingCorsHeaders() }
+    );
+  }
+
+  // Prefer already-normalized .iso/.chd/.bin/.pbp inside `.normalized-media/` if available!
+  try {
+    const normCheckDir = joinRuntimePath(
+      workspaceRoot,
+      ".normalized-media",
+      entry.consoleId,
+      entry.slug
+    );
+    if (await fileExists(normCheckDir)) {
+      const norm = await normalizeEntryForStreaming(workspaceRoot, entry);
+      if (await fileExists(norm.outputFilePath)) {
+        return serveLocalFileWithRange(
+          norm.outputFilePath,
+          request,
+          path.basename(norm.outputFilePath)
+        );
+      }
+    }
+  } catch {
+    // Fall back to raw archive below
+  }
+
+  // Auto-normalize `.rar` or `.bin.ecm` on local disk for PS1 Libretro compatibility if small enough (< 750 MB)
+  if (
+    (await fileExists(rawCandidate)) &&
+    entry.consoleId === "ps1" &&
+    (entry.containerFormat === "rar4" ||
+      entry.containerFormat === "rar5" ||
+      entry.innerExtension === ".bin.ecm")
+  ) {
+    try {
+      const norm = await normalizeEntryForStreaming(workspaceRoot, entry);
+      return serveLocalFileWithRange(
+        norm.outputFilePath,
+        request,
+        path.basename(norm.outputFilePath)
+      );
+    } catch {
+      // Fallback to raw candidate
+    }
+  }
+
+  if (await fileExists(rawCandidate)) {
+    // Sanitize download filename (strips trailing spaces before extension)
+    const cleanDownloadName = path
+      .basename(rawCandidate)
+      .replace(/\s+(\.[a-z0-9]+)$/i, "$1");
+    return serveLocalFileWithRange(rawCandidate, request, cleanDownloadName);
+  }
+
+  return NextResponse.json(
+    {
+      code: "R2_NOT_CONFIGURED",
+      error:
+        "Binário não encontrado no ambiente serverless. Configure NEXT_PUBLIC_R2_PUBLIC_URL (Cloudflare R2) ou selecione o arquivo local diretamente no Player.",
+      r2Key: targetR2Key,
+    },
+    { status: 404, headers: buildStreamingCorsHeaders() }
+  );
+}

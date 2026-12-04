@@ -1,0 +1,144 @@
+# ============================================================================
+# BIBLIOTECA DE GAMES NAVEGADOR — SURGICAL ANTI-100MB GIT SHIELD
+# ============================================================================
+# Never version raw ROMs, disc images, archives, BIOS files, or local caches.
+# Only source code, optimized console UI assets, catalog.generated.json, and
+# .library-lock.json are tracked in Git.
+# ============================================================================
+
+# Dependencies & Build Outputs
+/node_modules/
+/.next/
+/out/
+/build/
+/dist/
+/coverage/
+/.vercel/
+/.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local Normalization & Streaming Cache
+/.normalized-media/
+/.cache/
+/.rom-cache/
+/tmp/
+*.tmp
+*.temp
+*.part
+
+# Local Physical Console Directories (Current & Pre-Mapped)
+/Nintendo/
+/Super Nintendo/
+/Game Boy Advance/
+/PlayStation 1/
+/PlayStation 2/
+/Nintendo 64/
+/Mega Drive/
+/Sega Genesis/
+/Game Boy/
+/Game Boy Color/
+/Nintendo DS/
+/PSP/
+/PlayStation Portable/
+/Atari 2600/
+/Arcade/
+/Dreamcast/
+/Sega Saturn/
+/roms/
+/bios/
+
+# Global Binary ROM, Disc Image, Archive & Save Extensions (Protects Future Folders Automatically)
+*.nes
+*.fds
+*.unf
+*.smc
+*.sfc
+*.fig
+*.swc
+*.bs
+*.gba
+*.gb
+*.gbc
+*.agb
+*.bin
+*.cue
+*.iso
+*.img
+*.ccd
+*.sub
+*.mdf
+*.mds
+*.chd
+*.pbp
+*.ecm
+*.cso
+*.rvz
+*.wbfs
+*.gcm
+*.nrg
+*.cdi
+*.gdi
+*.ape
+*.n64
+*.z64
+*.v64
+*.ndd
+*.smd
+*.gen
+*.32x
+/Mega Drive/**/*.md
+/Sega Genesis/**/*.md
+/MD/**/*.md
+*.sms
+*.gg
+*.nds
+*.dsi
+*.3ds
+*.a26
+*.pce
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.xz
+*.bz2
+*.zst
+*.ips
+*.ups
+*.bps
+*.exe
+*.msi
+*.dll
+*.srm
+*.sav
+*.mcr
+*.mcd
+*.ps2
+*.psu
+*.state
+*.rtc
+*.m3u
+
+# OS & Editor Noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+npm-debug.log*
+
+# Explicitly Tracked Platform Manifests & Configs
+!src/data/catalog.generated.json
+!.library-lock.json
+!cors-r2.json
+!vercel.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!public/manifest.webmanifest

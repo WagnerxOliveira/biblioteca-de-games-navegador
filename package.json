@@ -1,0 +1,45 @@
+{
+  "name": "biblioteca-de-games-navegador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma Web Profissional Zero-Download de Biblioteca e Emulação de Games no Navegador (Next.js + Cloudflare R2 HTTP 206 Range + Dual-Engine WASM + Cloud Saves RLS)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts tests --max-warnings=0",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sync:games": "tsx scripts/sync-games.ts",
+    "r2:configure-cors": "tsx scripts/configure-r2-cors.ts",
+    "verify:git-safety": "tsx scripts/verify-git-safety.ts"
+  },
+  "dependencies": {
+    "7zip-bin": "^5.2.0",
+    "@aws-sdk/client-s3": "^3.787.0",
+    "@aws-sdk/lib-storage": "^3.787.0",
+    "@supabase/supabase-js": "^2.49.4",
+    "lucide-react": "^0.487.0",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@tailwindcss/postcss": "^4.1.3",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.24.0",
+    "eslint-config-next": "^16.5.0",
+    "jsdom": "^26.0.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}

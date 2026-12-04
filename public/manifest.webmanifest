@@ -1,0 +1,19 @@
+{
+  "name": "Biblioteca de Games — Cloud & WASM Instant Play",
+  "short_name": "Games Cloud",
+  "description": "Plataforma Web Zero-Download de Biblioteca e Emulação de Games no Navegador (NES, SNES, GBA, PS1, PS2) com Streaming HTTP 206 Range e Cloud Saves.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070e",
+  "theme_color": "#05070e",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
