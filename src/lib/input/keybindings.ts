@@ -23,20 +23,20 @@ export const STANDARD_KEYBOARD_MAP: Record<string, string> = {
  * R2=Blue, X=Orange, D-Pad=Strum, Select=Star Power, Left Axis=Whammy) to ergonomic keys.
  */
 export const GUITAR_HERO_KEYBOARD_MAP: Record<string, string> = {
-  l2: "Digit1", // Green Fret
+  l2: "Digit1", // Green Fret (L2)
   l: "Digit2", // Red Fret (L1)
   r: "Digit3", // Yellow Fret (R1)
-  r2: "Digit4", // Blue Fret
-  a: "Digit5", // Orange Fret (Cross / X)
+  r2: "Digit4", // Blue Fret (R2)
+  b: "Digit5", // Orange Fret (Cross / ✕)
   up: "ArrowUp", // Strum Up
   down: "ArrowDown", // Strum Down
   select: "Space", // Star Power Tilt!
   start: "Enter", // Pause / Start
   left: "ShiftLeft", // Whammy Bar
   right: "ArrowRight",
-  b: "KeyZ",
-  x: "KeyS",
-  y: "KeyA",
+  a: "KeyX", // Circle (○ — Voltar nos menus)
+  x: "KeyS", // Triangle (△)
+  y: "KeyA", // Square (□)
 };
 
 export const STANDARD_GAMEPAD_MAP: Record<string, number> = {
@@ -63,11 +63,18 @@ export const GUITAR_HERO_GAMEPAD_MAP: Record<string, number> = {
   l: 4, // Red Fret (LB / L1)
   r: 5, // Yellow Fret (RB / R1)
   r2: 7, // Blue Fret (RT / R2)
-  a: 0, // Orange Fret (Cross / South)
-  up: 12, // Strum Bar Up
-  down: 13, // Strum Bar Down
+  b: 0, // Orange Fret (Cross / South)
+  a: 1, // Circle / East (Menu Back)
+  y: 2, // Square / West
+  x: 3, // Triangle / North
   select: 8, // Star Power / Select
   start: 9, // Start
+  l3: 10,
+  r3: 11,
+  up: 12, // Strum Bar Up
+  down: 13, // Strum Bar Down
+  left: 14, // Whammy / D-Pad Left
+  right: 15, // D-Pad Right
 };
 
 export function buildDefaultControllerProfile(

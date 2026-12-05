@@ -112,7 +112,7 @@ export function buildStreamingCorsHeaders(extra: Record<string, string> = {}): H
     "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
     "Access-Control-Allow-Headers": "Range, If-Range, If-None-Match, Content-Type",
     "Access-Control-Expose-Headers":
-      "Accept-Ranges, Content-Range, Content-Length, ETag, Content-Type, Cross-Origin-Resource-Policy",
+      "Accept-Ranges, Content-Range, Content-Length, Content-Disposition, ETag, Content-Type, Cross-Origin-Resource-Policy",
     "Cross-Origin-Resource-Policy": "cross-origin",
     "Cache-Control": "public, max-age=3600, must-revalidate",
     ...extra,

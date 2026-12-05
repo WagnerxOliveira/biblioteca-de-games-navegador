@@ -114,7 +114,7 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Access-Control-Expose-Headers",
-            value: "Accept-Ranges, Content-Range, Content-Length, ETag",
+            value: "Accept-Ranges, Content-Range, Content-Length, Content-Disposition, ETag",
           },
         ],
       },

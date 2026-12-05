@@ -29,8 +29,22 @@ export async function POST(
   const discParam = rawDisc !== null ? Number(rawDisc) : 1;
   if (!Number.isInteger(discParam) || discParam < 1) {
     return NextResponse.json(
-      { error: "Parâmetro 'disc' inválido." },
+      { code: "INVALID_DISC_NUMBER", error: "Parâmetro 'disc' inválido." },
       { status: 400 }
+    );
+  }
+
+  if (
+    rawDisc !== null &&
+    entry.discs.length > 0 &&
+    !entry.discs.some((d) => d.discNumber === discParam)
+  ) {
+    return NextResponse.json(
+      {
+        code: "DISC_NOT_FOUND",
+        error: `Disco ${discParam} não encontrado para '${entry.title}'.`,
+      },
+      { status: 404 }
     );
   }
 

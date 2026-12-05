@@ -21,6 +21,7 @@
       "Accept-Ranges",
       "Content-Range",
       "Content-Length",
+      "Content-Disposition",
       "ETag",
       "Content-Type",
       "Cross-Origin-Resource-Policy"

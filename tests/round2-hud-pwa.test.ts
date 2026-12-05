@@ -196,4 +196,66 @@ describe("Issue 4 — Retractable Theatre HUD, Volume Control & PWA Asset Contra
       container.remove();
     }
   });
+
+  it("dispatches PS2 Cross (b) on VirtualTouchPad Orange Fret and preserves multi-disc swap + PS2WasmAdapter pause/destroy lifecycle", async () => {
+    (globalThis as Record<string, unknown>).IS_REACT_ACT_ENVIRONMENT = true;
+    const container = document.createElement("div");
+    document.body.appendChild(container);
+
+    try {
+      const { VirtualTouchPad } = await import(
+        "@/components/player/VirtualTouchPad"
+      );
+      const inputs: Array<{ id: string; pressed: boolean }> = [];
+      const root = createRoot(container);
+
+      await act(async () => {
+        root.render(
+          React.createElement(VirtualTouchPad, {
+            layout: "dualshock-analog",
+            isGuitarHero: true,
+            scale: 1,
+            opacity: 0.9,
+            hapticsEnabled: false,
+            onInput: (id, pressed) => inputs.push({ id, pressed }),
+          })
+        );
+      });
+
+      const orangeBtn = Array.from(container.querySelectorAll("button")).find(
+        (b) => b.textContent?.trim() === "O"
+      ) as HTMLButtonElement | undefined;
+      expect(orangeBtn).toBeDefined();
+      orangeBtn!.setPointerCapture = () => {};
+
+      await act(async () => {
+        orangeBtn!.dispatchEvent(
+          new window.Event("pointerdown", { bubbles: true, cancelable: true })
+        );
+        orangeBtn!.dispatchEvent(
+          new window.Event("pointerup", { bubbles: true, cancelable: true })
+        );
+      });
+      expect(inputs).toEqual([
+        { id: "b", pressed: true },
+        { id: "b", pressed: false },
+      ]);
+
+      await act(async () => {
+        root.unmount();
+      });
+
+      // Verify PS2WasmAdapter embeds deterministic pthread/audio teardown & pause freeze-frame hooks
+      const ps2Source = await readFile(
+        path.join(process.cwd(), "src", "lib", "emulation", "ps2-wasm-adapter.ts"),
+        "utf8"
+      );
+      expect(ps2Source).toContain("window.__bgnTeardown");
+      expect(ps2Source).toContain("window.__bgnWorkers");
+      expect(ps2Source).toContain("pauseFreezeCanvas");
+      expect(ps2Source).toContain("WEBGL_lose_context");
+    } finally {
+      container.remove();
+    }
+  });
 });

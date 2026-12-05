@@ -7,6 +7,9 @@ export async function GET(): Promise<NextResponse> {
   const catalog = getLibraryCatalog();
   const r2 = getR2ConfigFromEnv();
   const r2PublicUrl = process.env.NEXT_PUBLIC_R2_PUBLIC_URL?.trim() || null;
+  const cloudPublishedGames = catalog.games.filter(
+    (g) => g.playable && Boolean(g.cloudMedia)
+  ).length;
 
   return NextResponse.json(
     {
@@ -21,12 +24,15 @@ export async function GET(): Promise<NextResponse> {
         ? "cloudflare-r2-cdn"
         : r2
           ? "cloudflare-r2-s3"
-          : "local-hybrid-range-206",
+          : process.env.VERCEL && cloudPublishedGames > 0
+            ? "github-releases-range-206"
+            : "local-hybrid-range-206",
       cloudDatabaseConfigured: isCloudDbConfigured(),
       catalog: {
         generatedAt: catalog.generatedAt,
         totalPhysicalFilesScanned: catalog.totalPhysicalFilesScanned,
         totalPlayableGames: catalog.totalPlayableGames,
+        cloudPublishedGames,
         activeConsoles: catalog.activeConsoles,
         anomaliesDetected: catalog.anomalies.length,
       },

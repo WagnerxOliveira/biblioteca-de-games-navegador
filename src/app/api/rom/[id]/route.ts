@@ -113,7 +113,6 @@ export async function handleRomStreamRequest(
 
   if (
     rawDiscParam !== null &&
-    discParam > 1 &&
     entry.discs.length > 0 &&
     !entry.discs.some((d) => d.discNumber === discParam)
   ) {

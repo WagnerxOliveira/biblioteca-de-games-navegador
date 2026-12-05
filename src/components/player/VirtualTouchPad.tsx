@@ -31,11 +31,17 @@ function TouchBtn({
   onInput,
 }: TouchButtonProps): React.ReactElement {
   const [active, setActive] = useState(false);
+  const activeRef = useRef(false);
 
   const press = (e: React.PointerEvent<HTMLButtonElement>) => {
     e.preventDefault();
-    e.currentTarget.setPointerCapture(e.pointerId);
-    if (!active) {
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {
+      // Synthetic or non-capturable pointer event
+    }
+    if (!activeRef.current) {
+      activeRef.current = true;
       setActive(true);
       if (hapticsEnabled) triggerHapticPulse(14, 0.3);
       onInput(id, true);
@@ -44,7 +50,8 @@ function TouchBtn({
 
   const release = (e: React.PointerEvent<HTMLButtonElement>) => {
     e.preventDefault();
-    if (active) {
+    if (activeRef.current) {
+      activeRef.current = false;
       setActive(false);
       onInput(id, false);
     }
@@ -137,7 +144,11 @@ function VirtualAnalogStick({
       ref={baseRef}
       onPointerDown={(e) => {
         e.preventDefault();
-        e.currentTarget.setPointerCapture(e.pointerId);
+        try {
+          e.currentTarget.setPointerCapture(e.pointerId);
+        } catch {
+          // Non-capturable pointer event
+        }
         updateVector(e.clientX, e.clientY);
       }}
       onPointerMove={(e) => {
@@ -221,7 +232,7 @@ export function VirtualTouchPad({
             className="h-12 flex-1 border-blue-500/50 text-sm text-blue-300"
           />
           <TouchBtn
-            id="a"
+            id="b"
             label="O"
             accentColor="#f97316"
             hapticsEnabled={hapticsEnabled}

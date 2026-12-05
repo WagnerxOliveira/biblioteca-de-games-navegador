@@ -170,6 +170,7 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
   private messageHandler: ((ev: MessageEvent) => void) | null = null;
 
   private running = false;
+  private paused = false;
   private wasmCoreReady = false;
   private wasmBooted = false;
   private showTelemetryDrawer = false;
@@ -320,10 +321,14 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
         );
       } else if (msg.type === "PS2_BOOTED") {
         this.wasmBooted = true;
-        this.running = true;
+        if (!this.paused) {
+          this.running = true;
+        } else {
+          this.postToFrame({ action: "PAUSE" });
+        }
         this.syncOverlayVisibility();
       } else if (msg.type === "PS2_FPS" && typeof msg.fps === "number") {
-        this.liveGsFps = msg.fps;
+        this.liveGsFps = this.paused ? 0 : msg.fps;
       } else if (msg.type === "PS2_SAB_FAST_HIT") {
         this.blockCache?.recordExternalHit();
         if (typeof msg.lastBlock === "number") {
@@ -423,12 +428,38 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
     );
     z-index: 9999;
   }
-  body.shader-pixel-integer #outputCanvas { image-rendering: pixelated !important; }
-  body.shader-smooth-bilinear #outputCanvas { image-rendering: auto !important; filter: contrast(1.05) saturate(1.06); }
+  body.shader-pixel-integer #outputCanvas, body.shader-pixel-integer #pauseFreezeCanvas { image-rendering: pixelated !important; }
+  body.shader-smooth-bilinear #outputCanvas, body.shader-smooth-bilinear #pauseFreezeCanvas { image-rendering: auto !important; filter: contrast(1.05) saturate(1.06); }
+  #pauseFreezeCanvas {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    pointer-events: none;
+    display: none;
+    z-index: 5;
+  }
 </style>
 <script>
-  // Intercept Web Audio API before Play.js OpenAL initializes so Volume, Mute & Pause work natively
+  // Intercept Worker & Web Audio API before Play.js initializes so pthreads, Volume, Mute, Pause & Destroy are deterministic
   (function () {
+    var NativeWorker = window.Worker;
+    window.__bgnWorkers = [];
+    if (NativeWorker) {
+      function PatchedWorker(scriptURL, options) {
+        var w = options ? new NativeWorker(scriptURL, options) : new NativeWorker(scriptURL);
+        window.__bgnWorkers.push(w);
+        return w;
+      }
+      PatchedWorker.prototype = NativeWorker.prototype;
+      window.Worker = PatchedWorker;
+    }
+
     var NativeAC = window.AudioContext || window.webkitAudioContext;
     if (!NativeAC) return;
     window.__bgnAudioContexts = [];
@@ -464,23 +495,59 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
 </head>
 <body class="shader-${this.shader}">
 <canvas id="outputCanvas" width="640" height="480" tabindex="-1"></canvas>
+<canvas id="pauseFreezeCanvas" width="640" height="480"></canvas>
 <script type="module">
   const playJsUrl = ${JSON.stringify(playJsAbsUrl)};
   const playBaseDir = ${JSON.stringify(playBaseDir)};
   let activeKeyMap = ${keyMapJson};
   let PlayModule = null;
   let vmInitialized = false;
+  let vmPaused = false;
+  let destroyed = false;
+  let fpsTimer = null;
   let nextReqId = 1;
   const pendingReads = new Map();
+  const pausedReadQueue = [];
   const canvas = document.getElementById("outputCanvas");
+  const freezeCanvas = document.getElementById("pauseFreezeCanvas");
 
   function resumeAudioContexts() {
+    if (vmPaused || destroyed) return;
     for (const ctx of window.__bgnAudioContexts || []) {
       if (ctx.state === "suspended") ctx.resume().catch(() => {});
     }
   }
   window.addEventListener("pointerdown", resumeAudioContexts, { passive: true });
   window.addEventListener("keydown", resumeAudioContexts, { passive: true });
+
+  window.__bgnTeardown = function () {
+    if (destroyed) return;
+    destroyed = true;
+    vmPaused = true;
+    if (fpsTimer !== null) {
+      clearInterval(fpsTimer);
+      fpsTimer = null;
+    }
+    pausedReadQueue.length = 0;
+    pendingReads.clear();
+    for (const w of window.__bgnWorkers || []) {
+      try { w.terminate(); } catch (_) {}
+    }
+    window.__bgnWorkers = [];
+    for (const ctx of window.__bgnAudioContexts || []) {
+      try {
+        if (ctx.state !== "closed") ctx.close().catch(() => {});
+      } catch (_) {}
+    }
+    window.__bgnAudioContexts = [];
+    window.__bgnMasterGains = [];
+    try {
+      const gl = canvas && canvas.getContext("webgl2");
+      const loseExt = gl && gl.getExtension("WEBGL_lose_context");
+      if (loseExt) loseExt.loseContext();
+    } catch (_) {}
+  };
+  window.addEventListener("pagehide", window.__bgnTeardown);
 
   class SharedRangeDiscDevice {
     constructor(mod) {
@@ -543,8 +610,17 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
     }
 
     read(dstPtr, offset, size) {
+      if (destroyed) {
+        this.doneFlag = false;
+        return;
+      }
       if (size <= 0 || offset >= this.fileSize) {
         this.doneFlag = true;
+        return;
+      }
+      if (vmPaused) {
+        this.doneFlag = false;
+        pausedReadQueue.push({ dstPtr, offset, size });
         return;
       }
       if (this.tryReadFromSharedCache(dstPtr, offset, size)) {
@@ -554,7 +630,7 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
       this.doneFlag = false;
       const reqId = nextReqId++;
       pendingReads.set(reqId, (u8) => {
-        if (u8 && u8.byteLength > 0) {
+        if (u8 && u8.byteLength > 0 && !destroyed) {
           this.module.HEAPU8.set(u8, dstPtr >>> 0);
         }
         this.doneFlag = true;
@@ -567,13 +643,14 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
     }
 
     isDone() {
-      return this.doneFlag;
+      return !vmPaused && !destroyed && this.doneFlag;
     }
   }
 
   function dispatchPlayKeyCode(playCode, pressed) {
-    if (!canvas || !playCode) return;
-    resumeAudioContexts();
+    if (!canvas || !playCode || destroyed) return;
+    if (vmPaused && pressed) return;
+    if (pressed) resumeAudioContexts();
     const ev = new KeyboardEvent(pressed ? "keydown" : "keyup", {
       code: playCode,
       key: playCode,
@@ -679,15 +756,41 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
       return;
     }
 
+    if (cmd.action === "DESTROY") {
+      window.__bgnTeardown();
+      return;
+    }
+
     if (cmd.action === "PAUSE") {
+      vmPaused = true;
+      if (freezeCanvas && canvas) {
+        try {
+          freezeCanvas.width = canvas.width || 640;
+          freezeCanvas.height = canvas.height || 480;
+          const fCtx = freezeCanvas.getContext("2d");
+          if (fCtx) fCtx.drawImage(canvas, 0, 0, freezeCanvas.width, freezeCanvas.height);
+          freezeCanvas.style.display = "block";
+        } catch (_) {}
+      }
       for (const ctx of window.__bgnAudioContexts || []) {
         if (ctx.state === "running") ctx.suspend().catch(() => {});
       }
+      if (PlayModule && PlayModule.clearStats) PlayModule.clearStats();
+      parent.postMessage({ type: "PS2_FPS", fps: 0 }, "*");
       return;
     }
 
     if (cmd.action === "RESUME") {
+      vmPaused = false;
+      if (freezeCanvas) freezeCanvas.style.display = "none";
+      if (PlayModule && PlayModule.clearStats) PlayModule.clearStats();
       resumeAudioContexts();
+      if (PlayModule && PlayModule.discImageDevice && pausedReadQueue.length > 0) {
+        const queued = pausedReadQueue.splice(0, pausedReadQueue.length);
+        for (const q of queued) {
+          PlayModule.discImageDevice.read(q.dstPtr, q.offset, q.size);
+        }
+      }
       return;
     }
 
@@ -759,11 +862,17 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
       PlayModule.ccall("initVm", "", [], []);
       vmInitialized = true;
 
-      setInterval(() => {
+      fpsTimer = setInterval(() => {
+        if (destroyed) return;
         if (PlayModule && PlayModule.getFrames && PlayModule.clearStats) {
-          const f = PlayModule.getFrames();
-          PlayModule.clearStats();
-          parent.postMessage({ type: "PS2_FPS", fps: f }, "*");
+          if (vmPaused) {
+            PlayModule.clearStats();
+            parent.postMessage({ type: "PS2_FPS", fps: 0 }, "*");
+          } else {
+            const f = PlayModule.getFrames();
+            PlayModule.clearStats();
+            parent.postMessage({ type: "PS2_FPS", fps: f }, "*");
+          }
         }
       }, 1000);
 
@@ -982,7 +1091,7 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
       await this.tryBootMountedMedia(urlOrNameHint);
     }
 
-    if (!this.running) {
+    if (!this.running && !this.paused) {
       this.running = true;
       options.onReady?.();
     }
@@ -1138,7 +1247,11 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
       const stats = this.blockCache?.getStats();
       if (this.badgeEl) {
         const streamedMb = (this.streamedBytesTotal / 1024 ** 2).toFixed(1);
-        const fpsLabel = this.wasmBooted ? `${this.liveGsFps} FPS` : "BOOT";
+        const fpsLabel = !this.wasmBooted
+          ? "BOOT"
+          : this.paused
+            ? "PAUSADO"
+            : `${this.liveGsFps} FPS`;
         this.badgeEl.textContent = `Play!.js WASM (${fpsLabel}) • SAB ${stats?.occupiedSlots ?? 0}/${stats?.totalSlots ?? 128} • ${streamedMb} MB`;
       }
 
@@ -1244,11 +1357,14 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
   }
 
   public pause(): void {
+    this.paused = true;
     this.running = false;
+    this.liveGsFps = 0;
     this.postToFrame({ action: "PAUSE" });
   }
 
   public resume(): void {
+    this.paused = false;
     this.running = true;
     this.postToFrame({ action: "RESUME" });
   }
@@ -1408,8 +1524,10 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
 
   public async destroy(): Promise<void> {
     this.running = false;
+    this.paused = false;
     this.wasmCoreReady = false;
     this.wasmBooted = false;
+    this.liveGsFps = 0;
     if (this.rafId !== null) {
       window.cancelAnimationFrame(this.rafId);
       this.rafId = null;
@@ -1417,6 +1535,12 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
     if (this.messageHandler) {
       window.removeEventListener("message", this.messageHandler);
       this.messageHandler = null;
+    }
+    for (const resolveSram of this.pendingSramResolvers.splice(0)) {
+      resolveSram(null);
+    }
+    for (const resolveShot of this.pendingShotResolvers.splice(0)) {
+      resolveShot(null);
     }
     for (const waiters of this.pendingBlockWaiters.values()) {
       for (const w of waiters) {
@@ -1433,10 +1557,19 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
       this.workerBlobUrl = null;
     }
     if (this.iframe) {
+      try {
+        const win = this.iframe.contentWindow as
+          | (Window & { __bgnTeardown?: () => void })
+          | null;
+        win?.__bgnTeardown?.();
+      } catch {
+        // Cross-context fallback
+      }
       this.iframe.srcdoc = "";
       this.iframe.remove();
       this.iframe = null;
     }
+    this.activeInputs.clear();
     this.localBlobSource = null;
     this.overlayCanvas = null;
     this.badgeEl = null;

@@ -49,6 +49,7 @@ import {
   listSaveSlotsForGame,
   loadControllerProfile,
   recordPlaySession,
+  saveControllerProfile,
   saveSlotToIndexedDb,
 } from "@/lib/saves/indexeddb-store";
 import { ControlsModal } from "./ControlsModal";
@@ -97,14 +98,10 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const [streamError, setStreamError] = useState<string | null>(null);
   const [preparingLocalIso, setPreparingLocalIso] = useState(false);
+  const [selectedDiscIndex, setSelectedDiscIndex] = useState<number>(0);
+  const selectedDiscIndexRef = useRef<number>(0);
   const [activeStreamUrl, setActiveStreamUrl] = useState<string>(() =>
-    buildRomStreamUrl(entry, {
-      m3uPlaylist:
-        Boolean(process.env.NEXT_PUBLIC_R2_PUBLIC_URL) &&
-        entry.consoleId === "ps1" &&
-        entry.isMultiDisc &&
-        entry.discs.length > 1,
-    })
+    buildRomStreamUrl(entry)
   );
   const [overrideConsoleForDemo, setOverrideConsoleForDemo] = useState<boolean>(false);
 
@@ -171,7 +168,18 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
       ? `${entry.consoleId}:guitar-hero`
       : `${entry.consoleId}:standard`;
     void loadControllerProfile(profKey).then((saved) => {
-      if (saved) setControllerProfile(saved);
+      if (!saved) return;
+      if (
+        saved.presetKind === "guitar-hero" &&
+        saved.keyboardMap.a === "Digit5" &&
+        saved.keyboardMap.b === "KeyZ"
+      ) {
+        const healed = buildDefaultControllerProfile(entry.consoleId, true);
+        setControllerProfile(healed);
+        void saveControllerProfile(healed);
+        return;
+      }
+      setControllerProfile(saved);
     });
   }, [entry.id, entry.consoleId, entry.isGuitarHero]);
 
@@ -202,6 +210,8 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
       if (!container) return;
 
       setStreamError(null);
+      setPaused(false);
+      setFastForward(false);
       if (adapterRef.current) {
         await adapterRef.current.destroy();
         adapterRef.current = null;
@@ -209,6 +219,9 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
 
       const targetConsole = demoNesMode ? "nes" : entry.consoleId;
       const adapter = await createEmulatorAdapter(targetConsole);
+      if (!demoNesMode && selectedDiscIndexRef.current > 0) {
+        void adapter.swapDisc(selectedDiscIndexRef.current);
+      }
       adapterRef.current = adapter;
 
       const [bios, initialSramBytes, hw] = await Promise.all([
@@ -498,12 +511,18 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     setPreparingLocalIso(true);
     notify("Extraindo imagem de disco no servidor local para streaming HTTP 206 direto...");
     try {
-      const res = await fetch(`/api/rom/${encodeURIComponent(entry.id)}/prepare`, {
-        method: "POST",
-      });
+      const discNum = entry.discs[selectedDiscIndexRef.current]?.discNumber ?? 1;
+      const discQuery = discNum > 1 ? `?disc=${discNum}` : "";
+      const res = await fetch(
+        `/api/rom/${encodeURIComponent(entry.id)}/prepare${discQuery}`,
+        {
+          method: "POST",
+        }
+      );
       const data = (await res.json()) as { ok?: boolean; streamUrl?: string; error?: string };
       if (res.ok && data.streamUrl) {
-        setActiveStreamUrl(`${data.streamUrl}&t=${Date.now()}`);
+        const sep = data.streamUrl.includes("?") ? "&" : "?";
+        setActiveStreamUrl(`${data.streamUrl}${sep}t=${Date.now()}`);
         notify("Imagem ISO/BIN normalizada! Streaming HTTP 206 por blocos ativo.");
       } else {
         notify(data.error ?? "Não foi possível extrair no ambiente atual.");
@@ -627,19 +646,28 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
             {entry.isMultiDisc && entry.discs.length > 1 && (
               <select
                 aria-label="Trocar disco"
+                value={selectedDiscIndex}
                 onChange={(e) => {
                   const idx = Number(e.target.value);
                   const selectedDisc = entry.discs[idx];
+                  selectedDiscIndexRef.current = idx;
+                  setSelectedDiscIndex(idx);
                   void adapterRef.current?.swapDisc(idx);
                   if (selectedDisc && !activeStreamUrl.includes(".m3u")) {
-                    void adapterRef.current?.exportSram().then((bytes) => {
-                      if (bytes) void persistSramBytes(bytes);
+                    const currentAdapter = adapterRef.current;
+                    void (async () => {
+                      const bytes = currentAdapter
+                        ? await currentAdapter.exportSram()
+                        : null;
+                      if (bytes) {
+                        await persistSramBytes(bytes);
+                      }
                       setActiveStreamUrl(
                         buildRomStreamUrl(entry, { discNumber: selectedDisc.discNumber })
                       );
-                    });
+                    })();
                   }
-                  notify(`Disco ${idx + 1} inserido!`);
+                  notify(`Disco ${selectedDisc?.discNumber ?? idx + 1} inserido!`);
                 }}
                 className="rounded-xl border border-cyan-400/30 bg-cyan-950/40 px-2.5 py-1.5 text-xs font-bold text-cyan-200"
               >

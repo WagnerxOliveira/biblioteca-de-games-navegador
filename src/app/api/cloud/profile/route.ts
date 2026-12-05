@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { findGameByIdOrSlug } from "@/lib/catalog/load-catalog";
 import { checkRateLimit } from "@/lib/db/rate-limit";
 import {
   createAuthenticatedSupabaseClient,
@@ -53,6 +54,8 @@ export async function POST(request: Request): Promise<NextResponse> {
 
   const userId = authData.user.id;
   const favSet = new Set(parsed.data.favorites);
+  const historyGameIds = new Set(parsed.data.history.map((h) => h.gameId));
+  const nowIso = new Date().toISOString();
 
   if (parsed.data.history.length > 0) {
     const rows = parsed.data.history.map((h) => ({
@@ -64,11 +67,37 @@ export async function POST(request: Request): Promise<NextResponse> {
       is_favorite: favSet.has(h.gameId),
       total_seconds_played: h.totalSecondsPlayed,
       last_played_at: h.lastPlayedAt,
-      updated_at: new Date().toISOString(),
+      updated_at: nowIso,
     }));
     const { error } = await supabase
       .from("player_library_state")
       .upsert(rows, { onConflict: "user_id,game_id" });
+    if (error) {
+      return NextResponse.json({ error: error.message }, { status: 500 });
+    }
+  }
+
+  const favoriteOnlyRows = parsed.data.favorites
+    .filter((favId) => !historyGameIds.has(favId))
+    .map((favId) => {
+      const catEntry = findGameByIdOrSlug(favId);
+      if (!catEntry) return null;
+      return {
+        user_id: userId,
+        game_id: catEntry.id,
+        console_id: catEntry.consoleId,
+        title: catEntry.title,
+        cover_url: catEntry.coverUrl,
+        is_favorite: true,
+        updated_at: nowIso,
+      };
+    })
+    .filter((r): r is NonNullable<typeof r> => r !== null);
+
+  if (favoriteOnlyRows.length > 0) {
+    const { error } = await supabase
+      .from("player_library_state")
+      .upsert(favoriteOnlyRows, { onConflict: "user_id,game_id" });
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }

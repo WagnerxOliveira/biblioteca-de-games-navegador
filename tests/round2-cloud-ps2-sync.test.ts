@@ -14,9 +14,16 @@ import {
 } from "../scripts/sync-games";
 import { serveCloudMediaWithRange } from "@/lib/storage/range-stream";
 import { GET as getRomStream } from "@/app/api/rom/[id]/route";
+import { POST as postPrepareRom } from "@/app/api/rom/[id]/prepare/route";
 import { getLibraryCatalog } from "@/lib/catalog/load-catalog";
 import { parseIso9660VolumeFromBlockZero } from "@/lib/emulation/ps2-block-cache";
+import { extractFileNameFromContentDisposition } from "@/lib/emulation/libretro-adapter";
 import { VIRTUAL_CONTROL_TO_PLAYJS_CODE } from "@/lib/emulation/ps2-wasm-adapter";
+import {
+  buildDefaultControllerProfile,
+  GUITAR_HERO_GAMEPAD_MAP,
+  GUITAR_HERO_KEYBOARD_MAP,
+} from "@/lib/input/keybindings";
 import type { CloudMediaDescriptor } from "@/types/library";
 
 describe("Issue 2 — Exact r2Key Extensions (.bin/.pbp/.iso/.chd/.bin.ecm) & Multi-Disc Normalization", () => {
@@ -345,5 +352,47 @@ describe("Issue 3 — Real Play!.js WebAssembly Core Bundle, CD-ROM XA PVD & Dua
       { params: Promise.resolve({ id: sample.id }) }
     );
     expect(missingDisc.status).toBe(404);
+
+    const prepNan = await postPrepareRom(
+      new Request(`http://localhost:3000/api/rom/${sample.id}/prepare?disc=abc`, {
+        method: "POST",
+      }),
+      { params: Promise.resolve({ id: sample.id }) }
+    );
+    expect(prepNan.status).toBe(400);
+
+    const prepMissing = await postPrepareRom(
+      new Request(`http://localhost:3000/api/rom/${sample.id}/prepare?disc=99`, {
+        method: "POST",
+      }),
+      { params: Promise.resolve({ id: sample.id }) }
+    );
+    expect(prepMissing.status).toBe(404);
+  });
+
+  it("maps Guitar Hero 5-Fret Orange Fret (Digit5 / South button 0) to PS2 Cross (b -> KeyZ) and extracts Content-Disposition filenames accurately", () => {
+    expect(GUITAR_HERO_KEYBOARD_MAP.l2).toBe("Digit1");
+    expect(GUITAR_HERO_KEYBOARD_MAP.l).toBe("Digit2");
+    expect(GUITAR_HERO_KEYBOARD_MAP.r).toBe("Digit3");
+    expect(GUITAR_HERO_KEYBOARD_MAP.r2).toBe("Digit4");
+    expect(GUITAR_HERO_KEYBOARD_MAP.b).toBe("Digit5");
+    expect(VIRTUAL_CONTROL_TO_PLAYJS_CODE.b).toBe("KeyZ");
+    expect(GUITAR_HERO_KEYBOARD_MAP.a).toBe("KeyX");
+    expect(GUITAR_HERO_GAMEPAD_MAP.b).toBe(0);
+    expect(GUITAR_HERO_GAMEPAD_MAP.a).toBe(1);
+
+    const ghProfile = buildDefaultControllerProfile("ps2", true);
+    expect(ghProfile.keyboardMap.b).toBe("Digit5");
+    expect(ghProfile.gamepadMap.b).toBe(0);
+
+    expect(
+      extractFileNameFromContentDisposition(
+        "inline; filename*=UTF-8''Pepsiman%20(Japan).bin"
+      )
+    ).toBe("Pepsiman (Japan).bin");
+    expect(
+      extractFileNameFromContentDisposition('inline; filename="EBOOT.PBP"')
+    ).toBe("EBOOT.PBP");
+    expect(extractFileNameFromContentDisposition(null)).toBeNull();
   });
 });

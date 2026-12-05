@@ -155,6 +155,32 @@ function buildCodeToEjsIndexMap(profile: ControllerBindingProfile): Record<strin
 }
 
 /**
+ * Extracts the true binary filename served by `/api/rom/[id]` or CDN from
+ * RFC 5987 (`filename*=UTF-8''...`) or quoted (`filename="..."`) Content-Disposition,
+ * ensuring locally normalized `.bin`/`.pbp`/`.chd` payloads never masquerade as `.zip`.
+ */
+export function extractFileNameFromContentDisposition(
+  headerValue: string | null
+): string | null {
+  if (!headerValue) return null;
+  const utf8Match = /filename\*\s*=\s*(?:UTF-8|utf-8)''([^;\s]+)/.exec(headerValue);
+  if (utf8Match?.[1]) {
+    try {
+      const decoded = decodeURIComponent(utf8Match[1]).trim();
+      if (decoded && /\.[a-z0-9]+$/i.test(decoded)) return decoded;
+    } catch {
+      // Fall through to plain filename
+    }
+  }
+  const quotedMatch = /filename\s*=\s*"([^"]+)"/i.exec(headerValue);
+  if (quotedMatch?.[1]) {
+    const cleaned = quotedMatch[1].trim();
+    if (cleaned && /\.[a-z0-9]+$/i.test(cleaned)) return cleaned;
+  }
+  return null;
+}
+
+/**
  * Libretro / RetroArch WebAssembly Adapter powered by EmulatorJS inside an isolated
  * same-origin iframe container for deterministic lifecycle cleanup & zero WebGL/Audio leaks.
  */
@@ -210,6 +236,9 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
           signal: abortCtrl.signal,
         });
         this.streamingPingMs = Math.max(1, Math.round(performance.now() - t0));
+        derivedStreamFileName = extractFileNameFromContentDisposition(
+          probe.headers.get("content-disposition")
+        );
         const cr = probe.headers.get("content-range");
         if (cr) {
           const slash = cr.lastIndexOf("/");
@@ -263,12 +292,14 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
       this.remoteTotalBytes > CHUNK_BYTES
     ) {
       try {
-        const urlObj = new URL(effectiveGameUrl);
-        const lastSeg = decodeURIComponent(
-          urlObj.pathname.split("/").filter(Boolean).pop() ?? ""
-        );
-        if (/\.[a-z0-9]+$/i.test(lastSeg)) {
-          derivedStreamFileName = lastSeg;
+        if (!derivedStreamFileName) {
+          const urlObj = new URL(effectiveGameUrl);
+          const lastSeg = decodeURIComponent(
+            urlObj.pathname.split("/").filter(Boolean).pop() ?? ""
+          );
+          if (/\.[a-z0-9]+$/i.test(lastSeg)) {
+            derivedStreamFileName = lastSeg;
+          }
         }
 
         const totalBytes = this.remoteTotalBytes;
@@ -346,6 +377,24 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
       }
     } else {
       this.streamedBytesTotal = this.remoteTotalBytes;
+      if (
+        !effectiveGameUrl.startsWith("blob:") &&
+        effectiveGameUrl.includes("/api/rom/") &&
+        derivedStreamFileName
+      ) {
+        try {
+          const u = new URL(effectiveGameUrl);
+          const parts = u.pathname.split("/").filter(Boolean);
+          // `/api/rom/[id]/[filename]` -> align `[filename]` with real Content-Disposition extension
+          if (parts.length >= 4 && parts[0] === "api" && parts[1] === "rom") {
+            parts[3] = encodeURIComponent(derivedStreamFileName);
+            u.pathname = `/${parts.join("/")}`;
+            effectiveGameUrl = u.toString();
+          }
+        } catch {
+          // Keep original effectiveGameUrl
+        }
+      }
     }
 
     const mergedCoreOptions: Record<string, string> = {
@@ -837,6 +886,12 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
     if (this.messageHandler) {
       window.removeEventListener("message", this.messageHandler);
       this.messageHandler = null;
+    }
+    for (const resolveState of this.pendingStateResolvers.splice(0)) {
+      resolveState(null);
+    }
+    for (const resolveSram of this.pendingSramResolvers.splice(0)) {
+      resolveSram(null);
     }
     if (this.iframe) {
       this.iframe.srcdoc = "";
