@@ -216,31 +216,36 @@ export async function recordPlaySession(
   item: Omit<PlayHistoryItem, "lastPlayedAt" | "totalSecondsPlayed">,
   addedSeconds: number
 ): Promise<PlayHistoryItem> {
-  const db = await openLocalDb();
-  const updated = await new Promise<PlayHistoryItem>((resolve, reject) => {
-    const tx = db.transaction(STORE_HISTORY, "readwrite");
-    const store = tx.objectStore(STORE_HISTORY);
-    const getReq = store.get(item.gameId);
-    let finalRecord: PlayHistoryItem = {
-      ...item,
-      lastPlayedAt: new Date().toISOString(),
-      totalSecondsPlayed: Math.max(0, Math.round(addedSeconds)),
-    };
-    getReq.onsuccess = () => {
-      const prev = getReq.result as PlayHistoryItem | undefined;
-      finalRecord = {
-        ...item,
-        lastPlayedAt: new Date().toISOString(),
-        totalSecondsPlayed:
-          (prev?.totalSecondsPlayed ?? 0) + Math.max(0, Math.round(addedSeconds)),
+  const fallbackRecord: PlayHistoryItem = {
+    ...item,
+    lastPlayedAt: new Date().toISOString(),
+    totalSecondsPlayed: Math.max(0, Math.round(addedSeconds)),
+  };
+  try {
+    const db = await openLocalDb();
+    const updated = await new Promise<PlayHistoryItem>((resolve, reject) => {
+      const tx = db.transaction(STORE_HISTORY, "readwrite");
+      const store = tx.objectStore(STORE_HISTORY);
+      const getReq = store.get(item.gameId);
+      let finalRecord: PlayHistoryItem = fallbackRecord;
+      getReq.onsuccess = () => {
+        const prev = getReq.result as PlayHistoryItem | undefined;
+        finalRecord = {
+          ...item,
+          lastPlayedAt: new Date().toISOString(),
+          totalSecondsPlayed:
+            (prev?.totalSecondsPlayed ?? 0) + Math.max(0, Math.round(addedSeconds)),
+        };
+        store.put(finalRecord);
       };
-      store.put(finalRecord);
-    };
-    tx.oncomplete = () => resolve(finalRecord);
-    tx.onerror = () => reject(tx.error);
-  });
-  db.close();
-  return updated;
+      tx.oncomplete = () => resolve(finalRecord);
+      tx.onerror = () => reject(tx.error);
+    });
+    db.close();
+    return updated;
+  } catch {
+    return fallbackRecord;
+  }
 }
 
 export async function listContinuePlaying(limit = 12): Promise<PlayHistoryItem[]> {

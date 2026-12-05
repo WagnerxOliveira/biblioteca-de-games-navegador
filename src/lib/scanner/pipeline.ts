@@ -1,10 +1,13 @@
 import { readdir, readFile, stat, writeFile, mkdir } from "node:fs/promises";
+import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
+import { promisify } from "node:util";
 import path from "node:path";
 import type {
   AnomalyReport,
   CatalogEntry,
   ConsoleId,
+  ContainerMagicFormat,
   FolderAuditStat,
   LibraryCatalog,
   LibraryLockFile,
@@ -47,6 +50,150 @@ export interface SyncPipelineOptions {
   lockFilePath?: string;
   catalogOutputPath?: string;
   writeOutputs?: boolean;
+  chdmanAvailable?: boolean;
+}
+
+const execFileAsync = promisify(execFile);
+let cachedChdmanAvailable: boolean | null = null;
+
+export async function isChdmanInstalled(): Promise<boolean> {
+  if (cachedChdmanAvailable !== null) return cachedChdmanAvailable;
+  const checkCmd = process.platform === "win32" ? "where.exe" : "which";
+  try {
+    await execFileAsync(checkCmd, ["chdman"], { timeout: 2500 });
+    cachedChdmanAvailable = true;
+  } catch {
+    cachedChdmanAvailable = false;
+  }
+  return cachedChdmanAvailable;
+}
+
+export function resolveArtifactNormalizationPlan(params: {
+  consoleId: ConsoleId;
+  rawFileName: string;
+  innerExt: string;
+  primaryInnerFile: string;
+  innerFiles: readonly string[];
+  containerFormat: ContainerMagicFormat;
+  normalizedPath?: string;
+  chdmanAvailable: boolean;
+}): {
+  needsNormalization: boolean;
+  normalizationFormat: CatalogEntry["normalizationFormat"];
+  targetExt: string;
+} {
+  const {
+    consoleId,
+    rawFileName,
+    innerExt,
+    primaryInnerFile,
+    innerFiles,
+    containerFormat,
+    normalizedPath,
+    chdmanAvailable,
+  } = params;
+
+  const primaryLower = primaryInnerFile.toLowerCase();
+  const lowerInnerList = innerFiles.map((f) => f.toLowerCase());
+  const hasEcm =
+    innerExt === ".bin.ecm" || lowerInnerList.some((f) => f.endsWith(".ecm"));
+  const hasCue = lowerInnerList.some((f) => f.endsWith(".cue"));
+  const hasPbp =
+    innerExt === ".pbp" ||
+    primaryLower.endsWith("eboot.pbp") ||
+    lowerInnerList.some((f) => f.endsWith(".pbp"));
+  const hasChd =
+    containerFormat === "chd" ||
+    innerExt === ".chd" ||
+    lowerInnerList.some((f) => f.endsWith(".chd"));
+  const hasIso =
+    containerFormat === "iso9660" ||
+    innerExt === ".iso" ||
+    lowerInnerList.some((f) => f.endsWith(".iso"));
+  const hasBin =
+    innerExt === ".bin" || lowerInnerList.some((f) => f.endsWith(".bin"));
+  const hasImg =
+    innerExt === ".img" || lowerInnerList.some((f) => f.endsWith(".img"));
+
+  const needsNormalization =
+    consoleId === "ps1" || consoleId === "ps2" || hasEcm;
+
+  // 1. If a real normalized artifact path already exists in lockfile, trust its exact extension
+  if (normalizedPath) {
+    const actualExt = path.extname(normalizedPath.trim()).toLowerCase();
+    if (actualExt === ".chd") {
+      return { needsNormalization, normalizationFormat: "chd", targetExt: ".chd" };
+    }
+    if (actualExt === ".pbp") {
+      return { needsNormalization, normalizationFormat: "pbp", targetExt: ".pbp" };
+    }
+    if (actualExt === ".iso") {
+      return { needsNormalization, normalizationFormat: "iso", targetExt: ".iso" };
+    }
+    if (actualExt === ".bin" || actualExt === ".img") {
+      return {
+        needsNormalization,
+        normalizationFormat: hasEcm ? "unecm-bin" : "bin",
+        targetExt: actualExt,
+      };
+    }
+    if (actualExt) {
+      return {
+        needsNormalization,
+        normalizationFormat: "direct",
+        targetExt: actualExt,
+      };
+    }
+  }
+
+  // 2. Deterministic pre-normalization prediction matching `normalizeEntryForStreaming`
+  if (hasPbp) {
+    return { needsNormalization, normalizationFormat: "pbp", targetExt: ".pbp" };
+  }
+  if (hasChd) {
+    return { needsNormalization, normalizationFormat: "chd", targetExt: ".chd" };
+  }
+  if (hasEcm) {
+    return {
+      needsNormalization: true,
+      normalizationFormat: chdmanAvailable && hasCue ? "chd" : "unecm-bin",
+      targetExt: chdmanAvailable && hasCue ? ".chd" : ".bin",
+    };
+  }
+  if (consoleId === "ps2") {
+    if (hasIso) {
+      return { needsNormalization: true, normalizationFormat: "iso", targetExt: ".iso" };
+    }
+    if (chdmanAvailable && hasCue) {
+      return { needsNormalization: true, normalizationFormat: "chd", targetExt: ".chd" };
+    }
+    if (hasBin) {
+      return { needsNormalization: true, normalizationFormat: "bin", targetExt: ".bin" };
+    }
+    if (hasImg) {
+      return { needsNormalization: true, normalizationFormat: "bin", targetExt: ".img" };
+    }
+    return { needsNormalization: true, normalizationFormat: "iso", targetExt: ".iso" };
+  }
+  if (consoleId === "ps1") {
+    if (chdmanAvailable && hasCue) {
+      return { needsNormalization: true, normalizationFormat: "chd", targetExt: ".chd" };
+    }
+    if (hasIso) {
+      return { needsNormalization: true, normalizationFormat: "iso", targetExt: ".iso" };
+    }
+    if (hasImg && !hasBin) {
+      return { needsNormalization: true, normalizationFormat: "bin", targetExt: ".img" };
+    }
+    return { needsNormalization: true, normalizationFormat: "bin", targetExt: ".bin" };
+  }
+
+  const cleanExt = path.extname(rawFileName.trim()).toLowerCase() || ".rom";
+  return {
+    needsNormalization: false,
+    normalizationFormat: "direct",
+    targetExt: cleanExt,
+  };
 }
 
 export interface SyncPipelineStats {
@@ -120,6 +267,8 @@ export async function runLibrarySyncPipeline(
 
   const prevLock = await loadExistingLockFile(lockFilePath);
   const nextLockEntries: Record<string, LockEntry> = {};
+  const chdmanAvailable =
+    options.chdmanAvailable ?? (await isChdmanInstalled());
 
   let cacheHits = 0;
   let cacheMisses = 0;
@@ -215,9 +364,6 @@ export async function runLibrarySyncPipeline(
               .slice(0, 24),
             uncompressedBytes,
             detectedConsoleId,
-            r2UploadedAt: prev?.r2UploadedAt,
-            r2Etag: prev?.r2Etag,
-            normalizedPath: prev?.normalizedPath,
           };
         }
       }
@@ -401,30 +547,20 @@ export async function runLibrarySyncPipeline(
       const baseSlug = slugify(`${effectiveConsoleId}-${meta.displayTitle}`);
       const slug = `${baseSlug}-${idHash.slice(0, 6)}`;
 
-      const needsNormalization =
-        effectiveConsoleId === "ps1" ||
-        effectiveConsoleId === "ps2" ||
-        innerExt === ".bin.ecm";
-
-      const normalizationFormat: CatalogEntry["normalizationFormat"] =
-        innerExt === ".pbp" || primaryLower.endsWith("eboot.pbp")
-          ? "pbp"
-          : innerExt === ".bin.ecm"
-            ? "unecm-bin"
-            : effectiveConsoleId === "ps2"
-              ? "iso"
-              : effectiveConsoleId === "ps1"
-                ? "chd"
-                : "direct";
-
-      const targetExtForR2 =
-        normalizationFormat === "iso"
-          ? ".iso"
-          : normalizationFormat === "chd"
-            ? ".chd"
-            : normalizationFormat === "pbp"
-              ? ".pbp"
-              : path.extname(rawFileName.trim()).toLowerCase();
+      const {
+        needsNormalization,
+        normalizationFormat,
+        targetExt: targetExtForR2,
+      } = resolveArtifactNormalizationPlan({
+        consoleId: effectiveConsoleId,
+        rawFileName,
+        innerExt,
+        primaryInnerFile: lockEntry.primaryInnerFile,
+        innerFiles: lockEntry.innerFiles,
+        containerFormat: lockEntry.containerFormat,
+        normalizedPath: lockEntry.normalizedPath,
+        chdmanAvailable,
+      });
 
       const r2Key = `roms/${effectiveConsoleId}/${slug}${targetExtForR2}`;
 
@@ -463,6 +599,7 @@ export async function runLibrarySyncPipeline(
             relativePath: relPathPosix,
             sizeBytes,
             r2Key,
+            ...(lockEntry.cloudMedia ? { cloudMedia: lockEntry.cloudMedia } : {}),
           },
         ],
         playable,
@@ -473,6 +610,7 @@ export async function runLibrarySyncPipeline(
         coverUrl: meta.coverUrl,
         fallbackCoverSeed: `${effectiveConsoleId}:${meta.displayTitle}:${meta.serialCode ?? idHash}`,
         r2Key,
+        ...(lockEntry.cloudMedia ? { cloudMedia: lockEntry.cloudMedia } : {}),
         fingerprint: lockEntry.partialSha256.slice(0, 16),
       });
     }
@@ -544,16 +682,29 @@ export async function runLibrarySyncPipeline(
     for (const sib of siblings) consumedIds.add(sib.id);
 
     const primary = siblings[0]!;
-    mergedGames.push({
-      ...primary,
-      discCount: Math.max(primary.discCount, siblings.length),
-      discs: siblings.map((s) => ({
+    const mergedDiscs = siblings.map((s) => {
+      const discExt = path.extname(s.r2Key) || ".bin";
+      const discR2Key =
+        siblings.length > 1
+          ? `roms/${primary.consoleId}/${primary.slug}-disc${s.discNumber}${discExt}`
+          : s.r2Key;
+      const sibLock = nextLockEntries[s.relativePath];
+      return {
         discNumber: s.discNumber,
         label: `Disco ${s.discNumber}`,
         relativePath: s.relativePath,
         sizeBytes: s.sizeBytes,
-        r2Key: s.r2Key,
-      })),
+        r2Key: discR2Key,
+        ...(sibLock?.cloudMedia ? { cloudMedia: sibLock.cloudMedia } : {}),
+      };
+    });
+    const firstDisc = mergedDiscs[0]!;
+    mergedGames.push({
+      ...primary,
+      discCount: Math.max(primary.discCount, siblings.length),
+      r2Key: firstDisc.r2Key,
+      ...(firstDisc.cloudMedia ? { cloudMedia: firstDisc.cloudMedia } : {}),
+      discs: mergedDiscs,
     });
   }
 

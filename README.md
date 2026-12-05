@@ -72,15 +72,15 @@ flowchart LR
         SYNC -- "git commit & push\n(Apenas Manifesto + Código)" --> GIT --> VERCEL
     end
 
-    subgraph MediaPlane["Plano de Mídia Binária (Cloudflare R2 CDN)"]
-        R2["Bucket Cloudflare R2\nMultipart Upload (>5GB DVD9)\nHTTP 206 Partial Content\n$0 Taxa de Egresso"]
-        SYNC -- "S3 Multipart Delta Upload" --> R2
+    subgraph MediaPlane["Plano de Mídia Binária (Cloudflare R2 + GitHub Releases Split-Plane)"]
+        R2["Cloudflare R2 CDN / GitHub Releases\nMultipart & Multi-Part (>2GB) Fora do .git\nHTTP 206 Partial Content\n$0 Taxa de Egresso"]
+        SYNC -- "Delta Upload (--upload-cloud / --upload-r2)" --> R2
     end
 
     subgraph Client["Navegador do Jogador (Desktop / Tablet / Mobile)"]
-        UI["Hub AAA + Busca < 1ms\nPWA Instalável"]
+        UI["Hub AAA + Busca < 1ms\nHUD Retrátil + PWA Instalável"]
         LIBRETRO["LibretroWasmAdapter\nfceumm | snes9x | mgba | pcsx_rearmed"]
-        PS2["PS2WasmAdapter\nWeb Worker + SharedArrayBuffer\nCache LRU de Blocos 256 KB"]
+        PS2["PS2WasmAdapter (Play!.js WASM)\nWeb Worker + SharedArrayBuffer\nCache LRU de Blocos 256 KB"]
         IDB["IndexedDB Offline-First\nSRAM / Flash 128K / Save States"]
     end
 
@@ -106,7 +106,10 @@ flowchart LR
    # Atualiza apenas o delta em milissegundos (O(1) nos arquivos inalterados):
    npm run sync:games
 
-   # Ou sincroniza + envia apenas os novos binários ao Cloudflare R2 + faz commit & push:
+   # Publica apenas os novos binários na nuvem (R2 se configurado, ou GitHub Releases fora do .git) + commit & push:
+   npm run sync:games -- --upload-cloud --commit --push
+
+   # Ou força upload direto via API S3 Multipart para o Cloudflare R2:
    npm run sync:games -- --upload-r2 --commit --push
    ```
 3. **Deploy automático na Vercel:** Assim que o push chega à branch `main` no GitHub, a Vercel publica o catálogo atualizado em segundos — mantendo **zero arquivos binários pesados no histórico do Git** (validado por `npm run verify:git-safety`).

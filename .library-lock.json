@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-04T23:29:16.897Z",
+  "updatedAt": "2026-12-05T00:28:04.528Z",
   "entries": {
     "Game Boy Advance/Bomber-Man Tournament GBA.zip": {
       "relativePath": "Game Boy Advance/Bomber-Man Tournament GBA.zip",
@@ -13,7 +13,21 @@
         "Bomber-Man Tournament # GBA.GBA"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-bomber-man-tournament-9bf37d.zip",
+        "format": "zip",
+        "totalBytes": 2484780,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-bomber-man-tournament-9bf37d.zip",
+            "sizeBytes": 2484780
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Classic NES - Donkey Kong GBA.zip": {
       "relativePath": "Game Boy Advance/Classic NES - Donkey Kong GBA.zip",
@@ -26,7 +40,21 @@
         "Classic NES - Donkey Kong # GBA.GBA"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-classic-nes-donkey-kong-fe67fb.zip",
+        "format": "zip",
+        "totalBytes": 4052449,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-classic-nes-donkey-kong-fe67fb.zip",
+            "sizeBytes": 4052449
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Digimon Battle Spirit GBA.zip": {
       "relativePath": "Game Boy Advance/Digimon Battle Spirit GBA.zip",
@@ -39,7 +67,21 @@
         "Digimon Battle Spirit # GBA.GBA"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-digimon-battle-spirit-188b94.zip",
+        "format": "zip",
+        "totalBytes": 1233850,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-digimon-battle-spirit-188b94.zip",
+            "sizeBytes": 1233850
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Donkey Kong Country 3 GBA.zip": {
       "relativePath": "Game Boy Advance/Donkey Kong Country 3 GBA.zip",
@@ -52,7 +94,21 @@
         "Donkey Kong Country 3 # GBA.GBA"
       ],
       "uncompressedBytes": 16777216,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-donkey-kong-country-3-32ad71.zip",
+        "format": "zip",
+        "totalBytes": 11955637,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-donkey-kong-country-3-32ad71.zip",
+            "sizeBytes": 11955637
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Grand Theft Auto Advance (U).zip": {
       "relativePath": "Game Boy Advance/Grand Theft Auto Advance (U).zip",
@@ -65,7 +121,21 @@
         "Grand Theft Auto Advance (U).gba"
       ],
       "uncompressedBytes": 16777216,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-grand-theft-auto-advance-9553a7.zip",
+        "format": "zip",
+        "totalBytes": 5936360,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-grand-theft-auto-advance-9553a7.zip",
+            "sizeBytes": 5936360
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Jackie Chan Adventures - Legend of The Dark Hand (U) [!].zip": {
       "relativePath": "Game Boy Advance/Jackie Chan Adventures - Legend of The Dark Hand (U) [!].zip",
@@ -78,7 +148,21 @@
         "Jackie Chan Adventures - Legend of The Dark Hand (U) [!].gba"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
+        "format": "zip",
+        "totalBytes": 2283490,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
+            "sizeBytes": 2283490
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Legend of Zelda, The - The Minish Cap (U).zip": {
       "relativePath": "Game Boy Advance/Legend of Zelda, The - The Minish Cap (U).zip",
@@ -91,7 +175,21 @@
         "Legend of Zelda, The - The Minish Cap (U).gba"
       ],
       "uncompressedBytes": 16777216,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
+        "format": "zip",
+        "totalBytes": 7586161,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
+            "sizeBytes": 7586161
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/LEGO Star Wars - The Video Game (UE) (M7).zip": {
       "relativePath": "Game Boy Advance/LEGO Star Wars - The Video Game (UE) (M7).zip",
@@ -104,7 +202,21 @@
         "LEGO Star Wars - The Video Game (UE) (M7).gba"
       ],
       "uncompressedBytes": 16777216,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-lego-star-wars-the-video-game-f28561.zip",
+        "format": "zip",
+        "totalBytes": 12870101,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-lego-star-wars-the-video-game-f28561.zip",
+            "sizeBytes": 12870101
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Pokemon - Emerald Version (U).zip": {
       "relativePath": "Game Boy Advance/Pokemon - Emerald Version (U).zip",
@@ -118,7 +230,21 @@
         "1986 - Pokemon Emerald (U)(TrashMan).gba"
       ],
       "uncompressedBytes": 33554432,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-emerald-version-ba7072.zip",
+        "format": "zip",
+        "totalBytes": 13958095,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-emerald-version-ba7072.zip",
+            "sizeBytes": 13958095
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Pokemon - Fire Red Version (U) (V1.1).zip": {
       "relativePath": "Game Boy Advance/Pokemon - Fire Red Version (U) (V1.1).zip",
@@ -131,7 +257,21 @@
         "Pokemon - Fire Red Version (U) (V1.1).gba"
       ],
       "uncompressedBytes": 16777216,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-fire-red-version-2d3d52.zip",
+        "format": "zip",
+        "totalBytes": 5328420,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-fire-red-version-2d3d52.zip",
+            "sizeBytes": 5328420
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Pokemon - Leaf Green Version (U) (V1.1).zip": {
       "relativePath": "Game Boy Advance/Pokemon - Leaf Green Version (U) (V1.1).zip",
@@ -144,7 +284,21 @@
         "Pokemon - Leaf Green Version (U) (V1.1).gba"
       ],
       "uncompressedBytes": 16777216,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-leaf-green-version-709dbc.zip",
+        "format": "zip",
+        "totalBytes": 5329069,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-leaf-green-version-709dbc.zip",
+            "sizeBytes": 5329069
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Pokemon - Ruby Version (U) (V1.1).zip": {
       "relativePath": "Game Boy Advance/Pokemon - Ruby Version (U) (V1.1).zip",
@@ -157,7 +311,21 @@
         "Pokemon - Ruby Version (U) (V1.1).gba"
       ],
       "uncompressedBytes": 16777216,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-ruby-version-3edaa5.zip",
+        "format": "zip",
+        "totalBytes": 4939029,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-ruby-version-3edaa5.zip",
+            "sizeBytes": 4939029
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Pokemon - Sapphire Version (U) (V1.1).zip": {
       "relativePath": "Game Boy Advance/Pokemon - Sapphire Version (U) (V1.1).zip",
@@ -171,7 +339,21 @@
         "Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2.zip"
       ],
       "uncompressedBytes": 17179082,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-sapphire-version-65b546.zip",
+        "format": "zip",
+        "totalBytes": 5342200,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-sapphire-version-65b546.zip",
+            "sizeBytes": 5342200
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2.zip": {
       "relativePath": "Game Boy Advance/Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2.zip",
@@ -184,7 +366,21 @@
         "Goomba V2.2 - Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack).gba"
       ],
       "uncompressedBytes": 1092512,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
+        "format": "zip",
+        "totalBytes": 401866,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
+            "sizeBytes": 401866
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Pokemon Jupiter - 6.04 (Ruby Hack).zip": {
       "relativePath": "Game Boy Advance/Pokemon Jupiter - 6.04 (Ruby Hack).zip",
@@ -210,7 +406,21 @@
         "Goomba V2.2 - Pokemon White Version by MB Hacks (Blue Hack).gba"
       ],
       "uncompressedBytes": 1092512,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
+        "format": "zip",
+        "totalBytes": 400446,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
+            "sizeBytes": 400446
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Pokemon-Ultra-Violet-Rom-v1.22-GBA-65637.zip": {
       "relativePath": "Game Boy Advance/Pokemon-Ultra-Violet-Rom-v1.22-GBA-65637.zip",
@@ -236,7 +446,21 @@
         "Prince of Persia - The Sands of Time (U) (M3).gba"
       ],
       "uncompressedBytes": 8388608,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-prince-of-persia-the-sands-of-time-949a3d.zip",
+        "format": "zip",
+        "totalBytes": 5172201,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-prince-of-persia-the-sands-of-time-949a3d.zip",
+            "sizeBytes": 5172201
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Super Mario Advance 2 - Super Mario World (U) [!].zip": {
       "relativePath": "Game Boy Advance/Super Mario Advance 2 - Super Mario World (U) [!].zip",
@@ -249,7 +473,21 @@
         "Super Mario Advance 2 - Super Mario World (U) [!].gba"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
+        "format": "zip",
+        "totalBytes": 1568207,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
+            "sizeBytes": 1568207
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Super Mario Advance 3 - Yoshi's Island (U) [!].zip": {
       "relativePath": "Game Boy Advance/Super Mario Advance 3 - Yoshi's Island (U) [!].zip",
@@ -262,7 +500,21 @@
         "Super Mario Advance 3 - Yoshi's Island (U) [!].gba"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
+        "format": "zip",
+        "totalBytes": 2601131,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
+            "sizeBytes": 2601131
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Super Mario Advance 4 - Super Mario Bros. 3 (U) (V1.1).zip": {
       "relativePath": "Game Boy Advance/Super Mario Advance 4 - Super Mario Bros. 3 (U) (V1.1).zip",
@@ -275,7 +527,21 @@
         "Super Mario Advance 4 - Super Mario Bros. 3 (U) (V1.1).gba"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
+        "format": "zip",
+        "totalBytes": 2435218,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
+            "sizeBytes": 2435218
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Game Boy Advance/Teenage Mutant Ninja Turtles Double Pack (U) (M5).zip": {
       "relativePath": "Game Boy Advance/Teenage Mutant Ninja Turtles Double Pack (U) (M5).zip",
@@ -288,7 +554,21 @@
         "Teenage Mutant Ninja Turtles Double Pack (U) (M5).gba"
       ],
       "uncompressedBytes": 16777216,
-      "detectedConsoleId": "gba"
+      "detectedConsoleId": "gba",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
+        "format": "zip",
+        "totalBytes": 7958370,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
+            "sizeBytes": 7958370
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      }
     },
     "Nintendo/1200-in-1 (J) [p1].zip": {
       "relativePath": "Nintendo/1200-in-1 (J) [p1].zip",
@@ -301,7 +581,21 @@
         "1200-in-1 (J) [p1].nes"
       ],
       "uncompressedBytes": 524304,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-1200-in-1-e2b717.zip",
+        "format": "zip",
+        "totalBytes": 324038,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-1200-in-1-e2b717.zip",
+            "sizeBytes": 324038
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/64-in-1 (J) [p1].zip": {
       "relativePath": "Nintendo/64-in-1 (J) [p1].zip",
@@ -314,7 +608,21 @@
         "64-in-1 (J) [p1].nes"
       ],
       "uncompressedBytes": 1572880,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-64-in-1-86757f.zip",
+        "format": "zip",
+        "totalBytes": 970864,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-64-in-1-86757f.zip",
+            "sizeBytes": 970864
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Contra (U).zip": {
       "relativePath": "Nintendo/Contra (U).zip",
@@ -327,7 +635,21 @@
         "Contra (U).nes"
       ],
       "uncompressedBytes": 131088,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-contra-d3b726.zip",
+        "format": "zip",
+        "totalBytes": 89904,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-contra-d3b726.zip",
+            "sizeBytes": 89904
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Donkey Kong Classics (U).zip": {
       "relativePath": "Nintendo/Donkey Kong Classics (U).zip",
@@ -340,7 +662,21 @@
         "Donkey Kong Classics (U).nes"
       ],
       "uncompressedBytes": 65552,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-donkey-kong-classics-c7267e.zip",
+        "format": "zip",
+        "totalBytes": 31614,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-donkey-kong-classics-c7267e.zip",
+            "sizeBytes": 31614
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Kirby's Adventure (E).nes": {
       "relativePath": "Nintendo/Kirby's Adventure (E).nes",
@@ -351,7 +687,21 @@
       "primaryInnerFile": "Kirby's Adventure (E).nes",
       "innerFiles": [],
       "uncompressedBytes": 786448,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-kirby-s-adventure-010f8f.nes",
+        "format": "direct",
+        "totalBytes": 786448,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-kirby-s-adventure-010f8f.nes",
+            "sizeBytes": 786448
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Street Fighter 3.zip": {
       "relativePath": "Nintendo/Street Fighter 3.zip",
@@ -364,7 +714,21 @@
         "Street Fighter 3.nes"
       ],
       "uncompressedBytes": 655376,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-street-fighter-3-79a1cb.zip",
+        "format": "zip",
+        "totalBytes": 307568,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-street-fighter-3-79a1cb.zip",
+            "sizeBytes": 307568
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Super Mario Bros (E).zip": {
       "relativePath": "Nintendo/Super Mario Bros (E).zip",
@@ -377,7 +741,21 @@
         "Super Mario Bros (E).nes"
       ],
       "uncompressedBytes": 40976,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-super-mario-bros-607d9d.zip",
+        "format": "zip",
+        "totalBytes": 31529,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-607d9d.zip",
+            "sizeBytes": 31529
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Super Mario Bros 2 (E) [!].zip": {
       "relativePath": "Nintendo/Super Mario Bros 2 (E) [!].zip",
@@ -390,7 +768,21 @@
         "Super Mario Bros 2 (E) [!].nes"
       ],
       "uncompressedBytes": 262160,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-super-mario-bros-2-4a7f94.zip",
+        "format": "zip",
+        "totalBytes": 78092,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-2-4a7f94.zip",
+            "sizeBytes": 78092
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Super Mario Bros 3 (PC10).zip": {
       "relativePath": "Nintendo/Super Mario Bros 3 (PC10).zip",
@@ -403,7 +795,21 @@
         "Super Mario Bros 3 (PC10).nes"
       ],
       "uncompressedBytes": 401424,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-super-mario-bros-3-024dd4.zip",
+        "format": "zip",
+        "totalBytes": 231781,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-3-024dd4.zip",
+            "sizeBytes": 231781
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Super Mario World.zip": {
       "relativePath": "Nintendo/Super Mario World.zip",
@@ -418,7 +824,21 @@
         "Super Mario Bros 3 (PC10).zip"
       ],
       "uncompressedBytes": 1049843,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-super-mario-world-9a7293.zip",
+        "format": "zip",
+        "totalBytes": 463412,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-world-9a7293.zip",
+            "sizeBytes": 463412
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Tetris (U) [!].zip": {
       "relativePath": "Nintendo/Tetris (U) [!].zip",
@@ -431,7 +851,21 @@
         "Tetris (U) [!].nes"
       ],
       "uncompressedBytes": 49168,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-tetris-571eb5.zip",
+        "format": "zip",
+        "totalBytes": 25361,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-tetris-571eb5.zip",
+            "sizeBytes": 25361
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/VS Super Mario Bros (VS).zip": {
       "relativePath": "Nintendo/VS Super Mario Bros (VS).zip",
@@ -444,7 +878,21 @@
         "VS Super Mario Bros (VS).nes"
       ],
       "uncompressedBytes": 49168,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-vs-super-mario-bros-ff349d.zip",
+        "format": "zip",
+        "totalBytes": 36606,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-vs-super-mario-bros-ff349d.zip",
+            "sizeBytes": 36606
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "Nintendo/Zelda - The Legend of Zelda.zip": {
       "relativePath": "Nintendo/Zelda - The Legend of Zelda.zip",
@@ -458,7 +906,21 @@
         "freeroms.htm"
       ],
       "uncompressedBytes": 131485,
-      "detectedConsoleId": "nes"
+      "detectedConsoleId": "nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-zelda-the-legend-of-zelda-3a3fdd.zip",
+        "format": "zip",
+        "totalBytes": 65862,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-zelda-the-legend-of-zelda-3a3fdd.zip",
+            "sizeBytes": 65862
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      }
     },
     "PlayStation 1/007 - The World Is Not Enough (USA).7z": {
       "relativePath": "PlayStation 1/007 - The World Is Not Enough (USA).7z",
@@ -515,7 +977,22 @@
         "Castlevania - Symphony of the Night (USA).cue"
       ],
       "uncompressedBytes": 583331532,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-castlevania-symphony-of-the-night-9ff04e/Castlevania - Symphony of the Night (USA) (Track 1).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-castlevania-symphony-of-the-night-9ff04e.bin",
+        "format": "bin",
+        "totalBytes": 538655040,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-castlevania-symphony-of-the-night-9ff04e.bin",
+            "sizeBytes": 538655040
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:24:10.267Z"
+      }
     },
     "PlayStation 1/Crash Bandicoot - Warped (USA).7z": {
       "relativePath": "PlayStation 1/Crash Bandicoot - Warped (USA).7z",
@@ -530,7 +1007,22 @@
         "Vimm's Lair.txt"
       ],
       "uncompressedBytes": 285131115,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-crash-bandicoot-warped-fd5021/Crash Bandicoot - Warped (USA)/Crash Bandicoot - Warped (USA).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-crash-bandicoot-warped-fd5021.bin",
+        "format": "bin",
+        "totalBytes": 285130608,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-bandicoot-warped-fd5021.bin",
+            "sizeBytes": 285130608
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      }
     },
     "PlayStation 1/Crash Bandicoot [NTSC-U] [SCUS-94900].rar": {
       "relativePath": "PlayStation 1/Crash Bandicoot [NTSC-U] [SCUS-94900].rar",
@@ -559,7 +1051,22 @@
         "Vimm's Lair.txt"
       ],
       "uncompressedBytes": 178220913,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-crash-bash-6dffbe/Crash Bash (USA)/Crash Bash (USA).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-crash-bash-6dffbe.bin",
+        "format": "bin",
+        "totalBytes": 178220448,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-bash-6dffbe.bin",
+            "sizeBytes": 178220448
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      }
     },
     "PlayStation 1/Crash Team Racing [U] [SCUS-94426].rar": {
       "relativePath": "PlayStation 1/Crash Team Racing [U] [SCUS-94426].rar",
@@ -573,7 +1080,22 @@
         "CTR - Crash Team Racing (USA).cue"
       ],
       "uncompressedBytes": 605698895,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-crash-team-racing-ea9fe6/CTR - Crash Team Racing (USA).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-crash-team-racing-ea9fe6.bin",
+        "format": "bin",
+        "totalBytes": 605698800,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-team-racing-ea9fe6.bin",
+            "sizeBytes": 605698800
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:24:57.975Z"
+      }
     },
     "PlayStation 1/Demolition Racer [U] [SLUS-00969].rar": {
       "relativePath": "PlayStation 1/Demolition Racer [U] [SLUS-00969].rar",
@@ -615,7 +1137,22 @@
         "Dragon Ball GT - Final Bout (USA).cue"
       ],
       "uncompressedBytes": 158811843,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-dragon-ball-gt-final-bout-5edcb9/Dragon Ball GT - Final Bout (USA).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-dragon-ball-gt-final-bout-5edcb9.bin",
+        "format": "bin",
+        "totalBytes": 158811744,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-dragon-ball-gt-final-bout-5edcb9.bin",
+            "sizeBytes": 158811744
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      }
     },
     "PlayStation 1/Dragon Warrior VII (USA) (Disc 1).zip": {
       "relativePath": "PlayStation 1/Dragon Warrior VII (USA) (Disc 1).zip",
@@ -838,7 +1375,22 @@
         "Metal Slug X.sub"
       ],
       "uncompressedBytes": 108579363,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-metal-slug-x-337be8/Metal Slug X.img",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-metal-slug-x-337be8.img",
+        "format": "bin",
+        "totalBytes": 104320608,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-metal-slug-x-337be8.img",
+            "sizeBytes": 104320608
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      }
     },
     "PlayStation 1/Mickeys Wild Adventure (Europe).zip": {
       "relativePath": "PlayStation 1/Mickeys Wild Adventure (Europe).zip",
@@ -853,7 +1405,22 @@
         "NPEF00203/KEYS.BIN"
       ],
       "uncompressedBytes": 60619651,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-mickeys-wild-adventure-e1dc13/NPEF00203/EBOOT.PBP",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-mickeys-wild-adventure-e1dc13.pbp",
+        "format": "pbp",
+        "totalBytes": 59853363,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-mickeys-wild-adventure-e1dc13.pbp",
+            "sizeBytes": 59853363
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      }
     },
     "PlayStation 1/Monster Rancher 2 (USA).7z": {
       "relativePath": "PlayStation 1/Monster Rancher 2 (USA).7z",
@@ -938,7 +1505,22 @@
         "resident evil 3.cue"
       ],
       "uncompressedBytes": 722165222,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-resident-evil-3-nemesis-e22c26/resident evil 3.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-resident-evil-3-nemesis-e22c26.bin",
+        "format": "bin",
+        "totalBytes": 722165136,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-resident-evil-3-nemesis-e22c26.bin",
+            "sizeBytes": 722165136
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:25:51.545Z"
+      }
     },
     "PlayStation 1/Resident_Evil_2(E)(Disc_1)(Leon)[SLES-00972].rar": {
       "relativePath": "PlayStation 1/Resident_Evil_2(E)(Disc_1)(Leon)[SLES-00972].rar",
@@ -981,7 +1563,22 @@
         "SimCity 2000 (USA).cue"
       ],
       "uncompressedBytes": 100247028,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-simcity-2000-1866a9/SimCity 2000 (USA).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-simcity-2000-1866a9.bin",
+        "format": "bin",
+        "totalBytes": 100246944,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-simcity-2000-1866a9.bin",
+            "sizeBytes": 100246944
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      }
     },
     "PlayStation 1/Space Invaders [NTSC-U] [SLUS-00928].rar": {
       "relativePath": "PlayStation 1/Space Invaders [NTSC-U] [SLUS-00928].rar",
@@ -1152,7 +1749,22 @@
         "Yu-Gi-Oh! Forbidden Memories (USA)/Yu-Gi-Oh! Forbidden Memories (USA).cue"
       ],
       "uncompressedBytes": 517872868,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-yu-gi-oh-forbidden-memories-6273f3/Yu-Gi-Oh! Forbidden Memories (USA)/Yu-Gi-Oh! Forbidden Memories (USA).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-yu-gi-oh-forbidden-memories-6273f3.bin",
+        "format": "bin",
+        "totalBytes": 517872768,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-yu-gi-oh-forbidden-memories-6273f3.bin",
+            "sizeBytes": 517872768
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      }
     },
     "PlayStation 1/Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).7z": {
       "relativePath": "PlayStation 1/Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).7z",
@@ -1167,7 +1779,22 @@
         "Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).cue"
       ],
       "uncompressedBytes": 171501628,
-      "detectedConsoleId": "ps1"
+      "detectedConsoleId": "ps1",
+      "normalizedPath": ".normalized-media/ps1/ps1-yu-gi-oh-monster-capsule-breed-battle-264810/Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-yu-gi-oh-monster-capsule-breed-battle-264810.bin",
+        "format": "bin",
+        "totalBytes": 171500784,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-yu-gi-oh-monster-capsule-breed-battle-264810.bin",
+            "sizeBytes": 171500784
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      }
     },
     "PlayStation 2/007 - Everything or Nothing (USA).zip": {
       "relativePath": "PlayStation 2/007 - Everything or Nothing (USA).zip",
@@ -1221,7 +1848,22 @@
         "Bomberman Jetters (Japan).iso"
       ],
       "uncompressedBytes": 1274970112,
-      "detectedConsoleId": "ps2"
+      "detectedConsoleId": "ps2",
+      "normalizedPath": ".normalized-media/ps2/ps2-bomberman-jetters-ab0bd9/Bomberman Jetters (Japan).iso",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-bomberman-jetters-ab0bd9.iso",
+        "format": "iso",
+        "totalBytes": 1274970112,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-bomberman-jetters-ab0bd9.iso",
+            "sizeBytes": 1274970112
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:22:29.705Z"
+      }
     },
     "PlayStation 2/Bomberman Kart (Japan).zip": {
       "relativePath": "PlayStation 2/Bomberman Kart (Japan).zip",
@@ -1235,7 +1877,22 @@
         "Bomberman Kart (Japan).cue"
       ],
       "uncompressedBytes": 624237352,
-      "detectedConsoleId": "ps2"
+      "detectedConsoleId": "ps2",
+      "normalizedPath": ".normalized-media/ps2/ps2-bomberman-kart-86c3bf/Bomberman Kart (Japan).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-bomberman-kart-86c3bf.bin",
+        "format": "bin",
+        "totalBytes": 624237264,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-bomberman-kart-86c3bf.bin",
+            "sizeBytes": 624237264
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:21:08.399Z"
+      }
     },
     "PlayStation 2/Bomberman Land 2 - Game Shijou Saidai no Theme Park (Japan).zip": {
       "relativePath": "PlayStation 2/Bomberman Land 2 - Game Shijou Saidai no Theme Park (Japan).zip",
@@ -1290,7 +1947,22 @@
         "Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01).bin"
       ],
       "uncompressedBytes": 538161237,
-      "detectedConsoleId": "ps2"
+      "detectedConsoleId": "ps2",
+      "normalizedPath": ".normalized-media/ps2/ps2-crash-bandicoot-the-wrath-of-cortex-615856/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01)/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01).bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-crash-bandicoot-the-wrath-of-cortex-615856.bin",
+        "format": "bin",
+        "totalBytes": 538161120,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-bandicoot-the-wrath-of-cortex-615856.bin",
+            "sizeBytes": 538161120
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:20:32.551Z"
+      }
     },
     "PlayStation 2/Crash Twinsanity (USA) (v2.00).zip": {
       "relativePath": "PlayStation 2/Crash Twinsanity (USA) (v2.00).zip",
@@ -1538,7 +2210,22 @@
         "Guitar Hero Encore - Rocks the 80s (USA).iso"
       ],
       "uncompressedBytes": 1901821952,
-      "detectedConsoleId": "ps2"
+      "detectedConsoleId": "ps2",
+      "normalizedPath": ".normalized-media/ps2/ps2-guitar-hero-encore-rocks-the-80s-188421/Guitar Hero Encore - Rocks the 80s (USA).iso",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
+        "format": "iso",
+        "totalBytes": 1901821952,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
+            "sizeBytes": 1901821952
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:28:04.526Z"
+      }
     },
     "PlayStation 2/Guitar Hero II (USA).zip": {
       "relativePath": "PlayStation 2/Guitar Hero II (USA).zip",
@@ -1681,7 +2368,21 @@
         "Aladdin (USA).sfc"
       ],
       "uncompressedBytes": 1310720,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-aladdin-1aa7d5.zip",
+        "format": "zip",
+        "totalBytes": 825030,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-aladdin-1aa7d5.zip",
+            "sizeBytes": 825030
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Chrono Trigger (U) [!].zip": {
       "relativePath": "Super Nintendo/Chrono Trigger (U) [!].zip",
@@ -1694,7 +2395,21 @@
         "Chrono Trigger (U) [!].smc"
       ],
       "uncompressedBytes": 4194816,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-chrono-trigger-033302.zip",
+        "format": "zip",
+        "totalBytes": 3084463,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-chrono-trigger-033302.zip",
+            "sizeBytes": 3084463
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Contra III - The Alien Wars (U) [!].zip": {
       "relativePath": "Super Nintendo/Contra III - The Alien Wars (U) [!].zip",
@@ -1707,7 +2422,21 @@
         "Contra III - The Alien Wars (U) [!].smc"
       ],
       "uncompressedBytes": 1048576,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-contra-iii-the-alien-wars-886cb7.zip",
+        "format": "zip",
+        "totalBytes": 753549,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-contra-iii-the-alien-wars-886cb7.zip",
+            "sizeBytes": 753549
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Dixie Kong's Double Trouble (U).zip": {
       "relativePath": "Super Nintendo/Dixie Kong's Double Trouble (U).zip",
@@ -1720,7 +2449,21 @@
         "Dixie Kong's Double Trouble (U).smc"
       ],
       "uncompressedBytes": 4194816,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-dixie-kong-s-double-trouble-f532e4.zip",
+        "format": "zip",
+        "totalBytes": 3206654,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-dixie-kong-s-double-trouble-f532e4.zip",
+            "sizeBytes": 3206654
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Donkey Kong Country (U) (V1.2) [!].zip": {
       "relativePath": "Super Nintendo/Donkey Kong Country (U) (V1.2) [!].zip",
@@ -1733,7 +2476,21 @@
         "Donkey Kong Country (U) (V1.2) [!].smc"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-donkey-kong-country-b29f11.zip",
+        "format": "zip",
+        "totalBytes": 2557476,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-donkey-kong-country-b29f11.zip",
+            "sizeBytes": 2557476
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Donkey Kong Country 2-Diddys Kong Quest(U)1.1[!].zip": {
       "relativePath": "Super Nintendo/Donkey Kong Country 2-Diddys Kong Quest(U)1.1[!].zip",
@@ -1746,7 +2503,21 @@
         "Donkey Kong Country 2 - Diddy's Kong Quest (U) (V1.1) [!].smc"
       ],
       "uncompressedBytes": 4194816,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
+        "format": "zip",
+        "totalBytes": 2993308,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
+            "sizeBytes": 2993308
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Doom (U) [!].zip": {
       "relativePath": "Super Nintendo/Doom (U) [!].zip",
@@ -1759,7 +2530,21 @@
         "Doom (U) [!].smc"
       ],
       "uncompressedBytes": 2097152,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-doom-a2c2ac.zip",
+        "format": "zip",
+        "totalBytes": 1366981,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-doom-a2c2ac.zip",
+            "sizeBytes": 1366981
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Killer Instinct (U) (V1.1) [!].zip": {
       "relativePath": "Super Nintendo/Killer Instinct (U) (V1.1) [!].zip",
@@ -1772,7 +2557,21 @@
         "Killer Instinct (U) (V1.1) [!].smc"
       ],
       "uncompressedBytes": 4194816,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-killer-instinct-2400ef.zip",
+        "format": "zip",
+        "totalBytes": 3214267,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-killer-instinct-2400ef.zip",
+            "sizeBytes": 3214267
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Kirby Super Star (U) [!].zip": {
       "relativePath": "Super Nintendo/Kirby Super Star (U) [!].zip",
@@ -1785,7 +2584,21 @@
         "Kirby Super Star (U) [!].smc"
       ],
       "uncompressedBytes": 4194304,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-kirby-super-star-342e5e.zip",
+        "format": "zip",
+        "totalBytes": 2840951,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-kirby-super-star-342e5e.zip",
+            "sizeBytes": 2840951
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Legend of Zelda, The - A Link to the Past (U) [!].zip": {
       "relativePath": "Super Nintendo/Legend of Zelda, The - A Link to the Past (U) [!].zip",
@@ -1798,7 +2611,21 @@
         "Legend of Zelda, The - A Link to the Past (U) [!].smc"
       ],
       "uncompressedBytes": 1049088,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
+        "format": "zip",
+        "totalBytes": 706300,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
+            "sizeBytes": 706300
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Lion King, The (U).zip": {
       "relativePath": "Super Nintendo/Lion King, The (U).zip",
@@ -1811,7 +2638,21 @@
         "Lion King, The (U).smc"
       ],
       "uncompressedBytes": 3146240,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-the-lion-king-e16dfa.zip",
+        "format": "zip",
+        "totalBytes": 2157977,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-the-lion-king-e16dfa.zip",
+            "sizeBytes": 2157977
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Mega Man X (E).zip": {
       "relativePath": "Super Nintendo/Mega Man X (E).zip",
@@ -1824,7 +2665,21 @@
         "Mega Man X (E).smc"
       ],
       "uncompressedBytes": 1573376,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-mega-man-x-472d5a.zip",
+        "format": "zip",
+        "totalBytes": 940891,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mega-man-x-472d5a.zip",
+            "sizeBytes": 940891
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Mighty Morphin Power Rangers - The Movie (U).zip": {
       "relativePath": "Super Nintendo/Mighty Morphin Power Rangers - The Movie (U).zip",
@@ -1837,7 +2692,21 @@
         "Mighty Morphin Power Rangers - The Movie (U).smc"
       ],
       "uncompressedBytes": 1573376,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
+        "format": "zip",
+        "totalBytes": 949182,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
+            "sizeBytes": 949182
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Mortal Kombat (E).zip": {
       "relativePath": "Super Nintendo/Mortal Kombat (E).zip",
@@ -1850,7 +2719,21 @@
         "Mortal Kombat (E).smc"
       ],
       "uncompressedBytes": 2097664,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-mortal-kombat-200900.zip",
+        "format": "zip",
+        "totalBytes": 1704221,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mortal-kombat-200900.zip",
+            "sizeBytes": 1704221
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Mortal Kombat II (U) (V1.1).zip": {
       "relativePath": "Super Nintendo/Mortal Kombat II (U) (V1.1).zip",
@@ -1863,7 +2746,21 @@
         "Mortal Kombat II (U) (V1.1).smc"
       ],
       "uncompressedBytes": 3146240,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-mortal-kombat-ii-93e502.zip",
+        "format": "zip",
+        "totalBytes": 2652185,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mortal-kombat-ii-93e502.zip",
+            "sizeBytes": 2652185
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Pokemon (PD).zip": {
       "relativePath": "Super Nintendo/Pokemon (PD).zip",
@@ -1876,7 +2773,21 @@
         "Pokemon (PD).smc"
       ],
       "uncompressedBytes": 2097152,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-pokemon-27952e.zip",
+        "format": "zip",
+        "totalBytes": 855077,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-pokemon-27952e.zip",
+            "sizeBytes": 855077
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Street Fighter II - The World Warrior (U) [!].zip": {
       "relativePath": "Super Nintendo/Street Fighter II - The World Warrior (U) [!].zip",
@@ -1889,7 +2800,21 @@
         "Street Fighter II - The World Warrior (U) [!].smc"
       ],
       "uncompressedBytes": 2097664,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-street-fighter-ii-the-world-warrior-571c88.zip",
+        "format": "zip",
+        "totalBytes": 1328449,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-street-fighter-ii-the-world-warrior-571c88.zip",
+            "sizeBytes": 1328449
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Street Fighter II Turbo U.zip": {
       "relativePath": "Super Nintendo/Street Fighter II Turbo U.zip",
@@ -1902,7 +2827,21 @@
         "Street Fighter II Turbo (U).smc"
       ],
       "uncompressedBytes": 2621952,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-street-fighter-ii-turbo-681db3.zip",
+        "format": "zip",
+        "totalBytes": 1673433,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-street-fighter-ii-turbo-681db3.zip",
+            "sizeBytes": 1673433
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Sunset Riders (U).zip": {
       "relativePath": "Super Nintendo/Sunset Riders (U).zip",
@@ -1915,7 +2854,21 @@
         "Sunset Riders (U).smc"
       ],
       "uncompressedBytes": 1049088,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-sunset-riders-123e5e.zip",
+        "format": "zip",
+        "totalBytes": 772151,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-sunset-riders-123e5e.zip",
+            "sizeBytes": 772151
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Super Bomberman 3 (E).zip": {
       "relativePath": "Super Nintendo/Super Bomberman 3 (E).zip",
@@ -1928,7 +2881,21 @@
         "Super Bomberman 3 (E).fig"
       ],
       "uncompressedBytes": 1573376,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-bomberman-3-8b7ea5.zip",
+        "format": "zip",
+        "totalBytes": 845878,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-3-8b7ea5.zip",
+            "sizeBytes": 845878
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Super Bomberman 4 (Japan).zip": {
       "relativePath": "Super Nintendo/Super Bomberman 4 (Japan).zip",
@@ -1941,7 +2908,21 @@
         "Super Bomberman 4 (Japan).sfc"
       ],
       "uncompressedBytes": 2097152,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-bomberman-4-8d4527.zip",
+        "format": "zip",
+        "totalBytes": 912498,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-4-8d4527.zip",
+            "sizeBytes": 912498
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Super Bomberman 5 (Japan).zip": {
       "relativePath": "Super Nintendo/Super Bomberman 5 (Japan).zip",
@@ -1954,7 +2935,21 @@
         "Super Bomberman 5 (Japan).sfc"
       ],
       "uncompressedBytes": 2097152,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-bomberman-5-988880.zip",
+        "format": "zip",
+        "totalBytes": 1181712,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-5-988880.zip",
+            "sizeBytes": 1181712
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      }
     },
     "Super Nintendo/Super Mario All-Stars (U) [!].zip": {
       "relativePath": "Super Nintendo/Super Mario All-Stars (U) [!].zip",
@@ -1967,7 +2962,21 @@
         "Super Mario All-Stars (U) [!].smc"
       ],
       "uncompressedBytes": 2097664,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-mario-all-stars-80ef35.zip",
+        "format": "zip",
+        "totalBytes": 976385,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-all-stars-80ef35.zip",
+            "sizeBytes": 976385
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Super Mario Kart (U) [!].zip": {
       "relativePath": "Super Nintendo/Super Mario Kart (U) [!].zip",
@@ -1980,7 +2989,21 @@
         "Super Mario Kart (U) [!].smc"
       ],
       "uncompressedBytes": 524800,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-mario-kart-406855.zip",
+        "format": "zip",
+        "totalBytes": 355387,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-kart-406855.zip",
+            "sizeBytes": 355387
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Super Mario World (U) [!].zip": {
       "relativePath": "Super Nintendo/Super Mario World (U) [!].zip",
@@ -1993,7 +3016,21 @@
         "Super Mario World (U) [!].smc"
       ],
       "uncompressedBytes": 524800,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-mario-world-510094.zip",
+        "format": "zip",
+        "totalBytes": 347370,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-world-510094.zip",
+            "sizeBytes": 347370
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Super Mario World 2 - Yoshi's Island (U) (M3) (V1.1).smc": {
       "relativePath": "Super Nintendo/Super Mario World 2 - Yoshi's Island (U) (M3) (V1.1).smc",
@@ -2004,7 +3041,21 @@
       "primaryInnerFile": "Super Mario World 2 - Yoshi's Island (U) (M3) (V1.1).smc",
       "innerFiles": [],
       "uncompressedBytes": 2097152,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
+        "format": "direct",
+        "totalBytes": 2097152,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
+            "sizeBytes": 2097152
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Super Metroid (E) [!].zip": {
       "relativePath": "Super Nintendo/Super Metroid (E) [!].zip",
@@ -2017,7 +3068,21 @@
         "Super Metroid (E) [!].smc"
       ],
       "uncompressedBytes": 3146240,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-metroid-e78e93.zip",
+        "format": "zip",
+        "totalBytes": 1572924,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-metroid-e78e93.zip",
+            "sizeBytes": 1572924
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Teenage Mutant Ninja Turtles IV - Turtles in Time (U) [!].zip": {
       "relativePath": "Super Nintendo/Teenage Mutant Ninja Turtles IV - Turtles in Time (U) [!].zip",
@@ -2030,7 +3095,21 @@
         "Teenage Mutant Ninja Turtles IV - Turtles in Time (U) [!].smc"
       ],
       "uncompressedBytes": 1049088,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
+        "format": "zip",
+        "totalBytes": 810103,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
+            "sizeBytes": 810103
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Top Gear (USA).zip": {
       "relativePath": "Super Nintendo/Top Gear (USA).zip",
@@ -2043,7 +3122,21 @@
         "Top Gear (USA).sfc"
       ],
       "uncompressedBytes": 524288,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-top-gear-3b0456.zip",
+        "format": "zip",
+        "totalBytes": 312376,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-top-gear-3b0456.zip",
+            "sizeBytes": 312376
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     },
     "Super Nintendo/Ultimate Mortal Kombat 3 (U).zip": {
       "relativePath": "Super Nintendo/Ultimate Mortal Kombat 3 (U).zip",
@@ -2056,7 +3149,21 @@
         "Ultimate Mortal Kombat 3 (U).smc"
       ],
       "uncompressedBytes": 4194816,
-      "detectedConsoleId": "snes"
+      "detectedConsoleId": "snes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-ultimate-mortal-kombat-3-2c479f.zip",
+        "format": "zip",
+        "totalBytes": 3451827,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-ultimate-mortal-kombat-3-2c479f.zip",
+            "sizeBytes": 3451827
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      }
     }
   }
 }

@@ -9,13 +9,27 @@ export function resolveExpectedStreamFileName(
   entry: CatalogEntry,
   discNumber = 1
 ): string {
+  const discMember =
+    entry.discs.find((d) => d.discNumber === discNumber) ?? entry.discs[0];
   const discSuffix = entry.discs.length > 1 ? `-disc${discNumber}` : "";
   const base = `${entry.slug}${discSuffix}`;
 
-  // PS1 archives in local/hybrid mode auto-normalize 7z/rar/.ecm into direct .pbp or .bin
+  // 1. If cloudMedia is already published for this disc/game, match its exact artifact extension
+  const cloudFile = discMember?.cloudMedia?.fileName ?? entry.cloudMedia?.fileName;
+  if (cloudFile) {
+    const extMatch = /(\.[a-z0-9]+)$/i.exec(cloudFile.trim());
+    if (extMatch?.[1]) {
+      return `${base}${extMatch[1].toLowerCase()}`;
+    }
+  }
+
+  // 2. PS1 archives in local/hybrid mode auto-normalize 7z/rar/.ecm into direct .pbp/.chd/.bin/.img
   if (entry.consoleId === "ps1") {
     if (entry.normalizationFormat === "pbp") {
       return entry.containerFormat === "zip" ? `${base}.zip` : `${base}.pbp`;
+    }
+    if (entry.normalizationFormat === "chd" || entry.containerFormat === "chd") {
+      return `${base}.chd`;
     }
     if (
       entry.containerFormat === "7z" ||
@@ -23,9 +37,9 @@ export function resolveExpectedStreamFileName(
       entry.containerFormat === "rar5" ||
       entry.innerExtension === ".bin.ecm"
     ) {
-      return `${base}.bin`;
+      const r2Ext = /(\.[a-z0-9]+)$/i.exec(discMember?.r2Key ?? entry.r2Key)?.[1];
+      return `${base}${r2Ext?.toLowerCase() || ".bin"}`;
     }
-    if (entry.containerFormat === "chd") return `${base}.chd`;
     if (entry.containerFormat === "zip") return `${base}.zip`;
   }
 

@@ -62,8 +62,8 @@ cp .env.example .env.local
 Sempre que adicionar novos arquivos de jogos ou criar pastas de novos consoles:
 
 ```bash
-# 1. Escanear delta em O(1), enriquecer capas e atualizar catálogo + README.md:
-npm run sync:games
+# 1. Escanear delta em O(1), normalizar (se PS1/PS2), publicar binários novos na nuvem (R2 ou GitHub Releases) e atualizar catálogo + README.md:
+npm run sync:games -- --upload-cloud
 
 # 2. Validar blindagem do Git (garante zero ROMs binárias e zero arquivos > 50 MB):
 npm run verify:git-safety
@@ -71,8 +71,6 @@ npm run verify:git-safety
 # 3. Executar suíte completa de qualidade antes de publicar:
 npm run typecheck && npm run lint && npm run test && npm run build
 
-# 4. Commit e push cirúrgico (ou use `npm run sync:games -- --commit --push`):
-git add src/data/catalog.generated.json .library-lock.json README.md
-git commit -m "chore(catalog): add new games"
-git push
+# 4. Commit e push cirúrgico em 1 comando:
+npm run sync:games -- --upload-cloud --commit --push
 ```

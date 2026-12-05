@@ -164,9 +164,12 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
   public readonly coreName: string;
 
   private iframe: HTMLIFrameElement | null = null;
+  private abortController: AbortController | null = null;
+  private streamedBlobUrl: string | null = null;
   private running = false;
   private activeDiscIndex = 0;
   private streamingPingMs = 0;
+  private streamedBytesTotal = 0;
   private remoteTotalBytes = 0;
   private statusText = "Inicializando Core Libretro WebAssembly...";
   private messageHandler: ((ev: MessageEvent) => void) | null = null;
@@ -186,6 +189,8 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
   ): Promise<void> {
     await this.destroy();
 
+    const abortCtrl = new AbortController();
+    this.abortController = abortCtrl;
     const profile = CONSOLE_REGISTRY[this.consoleId];
     const cdnDataUrl =
       process.env.NEXT_PUBLIC_EMULATORJS_CDN?.trim() ||
@@ -193,20 +198,26 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
 
     // Probe stream URL availability & latency via lightweight Range 0-63 probe (skip for local blob: URLs)
     let effectiveGameUrl = options.romStreamUrl;
+    let derivedStreamFileName: string | null = null;
     const t0 = performance.now();
     if (!effectiveGameUrl.startsWith("blob:")) {
       try {
         const probe = await fetch(effectiveGameUrl, {
           method: "GET",
           headers: { Range: "bytes=0-63" },
+          signal: abortCtrl.signal,
         });
         this.streamingPingMs = Math.max(1, Math.round(performance.now() - t0));
         const cr = probe.headers.get("content-range");
         if (cr) {
           const slash = cr.lastIndexOf("/");
           if (slash !== -1) {
-            this.remoteTotalBytes = Number(cr.slice(slash + 1)) || options.entry.sizeBytes;
+            this.remoteTotalBytes =
+              Number(cr.slice(slash + 1)) || options.entry.sizeBytes;
           }
+        } else {
+          this.remoteTotalBytes =
+            Number(probe.headers.get("content-length")) || options.entry.sizeBytes;
         }
         if (!probe.ok && probe.status !== 206) {
           const errJson = (await probe.json().catch(() => null)) as {
@@ -221,6 +232,7 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
           return;
         }
       } catch (err) {
+        if (abortCtrl.signal.aborted) return;
         const msg =
           err instanceof Error
             ? err.message
@@ -233,9 +245,105 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
       this.streamingPingMs = 1;
     }
 
-    // Resolve absolute URL for iframe srcdoc context
+    // Resolve absolute URL for iframe / chunked streamer
     if (effectiveGameUrl.startsWith("/")) {
       effectiveGameUrl = `${window.location.origin}${effectiveGameUrl}`;
+    }
+
+    // For > 4 MiB assets served through `/api/rom/` (e.g. 13 MB GBA or 58-500 MB PS1 PBP/BIN),
+    // stream in parallel 4 MiB HTTP 206 Range chunks so serverless invocations stay < 1s per chunk
+    // and never hit execution timeouts on slower client connections.
+    const CHUNK_BYTES = 4 * 1024 * 1024;
+    if (
+      !effectiveGameUrl.startsWith("blob:") &&
+      effectiveGameUrl.includes("/api/rom/") &&
+      !effectiveGameUrl.includes("m3u=1") &&
+      this.remoteTotalBytes > CHUNK_BYTES
+    ) {
+      try {
+        const urlObj = new URL(effectiveGameUrl);
+        const lastSeg = decodeURIComponent(
+          urlObj.pathname.split("/").filter(Boolean).pop() ?? ""
+        );
+        if (/\.[a-z0-9]+$/i.test(lastSeg)) {
+          derivedStreamFileName = lastSeg;
+        }
+
+        const totalBytes = this.remoteTotalBytes;
+        const partCount = Math.ceil(totalBytes / CHUNK_BYTES);
+        const orderedBuffers: ArrayBuffer[] = new Array<ArrayBuffer>(partCount);
+
+        container.innerHTML = "";
+        const loaderEl = document.createElement("div");
+        loaderEl.style.cssText =
+          "display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;background:#03050a;color:#e2e8f0;font-family:ui-monospace,SFMono-Regular,monospace;gap:14px;padding:24px;text-align:center;";
+        const titleEl = document.createElement("div");
+        titleEl.style.cssText = "font-size:13px;font-weight:700;color:#38bdf8;";
+        titleEl.textContent = `STREAMING HTTP 206 RANGE • ${options.entry.title.toUpperCase()}`;
+        const barTrack = document.createElement("div");
+        barTrack.style.cssText =
+          "width:min(420px,82vw);height:8px;border-radius:999px;background:rgba(255,255,255,0.1);overflow:hidden;";
+        const barFill = document.createElement("div");
+        barFill.style.cssText =
+          "width:2%;height:100%;background:linear-gradient(90deg,#06b6d4,#6366f1);transition:width 120ms ease;";
+        barTrack.appendChild(barFill);
+        const detailEl = document.createElement("div");
+        detailEl.style.cssText = "font-size:12px;color:#94a3b8;";
+        detailEl.textContent = `Conectando blocos paralelos (0.0 / ${(totalBytes / 1024 ** 2).toFixed(1)} MB)...`;
+        loaderEl.appendChild(titleEl);
+        loaderEl.appendChild(barTrack);
+        loaderEl.appendChild(detailEl);
+        container.appendChild(loaderEl);
+
+        let nextIdx = 0;
+        let receivedBytes = 0;
+        const CONCURRENCY = Math.min(4, partCount);
+
+        const workerLoop = async () => {
+          while (!abortCtrl.signal.aborted) {
+            const idx = nextIdx++;
+            if (idx >= partCount) return;
+            const start = idx * CHUNK_BYTES;
+            const end = Math.min(totalBytes - 1, start + CHUNK_BYTES - 1);
+            const res = await fetch(effectiveGameUrl, {
+              method: "GET",
+              headers: { Range: `bytes=${start}-${end}` },
+              signal: abortCtrl.signal,
+            });
+            if (!res.ok && res.status !== 206) {
+              throw new Error(`Falha no bloco Range ${idx + 1}/${partCount} (HTTP ${res.status})`);
+            }
+            const ab = await res.arrayBuffer();
+            orderedBuffers[idx] = ab;
+            receivedBytes += ab.byteLength;
+            this.streamedBytesTotal = receivedBytes;
+            const pct = Math.min(100, Math.round((receivedBytes / totalBytes) * 100));
+            this.statusText = `Stream HTTP 206 Range: ${pct}% (${(receivedBytes / 1024 ** 2).toFixed(1)} / ${(totalBytes / 1024 ** 2).toFixed(1)} MB)`;
+            barFill.style.width = `${pct}%`;
+            detailEl.textContent = this.statusText;
+          }
+        };
+
+        await Promise.all(Array.from({ length: CONCURRENCY }, () => workerLoop()));
+        if (abortCtrl.signal.aborted) return;
+
+        const assembledBlob = new Blob(orderedBuffers, {
+          type: "application/octet-stream",
+        });
+        this.streamedBlobUrl = URL.createObjectURL(assembledBlob);
+        effectiveGameUrl = this.streamedBlobUrl;
+      } catch (err) {
+        if (abortCtrl.signal.aborted) return;
+        const msg =
+          err instanceof Error
+            ? err.message
+            : "Falha durante o streaming paralelo HTTP 206.";
+        this.statusText = msg;
+        options.onError?.(msg);
+        return;
+      }
+    } else {
+      this.streamedBytesTotal = this.remoteTotalBytes;
     }
 
     const mergedCoreOptions: Record<string, string> = {
@@ -321,7 +429,9 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
     // When loading from a `blob:` URL, EmulatorJS derives `this.fileName` from `EJS_gameName`,
     // so preserving a valid ROM extension in `EJS_gameName` is critical!
     const effectiveGameName = effectiveGameUrl.startsWith("blob:")
-      ? (options.customFileName?.replace(/[<>"']/g, "").trim() || `${baseCleanName}${defaultExt}`)
+      ? (options.customFileName?.replace(/[<>"']/g, "").trim() ||
+        derivedStreamFileName?.replace(/[<>"']/g, "").trim() ||
+        `${baseCleanName}${defaultExt}`)
       : baseCleanName;
 
     iframe.srcdoc = `<!DOCTYPE html>
@@ -693,10 +803,10 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
       running: this.running,
       fps: this.running ? 60 : 0,
       streamingPingMs: this.streamingPingMs,
-      streamedBytesTotal: this.remoteTotalBytes,
+      streamedBytesTotal: this.streamedBytesTotal || this.remoteTotalBytes,
       remoteTotalBytes: this.remoteTotalBytes,
       cacheHitRatio: 1,
-      residentCacheBytes: this.remoteTotalBytes,
+      residentCacheBytes: this.streamedBytesTotal || this.remoteTotalBytes,
       activeDiscIndex: this.activeDiscIndex,
       statusText: this.statusText,
     };
@@ -704,6 +814,10 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
 
   public async destroy(): Promise<void> {
     this.running = false;
+    if (this.abortController) {
+      this.abortController.abort();
+      this.abortController = null;
+    }
     if (this.messageHandler) {
       window.removeEventListener("message", this.messageHandler);
       this.messageHandler = null;
@@ -712,6 +826,10 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
       this.iframe.srcdoc = "";
       this.iframe.remove();
       this.iframe = null;
+    }
+    if (this.streamedBlobUrl) {
+      URL.revokeObjectURL(this.streamedBlobUrl);
+      this.streamedBlobUrl = null;
     }
   }
 }

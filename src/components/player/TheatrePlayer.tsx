@@ -4,6 +4,8 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
+  ChevronDown,
+  ChevronUp,
   Cpu,
   Disc3,
   DownloadCloud,
@@ -18,6 +20,7 @@ import {
   Sliders,
   Sparkles,
   Upload,
+  Volume1,
   Volume2,
   VolumeX,
 } from "lucide-react";
@@ -78,7 +81,13 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
 
   const [hardware, setHardware] = useState<HardwareCapabilities | null>(null);
   const [shader, setShader] = useState<VideoShaderPreset>("clean");
+  const [volume, setVolume] = useState<number>(85);
   const [muted, setMuted] = useState(false);
+  const audioPrefsRef = useRef<{ volume: number; muted: boolean }>({
+    volume: 85,
+    muted: false,
+  });
+  const [hudCollapsed, setHudCollapsed] = useState(false);
   const [paused, setPaused] = useState(false);
   const [fastForward, setFastForward] = useState(false);
   const [showTouchPad, setShowTouchPad] = useState(false);
@@ -91,7 +100,10 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
   const [activeStreamUrl, setActiveStreamUrl] = useState<string>(() =>
     buildRomStreamUrl(entry, {
       m3uPlaylist:
-        entry.consoleId === "ps1" && entry.isMultiDisc && entry.discs.length > 1,
+        Boolean(process.env.NEXT_PUBLIC_R2_PUBLIC_URL) &&
+        entry.consoleId === "ps1" &&
+        entry.isMultiDisc &&
+        entry.discs.length > 1,
     })
   );
   const [overrideConsoleForDemo, setOverrideConsoleForDemo] = useState<boolean>(false);
@@ -169,6 +181,10 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     adapterRef.current?.setControllerProfile(controllerProfile);
   }, [controllerProfile]);
 
+  useEffect(() => {
+    audioPrefsRef.current = { volume, muted };
+  }, [volume, muted]);
+
   // Cleanup any user-selected local/demo blob URL only on final unmount
   useEffect(() => {
     return () => {
@@ -215,6 +231,9 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
         controllerProfile: controllerProfileRef.current,
         hardware: hw,
         onReady: () => {
+          const { volume: curVol, muted: curMuted } = audioPrefsRef.current;
+          adapter.setVolume(curMuted ? 0 : curVol / 100);
+          if (curMuted) adapter.setMuted(true);
           if (!demoNesMode) {
             startTimestampRef.current = Date.now();
             void recordPlaySession(
@@ -325,6 +344,11 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
     }
 
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.code === "F9" && !controlsOpen) {
+        e.preventDefault();
+        setHudCollapsed((prev) => !prev);
+        return;
+      }
       if (controlsOpen || isInteractiveInputTarget(e.target)) return;
       const ctrl = codeToControl.get(e.code);
       if (!ctrl || !adapterRef.current) return;
@@ -507,208 +531,276 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
       className="relative flex min-h-[calc(100vh-65px)] flex-col bg-[#03050a] text-white"
     >
       {/* Top Retractable Theatre HUD */}
-      <div className="z-20 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 bg-slate-950/90 px-4 py-2.5 backdrop-blur-xl">
-        <div className="flex items-center gap-3">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-bold text-slate-200 transition hover:bg-white/15"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            <span>Biblioteca</span>
-          </Link>
+      {!hudCollapsed && (
+        <div className="z-20 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 bg-slate-950/90 px-4 py-2.5 backdrop-blur-xl transition-all duration-200">
+          <div className="flex items-center gap-3">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-bold text-slate-200 transition hover:bg-white/15"
+            >
+              <ArrowLeft className="h-3.5 w-3.5" />
+              <span>Biblioteca</span>
+            </Link>
 
-          <div>
-            <div className="flex items-center gap-2">
-              <span
-                style={{ backgroundColor: profile.theme.accentHex }}
-                className="rounded px-1.5 py-0.5 text-[10px] font-black uppercase text-slate-950"
-              >
-                {profile.shortName}
-              </span>
-              <h1 className="line-clamp-1 text-sm font-extrabold text-white sm:text-base">
-                {entry.title}
-              </h1>
+            <div>
+              <div className="flex items-center gap-2">
+                <span
+                  style={{ backgroundColor: profile.theme.accentHex }}
+                  className="rounded px-1.5 py-0.5 text-[10px] font-black uppercase text-slate-950"
+                >
+                  {profile.shortName}
+                </span>
+                <h1 className="line-clamp-1 text-sm font-extrabold text-white sm:text-base">
+                  {entry.title}
+                </h1>
+              </div>
+              <p className="hidden text-[11px] text-slate-400 sm:block">
+                Core <code className="text-cyan-300">{telemetry.coreName}</code> •{" "}
+                {formatHumanBytes(entry.uncompressedBytes || entry.sizeBytes)} •{" "}
+                {telemetry.statusText}
+              </p>
             </div>
-            <p className="hidden text-[11px] text-slate-400 sm:block">
-              Core <code className="text-cyan-300">{telemetry.coreName}</code> •{" "}
-              {formatHumanBytes(entry.uncompressedBytes || entry.sizeBytes)} •{" "}
-              {telemetry.statusText}
-            </p>
-          </div>
-        </div>
-
-        {/* Theatre Controls Toolbar */}
-        <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-          {/* Live Telemetry Pill */}
-          <div className="hidden items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-1 font-mono text-[11px] text-emerald-300 xl:flex">
-            <Cpu className="h-3.5 w-3.5" />
-            <span>{telemetry.fps} FPS</span>
-            <span>•</span>
-            <span>{telemetry.streamingPingMs}ms</span>
           </div>
 
-          {/* Shader Selector */}
-          <select
-            aria-label="Filtro visual de vídeo"
-            value={shader}
-            onChange={(e) => {
-              const next = e.target.value as VideoShaderPreset;
-              setShader(next);
-              adapterRef.current?.setShader(next);
-            }}
-            className="rounded-xl border border-white/10 bg-slate-900 px-2.5 py-1.5 text-xs font-semibold text-slate-200 outline-none"
-          >
-            <option value="clean">Vídeo Limpo HD</option>
-            <option value="crt-scanlines">CRT Scanlines</option>
-            <option value="pixel-integer">Pixel-Perfect</option>
-            <option value="smooth-bilinear">Bilinear Suave</option>
-          </select>
+          {/* Theatre Controls Toolbar */}
+          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+            {/* Live Telemetry Pill (FPS + Streaming Ping) */}
+            <div className="hidden items-center gap-2 rounded-xl border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-1 font-mono text-[11px] text-emerald-300 sm:flex">
+              <Cpu className="h-3.5 w-3.5" />
+              <span>{telemetry.fps} FPS</span>
+              <span>•</span>
+              <span>{telemetry.streamingPingMs}ms</span>
+            </div>
 
-          {/* Save / Load State Quick Slots */}
-          <div className="flex items-center rounded-xl border border-white/10 bg-slate-900 p-0.5">
+            {/* Shader Selector */}
             <select
-              aria-label="Selecionar Slot de Save State"
-              value={activeSlotIndex}
-              onChange={(e) => setActiveSlotIndex(Number(e.target.value))}
-              className="bg-transparent px-2 py-1 text-xs font-bold text-cyan-300 outline-none"
-            >
-              {[1, 2, 3, 4].map((slot) => (
-                <option key={slot} value={slot} className="bg-slate-900">
-                  Slot {slot}
-                </option>
-              ))}
-            </select>
-            <button
-              type="button"
-              onClick={handleSaveState}
-              title="Salvar Estado (1 Clique)"
-              className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-bold text-white hover:bg-white/10"
-            >
-              <Save className="h-3.5 w-3.5 text-emerald-400" />
-              <span className="hidden md:inline">Salvar</span>
-            </button>
-            <button
-              type="button"
-              onClick={handleLoadState}
-              title="Carregar Estado (1 Clique)"
-              className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-bold text-white hover:bg-white/10"
-            >
-              <Upload className="h-3.5 w-3.5 text-cyan-400" />
-              <span className="hidden md:inline">Carregar</span>
-            </button>
-          </div>
-
-          {/* Multi-Disc Selector (PS1 / PS2) */}
-          {entry.isMultiDisc && entry.discs.length > 1 && (
-            <select
-              aria-label="Trocar disco"
+              aria-label="Filtro visual de vídeo"
+              value={shader}
               onChange={(e) => {
-                const idx = Number(e.target.value);
-                const selectedDisc = entry.discs[idx];
-                void adapterRef.current?.swapDisc(idx);
-                if (selectedDisc && !activeStreamUrl.includes(".m3u")) {
-                  void adapterRef.current?.exportSram().then((bytes) => {
-                    if (bytes) void persistSramBytes(bytes);
-                    setActiveStreamUrl(
-                      buildRomStreamUrl(entry, { discNumber: selectedDisc.discNumber })
-                    );
-                  });
-                }
-                notify(`Disco ${idx + 1} inserido!`);
+                const next = e.target.value as VideoShaderPreset;
+                setShader(next);
+                adapterRef.current?.setShader(next);
               }}
-              className="rounded-xl border border-cyan-400/30 bg-cyan-950/40 px-2.5 py-1.5 text-xs font-bold text-cyan-200"
+              className="rounded-xl border border-white/10 bg-slate-900 px-2.5 py-1.5 text-xs font-semibold text-slate-200 outline-none"
             >
-              {entry.discs.map((d, i) => (
-                <option key={d.discNumber} value={i} className="bg-slate-900">
-                  {d.label}
-                </option>
-              ))}
+              <option value="clean">Vídeo Limpo HD</option>
+              <option value="crt-scanlines">CRT Scanlines</option>
+              <option value="pixel-integer">Pixel-Perfect</option>
+              <option value="smooth-bilinear">Bilinear Suave</option>
             </select>
-          )}
 
-          {/* Fast-Forward */}
+            {/* Save / Load State Quick Slots */}
+            <div className="flex items-center rounded-xl border border-white/10 bg-slate-900 p-0.5">
+              <select
+                aria-label="Selecionar Slot de Save State"
+                value={activeSlotIndex}
+                onChange={(e) => setActiveSlotIndex(Number(e.target.value))}
+                className="bg-transparent px-2 py-1 text-xs font-bold text-cyan-300 outline-none"
+              >
+                {[1, 2, 3, 4].map((slot) => (
+                  <option key={slot} value={slot} className="bg-slate-900">
+                    Slot {slot}
+                  </option>
+                ))}
+              </select>
+              <button
+                type="button"
+                onClick={handleSaveState}
+                title="Salvar Estado (1 Clique)"
+                className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-bold text-white hover:bg-white/10"
+              >
+                <Save className="h-3.5 w-3.5 text-emerald-400" />
+                <span className="hidden md:inline">Salvar</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleLoadState}
+                title="Carregar Estado (1 Clique)"
+                className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-bold text-white hover:bg-white/10"
+              >
+                <Upload className="h-3.5 w-3.5 text-cyan-400" />
+                <span className="hidden md:inline">Carregar</span>
+              </button>
+            </div>
+
+            {/* Multi-Disc Selector (PS1 / PS2) */}
+            {entry.isMultiDisc && entry.discs.length > 1 && (
+              <select
+                aria-label="Trocar disco"
+                onChange={(e) => {
+                  const idx = Number(e.target.value);
+                  const selectedDisc = entry.discs[idx];
+                  void adapterRef.current?.swapDisc(idx);
+                  if (selectedDisc && !activeStreamUrl.includes(".m3u")) {
+                    void adapterRef.current?.exportSram().then((bytes) => {
+                      if (bytes) void persistSramBytes(bytes);
+                      setActiveStreamUrl(
+                        buildRomStreamUrl(entry, { discNumber: selectedDisc.discNumber })
+                      );
+                    });
+                  }
+                  notify(`Disco ${idx + 1} inserido!`);
+                }}
+                className="rounded-xl border border-cyan-400/30 bg-cyan-950/40 px-2.5 py-1.5 text-xs font-bold text-cyan-200"
+              >
+                {entry.discs.map((d, i) => (
+                  <option key={d.discNumber} value={i} className="bg-slate-900">
+                    {d.label}
+                  </option>
+                ))}
+              </select>
+            )}
+
+            {/* Fast-Forward */}
+            <button
+              type="button"
+              onClick={() => {
+                const next = !fastForward;
+                setFastForward(next);
+                adapterRef.current?.setFastForward(next);
+              }}
+              title="Modo Turbo (Fast-Forward)"
+              className={`rounded-xl border p-2 transition ${
+                fastForward
+                  ? "border-amber-400 bg-amber-400/20 text-amber-300"
+                  : "border-white/10 bg-slate-900 text-slate-300 hover:bg-white/10"
+              }`}
+            >
+              <FastForward className="h-4 w-4" />
+            </button>
+
+            {/* Pause / Resume */}
+            <button
+              type="button"
+              onClick={() => {
+                const next = !paused;
+                setPaused(next);
+                if (next) adapterRef.current?.pause();
+                else adapterRef.current?.resume();
+              }}
+              title={paused ? "Retomar" : "Pausar"}
+              className="rounded-xl border border-white/10 bg-slate-900 p-2 text-slate-300 hover:bg-white/10"
+            >
+              {paused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}
+            </button>
+
+            {/* Mute + Volume Slider */}
+            <div className="flex items-center gap-1.5 rounded-xl border border-white/10 bg-slate-900 px-2 py-1">
+              <button
+                type="button"
+                onClick={() => {
+                  const nextMuted = !muted;
+                  setMuted(nextMuted);
+                  if (nextMuted) {
+                    adapterRef.current?.setMuted(true);
+                  } else {
+                    const restored = volume === 0 ? 85 : volume;
+                    if (volume === 0) setVolume(85);
+                    adapterRef.current?.setMuted(false);
+                    adapterRef.current?.setVolume(restored / 100);
+                  }
+                }}
+                title={muted ? "Ativar Som" : "Silenciar"}
+                className="rounded-lg p-1 text-slate-300 hover:bg-white/10"
+              >
+                {muted || volume === 0 ? (
+                  <VolumeX className="h-4 w-4 text-rose-400" />
+                ) : volume < 50 ? (
+                  <Volume1 className="h-4 w-4 text-cyan-300" />
+                ) : (
+                  <Volume2 className="h-4 w-4 text-cyan-300" />
+                )}
+              </button>
+              <input
+                type="range"
+                min={0}
+                max={100}
+                step={5}
+                aria-label="Volume do áudio"
+                value={muted ? 0 : volume}
+                onChange={(e) => {
+                  const nextVol = Number(e.target.value);
+                  setVolume(nextVol);
+                  const nextMuted = nextVol === 0;
+                  setMuted(nextMuted);
+                  adapterRef.current?.setMuted(nextMuted);
+                  adapterRef.current?.setVolume(nextVol / 100);
+                }}
+                className="h-1.5 w-16 cursor-pointer accent-cyan-400 sm:w-20"
+              />
+              <span className="hidden w-8 text-right font-mono text-[10px] text-slate-300 lg:inline">
+                {muted ? "0%" : `${volume}%`}
+              </span>
+            </div>
+
+            {/* Toggle Virtual Touch Controller */}
+            <button
+              type="button"
+              onClick={() => setShowTouchPad((v) => !v)}
+              title="Exibir/Ocultar Controle Virtual Touch"
+              className={`inline-flex items-center gap-1 rounded-xl border px-2.5 py-1.5 text-xs font-bold transition ${
+                showTouchPad
+                  ? "border-cyan-400 bg-cyan-400/20 text-cyan-200"
+                  : "border-white/10 bg-slate-900 text-slate-300 hover:bg-white/10"
+              }`}
+            >
+              <Gamepad2 className="h-4 w-4" />
+              <span className="hidden sm:inline">Touch</span>
+            </button>
+
+            {/* Remap Controls & Guitar Hero Preset Modal */}
+            <button
+              type="button"
+              onClick={() => setControlsOpen(true)}
+              className="inline-flex items-center gap-1 rounded-xl border border-white/10 bg-slate-900 px-2.5 py-1.5 text-xs font-bold text-slate-200 hover:border-cyan-400/40"
+            >
+              <Sliders className="h-4 w-4 text-cyan-400" />
+              <span className="hidden md:inline">Controles</span>
+            </button>
+
+            {/* Fullscreen */}
+            <button
+              type="button"
+              onClick={toggleFullscreen}
+              title="Tela Cheia Nativa"
+              className="rounded-xl border border-white/10 bg-slate-900 p-2 text-slate-200 hover:bg-white/10"
+            >
+              <Maximize2 className="h-4 w-4" />
+            </button>
+
+            {/* Retract / Collapse HUD */}
+            <button
+              type="button"
+              onClick={() => setHudCollapsed(true)}
+              title="Recolher HUD (Atalho: F9)"
+              aria-label="Recolher HUD"
+              className="inline-flex items-center gap-1 rounded-xl border border-white/10 bg-slate-900 px-2.5 py-1.5 text-xs font-bold text-slate-300 transition hover:border-cyan-400/40 hover:bg-white/10 hover:text-white"
+            >
+              <ChevronUp className="h-4 w-4" />
+              <span className="hidden 2xl:inline">Ocultar HUD</span>
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Floating Expand HUD Tab when Retracted */}
+      {hudCollapsed && (
+        <div className="pointer-events-none absolute left-4 top-3 z-30 flex items-center gap-2">
           <button
             type="button"
-            onClick={() => {
-              const next = !fastForward;
-              setFastForward(next);
-              adapterRef.current?.setFastForward(next);
-            }}
-            title="Modo Turbo (Fast-Forward)"
-            className={`rounded-xl border p-2 transition ${
-              fastForward
-                ? "border-amber-400 bg-amber-400/20 text-amber-300"
-                : "border-white/10 bg-slate-900 text-slate-300 hover:bg-white/10"
-            }`}
+            onClick={() => setHudCollapsed(false)}
+            title="Expandir HUD de Controles (Atalho: F9)"
+            aria-label="Expandir HUD"
+            className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-cyan-400/35 bg-slate-950/85 px-3.5 py-1.5 text-xs font-bold text-cyan-200 shadow-xl backdrop-blur-md transition hover:border-cyan-400 hover:bg-slate-900"
           >
-            <FastForward className="h-4 w-4" />
-          </button>
-
-          {/* Pause / Resume */}
-          <button
-            type="button"
-            onClick={() => {
-              const next = !paused;
-              setPaused(next);
-              if (next) adapterRef.current?.pause();
-              else adapterRef.current?.resume();
-            }}
-            title={paused ? "Retomar" : "Pausar"}
-            className="rounded-xl border border-white/10 bg-slate-900 p-2 text-slate-300 hover:bg-white/10"
-          >
-            {paused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}
-          </button>
-
-          {/* Mute */}
-          <button
-            type="button"
-            onClick={() => {
-              const next = !muted;
-              setMuted(next);
-              adapterRef.current?.setMuted(next);
-            }}
-            title={muted ? "Ativar Som" : "Silenciar"}
-            className="rounded-xl border border-white/10 bg-slate-900 p-2 text-slate-300 hover:bg-white/10"
-          >
-            {muted ? <VolumeX className="h-4 w-4 text-rose-400" /> : <Volume2 className="h-4 w-4" />}
-          </button>
-
-          {/* Toggle Virtual Touch Controller */}
-          <button
-            type="button"
-            onClick={() => setShowTouchPad((v) => !v)}
-            title="Exibir/Ocultar Controle Virtual Touch"
-            className={`inline-flex items-center gap-1 rounded-xl border px-2.5 py-1.5 text-xs font-bold transition ${
-              showTouchPad
-                ? "border-cyan-400 bg-cyan-400/20 text-cyan-200"
-                : "border-white/10 bg-slate-900 text-slate-300 hover:bg-white/10"
-            }`}
-          >
-            <Gamepad2 className="h-4 w-4" />
-            <span className="hidden sm:inline">Touch</span>
-          </button>
-
-          {/* Remap Controls & Guitar Hero Preset Modal */}
-          <button
-            type="button"
-            onClick={() => setControlsOpen(true)}
-            className="inline-flex items-center gap-1 rounded-xl border border-white/10 bg-slate-900 px-2.5 py-1.5 text-xs font-bold text-slate-200 hover:border-cyan-400/40"
-          >
-            <Sliders className="h-4 w-4 text-cyan-400" />
-            <span className="hidden md:inline">Controles</span>
-          </button>
-
-          {/* Fullscreen */}
-          <button
-            type="button"
-            onClick={toggleFullscreen}
-            title="Tela Cheia Nativa"
-            className="rounded-xl border border-white/10 bg-slate-900 p-2 text-slate-200 hover:bg-white/10"
-          >
-            <Maximize2 className="h-4 w-4" />
+            <ChevronDown className="h-3.5 w-3.5 text-cyan-400" />
+            <span>Mostrar HUD</span>
+            <span className="font-mono text-[10px] text-emerald-300">
+              {telemetry.fps} FPS • {telemetry.streamingPingMs}ms
+            </span>
           </button>
         </div>
-      </div>
+      )}
 
       {/* PS2 Local ZIP64 -> Direct ISO HTTP 206 Extraction Banner */}
       {entry.consoleId === "ps2" && telemetry.archiveNeedsExtraction && !streamError && (
@@ -740,7 +832,14 @@ export function TheatrePlayer({ entry }: TheatrePlayerProps): React.ReactElement
 
       {/* Main Emulator Viewport */}
       <div className="relative flex flex-1 items-center justify-center overflow-hidden bg-black">
-        <div ref={mountRef} className="h-[calc(100vh-125px)] w-full" />
+        <div
+          ref={mountRef}
+          className={
+            hudCollapsed
+              ? "h-[calc(100vh-65px)] w-full"
+              : "h-[calc(100vh-125px)] w-full"
+          }
+        />
 
         {/* Graceful Cloud/Local Fallback Panel when R2 bucket is not yet connected on Vercel */}
         {streamError && (

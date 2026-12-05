@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { Disc3, Guitar, Heart, Play, Sparkles, ShieldAlert } from "lucide-react";
+import { Cloud, Disc3, Guitar, Heart, Play, Sparkles, ShieldAlert } from "lucide-react";
 import type { CatalogEntry } from "@/types/library";
 import { CONSOLE_REGISTRY } from "@/lib/consoles/registry";
 import { formatHumanBytes } from "@/lib/catalog/load-catalog";
@@ -102,6 +102,15 @@ export function GameCard({
             <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/90 px-2 py-0.5 text-[10px] font-extrabold text-slate-950">
               <Guitar className="h-3 w-3" />
               5-Fret
+            </span>
+          )}
+          {Boolean(entry.cloudMedia || process.env.NEXT_PUBLIC_R2_PUBLIC_URL) && (
+            <span
+              title="Pronto para jogar instantaneamente na nuvem sem download manual"
+              className="inline-flex items-center gap-1 rounded-md border border-emerald-400/35 bg-emerald-950/85 px-1.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wide text-emerald-300 backdrop-blur"
+            >
+              <Cloud className="h-2.5 w-2.5" />
+              Cloud
             </span>
           )}
         </div>

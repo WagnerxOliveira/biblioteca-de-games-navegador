@@ -5,6 +5,7 @@ import { findGameByIdOrSlug } from "@/lib/catalog/load-catalog";
 import { resolveExpectedStreamFileName } from "@/lib/emulation/stream-url";
 import {
   buildStreamingCorsHeaders,
+  serveCloudMediaWithRange,
   serveLocalFileWithRange,
 } from "@/lib/storage/range-stream";
 import {
@@ -14,6 +15,7 @@ import {
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 async function fileExists(filePath: string): Promise<boolean> {
   try {
@@ -101,6 +103,8 @@ export async function handleRomStreamRequest(
     entry.discs.find((d) => d.discNumber === discParam) ?? entry.discs[0];
   const targetRelPath = discMember?.relativePath ?? entry.relativePath;
   const targetR2Key = discMember?.r2Key ?? entry.r2Key;
+  const targetCloudMedia =
+    discMember?.cloudMedia ?? (discParam === 1 ? entry.cloudMedia : undefined);
 
   // 1. Production Cloudflare R2 CDN Plane (Preserves HTTP 206 Range via 307 Redirect)
   const r2PublicBase = process.env.NEXT_PUBLIC_R2_PUBLIC_URL?.trim();
@@ -178,11 +182,20 @@ export async function handleRomStreamRequest(
     return serveLocalFileWithRange(rawCandidate, request, cleanDownloadName);
   }
 
+  // 3. Automatic Split-Plane Cloud Media (GitHub Releases HTTP 206 Range & Multi-Part Streamer)
+  if (targetCloudMedia && targetCloudMedia.parts.length > 0) {
+    const downloadFile =
+      filename && !filename.toLowerCase().endsWith(".m3u")
+        ? filename
+        : resolveExpectedStreamFileName(entry, discParam);
+    return serveCloudMediaWithRange(targetCloudMedia, request, downloadFile);
+  }
+
   return NextResponse.json(
     {
       code: "R2_NOT_CONFIGURED",
       error:
-        "Binário não encontrado no ambiente serverless. Configure NEXT_PUBLIC_R2_PUBLIC_URL (Cloudflare R2) ou selecione o arquivo local diretamente no Player.",
+        "Binário ainda não publicado na nuvem para este título. Execute 'npm run sync:games -- --upload-cloud --commit --push', configure NEXT_PUBLIC_R2_PUBLIC_URL ou carregue o arquivo local no Player.",
       r2Key: targetR2Key,
     },
     { status: 404, headers: buildStreamingCorsHeaders() }

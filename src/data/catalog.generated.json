@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-04T23:29:16.898Z",
+  "generatedAt": "2026-12-05T00:28:04.528Z",
   "workspaceRootHint": "biblioteca_de_games_navegador",
   "totalPhysicalFilesScanned": 148,
   "totalPhysicalBytes": 102030754132,
@@ -354,17 +354,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/007 - The World Is Not Enough (USA).7z",
           "sizeBytes": 398245496,
-          "r2Key": "roms/ps1/ps1-007-the-world-is-not-enough-9e0953.chd"
+          "r2Key": "roms/ps1/ps1-007-the-world-is-not-enough-9e0953.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/007%20-%20The%20World%20Is%20Not%20Enough%20(USA).png",
       "fallbackCoverSeed": "ps1:007 - The World Is Not Enough:9e095320ab",
-      "r2Key": "roms/ps1/ps1-007-the-world-is-not-enough-9e0953.chd",
+      "r2Key": "roms/ps1/ps1-007-the-world-is-not-enough-9e0953.bin",
       "fingerprint": "6f41126cca03db07"
     },
     {
@@ -401,7 +401,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/1200-in-1 (J) [p1].zip",
           "sizeBytes": 324038,
-          "r2Key": "roms/nes/nes-1200-in-1-e2b717.zip"
+          "r2Key": "roms/nes/nes-1200-in-1-e2b717.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-1200-in-1-e2b717.zip",
+            "format": "zip",
+            "totalBytes": 324038,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-1200-in-1-e2b717.zip",
+                "sizeBytes": 324038
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -412,6 +426,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/1200-in-1%20(Japan).png",
       "fallbackCoverSeed": "nes:1200-in-1:e2b7175f4e",
       "r2Key": "roms/nes/nes-1200-in-1-e2b717.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-1200-in-1-e2b717.zip",
+        "format": "zip",
+        "totalBytes": 324038,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-1200-in-1-e2b717.zip",
+            "sizeBytes": 324038
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "7be2fa17d9584121"
     },
     {
@@ -448,7 +476,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/64-in-1 (J) [p1].zip",
           "sizeBytes": 970864,
-          "r2Key": "roms/nes/nes-64-in-1-86757f.zip"
+          "r2Key": "roms/nes/nes-64-in-1-86757f.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-64-in-1-86757f.zip",
+            "format": "zip",
+            "totalBytes": 970864,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-64-in-1-86757f.zip",
+                "sizeBytes": 970864
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -459,6 +501,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/64-in-1%20(Japan).png",
       "fallbackCoverSeed": "nes:64-in-1:86757f07cf",
       "r2Key": "roms/nes/nes-64-in-1-86757f.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-64-in-1-86757f.zip",
+        "format": "zip",
+        "totalBytes": 970864,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-64-in-1-86757f.zip",
+            "sizeBytes": 970864
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "1e6eda7a39b3bc49"
     },
     {
@@ -495,7 +551,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Aladdin (USA).zip",
           "sizeBytes": 825030,
-          "r2Key": "roms/snes/snes-aladdin-1aa7d5.zip"
+          "r2Key": "roms/snes/snes-aladdin-1aa7d5.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-aladdin-1aa7d5.zip",
+            "format": "zip",
+            "totalBytes": 825030,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-aladdin-1aa7d5.zip",
+                "sizeBytes": 825030
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -506,6 +576,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Aladdin%20(USA).png",
       "fallbackCoverSeed": "snes:Aladdin:1aa7d50c13",
       "r2Key": "roms/snes/snes-aladdin-1aa7d5.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-aladdin-1aa7d5.zip",
+        "format": "zip",
+        "totalBytes": 825030,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-aladdin-1aa7d5.zip",
+            "sizeBytes": 825030
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "ab635d56c5f45ca7"
     },
     {
@@ -542,7 +626,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Bomber-Man Tournament GBA.zip",
           "sizeBytes": 2484780,
-          "r2Key": "roms/gba/gba-bomber-man-tournament-9bf37d.zip"
+          "r2Key": "roms/gba/gba-bomber-man-tournament-9bf37d.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-bomber-man-tournament-9bf37d.zip",
+            "format": "zip",
+            "totalBytes": 2484780,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-bomber-man-tournament-9bf37d.zip",
+                "sizeBytes": 2484780
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -553,6 +651,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Bomberman%20Tournament%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "gba:Bomber-Man Tournament:9bf37dc021",
       "r2Key": "roms/gba/gba-bomber-man-tournament-9bf37d.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-bomber-man-tournament-9bf37d.zip",
+        "format": "zip",
+        "totalBytes": 2484780,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-bomber-man-tournament-9bf37d.zip",
+            "sizeBytes": 2484780
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "c234dce012febd52"
     },
     {
@@ -589,17 +701,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Bomberman - Party Edition (USA).7z",
           "sizeBytes": 231414318,
-          "r2Key": "roms/ps1/ps1-bomberman-party-edition-dcfd80.chd"
+          "r2Key": "roms/ps1/ps1-bomberman-party-edition-dcfd80.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Bomberman%20-%20Party%20Edition%20(USA).png",
       "fallbackCoverSeed": "ps1:Bomberman - Party Edition:dcfd80c916",
-      "r2Key": "roms/ps1/ps1-bomberman-party-edition-dcfd80.chd",
+      "r2Key": "roms/ps1/ps1-bomberman-party-edition-dcfd80.bin",
       "fingerprint": "b259e90ad83c00da"
     },
     {
@@ -636,17 +748,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Bomberman Battles (Japan).zip",
           "sizeBytes": 259327261,
-          "r2Key": "roms/ps2/ps2-bomberman-battles-166e41.iso"
+          "r2Key": "roms/ps2/ps2-bomberman-battles-166e41.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "iso",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Battles%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Battles:166e41d49b",
-      "r2Key": "roms/ps2/ps2-bomberman-battles-166e41.iso",
+      "r2Key": "roms/ps2/ps2-bomberman-battles-166e41.bin",
       "fingerprint": "569cca0944a9ee36"
     },
     {
@@ -683,17 +795,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Bomberman Hardball (Europe).zip",
           "sizeBytes": 277128380,
-          "r2Key": "roms/ps2/ps2-bomberman-hardball-29af85.iso"
+          "r2Key": "roms/ps2/ps2-bomberman-hardball-29af85.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "iso",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Hardball%20(Europe).png",
       "fallbackCoverSeed": "ps2:Bomberman Hardball:29af8594f7",
-      "r2Key": "roms/ps2/ps2-bomberman-hardball-29af85.iso",
+      "r2Key": "roms/ps2/ps2-bomberman-hardball-29af85.bin",
       "fingerprint": "2483e0f22da62ac2"
     },
     {
@@ -730,7 +842,21 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Bomberman Jetters (Japan).zip",
           "sizeBytes": 732944236,
-          "r2Key": "roms/ps2/ps2-bomberman-jetters-ab0bd9.iso"
+          "r2Key": "roms/ps2/ps2-bomberman-jetters-ab0bd9.iso",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps2-v1",
+            "fileName": "ps2-ps2-bomberman-jetters-ab0bd9.iso",
+            "format": "iso",
+            "totalBytes": 1274970112,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-bomberman-jetters-ab0bd9.iso",
+                "sizeBytes": 1274970112
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:22:29.705Z"
+          }
         }
       ],
       "playable": true,
@@ -741,6 +867,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Jetters%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Jetters:ab0bd98f73",
       "r2Key": "roms/ps2/ps2-bomberman-jetters-ab0bd9.iso",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-bomberman-jetters-ab0bd9.iso",
+        "format": "iso",
+        "totalBytes": 1274970112,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-bomberman-jetters-ab0bd9.iso",
+            "sizeBytes": 1274970112
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:22:29.705Z"
+      },
       "fingerprint": "19d683caf6cc57e7"
     },
     {
@@ -777,17 +917,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Bomberman Kart (Japan).zip",
           "sizeBytes": 234760332,
-          "r2Key": "roms/ps2/ps2-bomberman-kart-86c3bf.iso"
+          "r2Key": "roms/ps2/ps2-bomberman-kart-86c3bf.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps2-v1",
+            "fileName": "ps2-ps2-bomberman-kart-86c3bf.bin",
+            "format": "bin",
+            "totalBytes": 624237264,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-bomberman-kart-86c3bf.bin",
+                "sizeBytes": 624237264
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:21:08.399Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "iso",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Kart%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Kart:86c3bf2bb6",
-      "r2Key": "roms/ps2/ps2-bomberman-kart-86c3bf.iso",
+      "r2Key": "roms/ps2/ps2-bomberman-kart-86c3bf.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-bomberman-kart-86c3bf.bin",
+        "format": "bin",
+        "totalBytes": 624237264,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-bomberman-kart-86c3bf.bin",
+            "sizeBytes": 624237264
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:21:08.399Z"
+      },
       "fingerprint": "d1a83301445049d2"
     },
     {
@@ -824,17 +992,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Bomberman Land 2 - Game Shijou Saidai no Theme Park (Japan).zip",
           "sizeBytes": 368094142,
-          "r2Key": "roms/ps2/ps2-bomberman-land-2-game-shijou-saidai-no-theme-park-2ccec8.iso"
+          "r2Key": "roms/ps2/ps2-bomberman-land-2-game-shijou-saidai-no-theme-park-2ccec8.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "iso",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Land%202%20-%20Game%20Shijou%20Saidai%20no%20Theme%20Park%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Land 2 - Game Shijou Saidai no Theme Park:2ccec8e43a",
-      "r2Key": "roms/ps2/ps2-bomberman-land-2-game-shijou-saidai-no-theme-park-2ccec8.iso",
+      "r2Key": "roms/ps2/ps2-bomberman-land-2-game-shijou-saidai-no-theme-park-2ccec8.bin",
       "fingerprint": "6741b664f08a91ed"
     },
     {
@@ -871,17 +1039,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Bomberman Land 3 (Japan).zip",
           "sizeBytes": 590974014,
-          "r2Key": "roms/ps2/ps2-bomberman-land-3-fee8b0.iso"
+          "r2Key": "roms/ps2/ps2-bomberman-land-3-fee8b0.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "iso",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Bomberman%20Land%203%20(Japan).png",
       "fallbackCoverSeed": "ps2:Bomberman Land 3:fee8b0d133",
-      "r2Key": "roms/ps2/ps2-bomberman-land-3-fee8b0.iso",
+      "r2Key": "roms/ps2/ps2-bomberman-land-3-fee8b0.bin",
       "fingerprint": "5e791fa911317725"
     },
     {
@@ -918,17 +1086,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Bomberman World [NTSC-U] [SLUS-00680].7z",
           "sizeBytes": 302534845,
-          "r2Key": "roms/ps1/ps1-bomberman-world-bc79e8.chd"
+          "r2Key": "roms/ps1/ps1-bomberman-world-bc79e8.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Bomberman%20World%20(USA).png",
       "fallbackCoverSeed": "ps1:Bomberman World:SLUS-00680",
-      "r2Key": "roms/ps1/ps1-bomberman-world-bc79e8.chd",
+      "r2Key": "roms/ps1/ps1-bomberman-world-bc79e8.bin",
       "fingerprint": "cba804a231cb2ca4"
     },
     {
@@ -1012,12 +1180,26 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Castlevania-Symphony of the Night[U] [SLUS-00067].rar",
           "sizeBytes": 368509351,
-          "r2Key": "roms/ps1/ps1-castlevania-symphony-of-the-night-9ff04e.chd"
+          "r2Key": "roms/ps1/ps1-castlevania-symphony-of-the-night-9ff04e.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-castlevania-symphony-of-the-night-9ff04e.bin",
+            "format": "bin",
+            "totalBytes": 538655040,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-castlevania-symphony-of-the-night-9ff04e.bin",
+                "sizeBytes": 538655040
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:24:10.267Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -1031,7 +1213,21 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Castlevania%20-%20Symphony%20of%20the%20Night%20(USA).png",
       "fallbackCoverSeed": "ps1:Castlevania-Symphony of the Night:SLUS-00067",
-      "r2Key": "roms/ps1/ps1-castlevania-symphony-of-the-night-9ff04e.chd",
+      "r2Key": "roms/ps1/ps1-castlevania-symphony-of-the-night-9ff04e.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-castlevania-symphony-of-the-night-9ff04e.bin",
+        "format": "bin",
+        "totalBytes": 538655040,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-castlevania-symphony-of-the-night-9ff04e.bin",
+            "sizeBytes": 538655040
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:24:10.267Z"
+      },
       "fingerprint": "bdb31ee404eb9250"
     },
     {
@@ -1068,7 +1264,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Chrono Trigger (U) [!].zip",
           "sizeBytes": 3084463,
-          "r2Key": "roms/snes/snes-chrono-trigger-033302.zip"
+          "r2Key": "roms/snes/snes-chrono-trigger-033302.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-chrono-trigger-033302.zip",
+            "format": "zip",
+            "totalBytes": 3084463,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-chrono-trigger-033302.zip",
+                "sizeBytes": 3084463
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -1079,6 +1289,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Chrono%20Trigger%20(USA).png",
       "fallbackCoverSeed": "snes:Chrono Trigger:033302abf2",
       "r2Key": "roms/snes/snes-chrono-trigger-033302.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-chrono-trigger-033302.zip",
+        "format": "zip",
+        "totalBytes": 3084463,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-chrono-trigger-033302.zip",
+            "sizeBytes": 3084463
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "25fa566999e94f17"
     },
     {
@@ -1115,7 +1339,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Classic NES - Donkey Kong GBA.zip",
           "sizeBytes": 4052449,
-          "r2Key": "roms/gba/gba-classic-nes-donkey-kong-fe67fb.zip"
+          "r2Key": "roms/gba/gba-classic-nes-donkey-kong-fe67fb.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-classic-nes-donkey-kong-fe67fb.zip",
+            "format": "zip",
+            "totalBytes": 4052449,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-classic-nes-donkey-kong-fe67fb.zip",
+                "sizeBytes": 4052449
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -1126,6 +1364,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Classic%20NES%20Series%20-%20Donkey%20Kong%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "gba:Classic NES - Donkey Kong:fe67fb88f8",
       "r2Key": "roms/gba/gba-classic-nes-donkey-kong-fe67fb.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-classic-nes-donkey-kong-fe67fb.zip",
+        "format": "zip",
+        "totalBytes": 4052449,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-classic-nes-donkey-kong-fe67fb.zip",
+            "sizeBytes": 4052449
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "ea0f928a7500499f"
     },
     {
@@ -1162,7 +1414,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Contra (U).zip",
           "sizeBytes": 89904,
-          "r2Key": "roms/nes/nes-contra-d3b726.zip"
+          "r2Key": "roms/nes/nes-contra-d3b726.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-contra-d3b726.zip",
+            "format": "zip",
+            "totalBytes": 89904,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-contra-d3b726.zip",
+                "sizeBytes": 89904
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -1173,6 +1439,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Contra%20(USA).png",
       "fallbackCoverSeed": "nes:Contra:d3b726f49c",
       "r2Key": "roms/nes/nes-contra-d3b726.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-contra-d3b726.zip",
+        "format": "zip",
+        "totalBytes": 89904,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-contra-d3b726.zip",
+            "sizeBytes": 89904
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "5a1652ef4cc44b5f"
     },
     {
@@ -1209,7 +1489,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Contra III - The Alien Wars (U) [!].zip",
           "sizeBytes": 753549,
-          "r2Key": "roms/snes/snes-contra-iii-the-alien-wars-886cb7.zip"
+          "r2Key": "roms/snes/snes-contra-iii-the-alien-wars-886cb7.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-contra-iii-the-alien-wars-886cb7.zip",
+            "format": "zip",
+            "totalBytes": 753549,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-contra-iii-the-alien-wars-886cb7.zip",
+                "sizeBytes": 753549
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -1220,6 +1514,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Contra%20III%20-%20The%20Alien%20Wars%20(USA).png",
       "fallbackCoverSeed": "snes:Contra III - The Alien Wars:886cb729b4",
       "r2Key": "roms/snes/snes-contra-iii-the-alien-wars-886cb7.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-contra-iii-the-alien-wars-886cb7.zip",
+        "format": "zip",
+        "totalBytes": 753549,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-contra-iii-the-alien-wars-886cb7.zip",
+            "sizeBytes": 753549
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "9e464b1fc56fe8bc"
     },
     {
@@ -1256,12 +1564,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Crash Bandicoot [NTSC-U] [SCUS-94900].rar",
           "sizeBytes": 429315186,
-          "r2Key": "roms/ps1/ps1-crash-bandicoot-485c9c.chd"
+          "r2Key": "roms/ps1/ps1-crash-bandicoot-485c9c.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "unecm-bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -1275,7 +1583,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%20(USA).png",
       "fallbackCoverSeed": "ps1:Crash Bandicoot:SCUS-94900",
-      "r2Key": "roms/ps1/ps1-crash-bandicoot-485c9c.chd",
+      "r2Key": "roms/ps1/ps1-crash-bandicoot-485c9c.bin",
       "fingerprint": "b9c2cbf671625562"
     },
     {
@@ -1312,17 +1620,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Crash Bandicoot - The Wrath of Cortex (USA) (v1.01).zip",
           "sizeBytes": 418655874,
-          "r2Key": "roms/ps2/ps2-crash-bandicoot-the-wrath-of-cortex-615856.iso"
+          "r2Key": "roms/ps2/ps2-crash-bandicoot-the-wrath-of-cortex-615856.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps2-v1",
+            "fileName": "ps2-ps2-crash-bandicoot-the-wrath-of-cortex-615856.bin",
+            "format": "bin",
+            "totalBytes": 538161120,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-bandicoot-the-wrath-of-cortex-615856.bin",
+                "sizeBytes": 538161120
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:20:32.551Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "iso",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Crash%20Bandicoot%20-%20The%20Wrath%20of%20Cortex%20(USA)%20(v1.01).png",
       "fallbackCoverSeed": "ps2:Crash Bandicoot - The Wrath of Cortex:61585653aa",
-      "r2Key": "roms/ps2/ps2-crash-bandicoot-the-wrath-of-cortex-615856.iso",
+      "r2Key": "roms/ps2/ps2-crash-bandicoot-the-wrath-of-cortex-615856.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-crash-bandicoot-the-wrath-of-cortex-615856.bin",
+        "format": "bin",
+        "totalBytes": 538161120,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-bandicoot-the-wrath-of-cortex-615856.bin",
+            "sizeBytes": 538161120
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:20:32.551Z"
+      },
       "fingerprint": "30c6cc6c54fad43b"
     },
     {
@@ -1359,17 +1695,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Crash Bandicoot - Warped (USA).7z",
           "sizeBytes": 80640246,
-          "r2Key": "roms/ps1/ps1-crash-bandicoot-warped-fd5021.chd"
+          "r2Key": "roms/ps1/ps1-crash-bandicoot-warped-fd5021.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-crash-bandicoot-warped-fd5021.bin",
+            "format": "bin",
+            "totalBytes": 285130608,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-bandicoot-warped-fd5021.bin",
+                "sizeBytes": 285130608
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:19:53.765Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%20-%20Warped%20(USA).png",
       "fallbackCoverSeed": "ps1:Crash Bandicoot - Warped:fd50212f09",
-      "r2Key": "roms/ps1/ps1-crash-bandicoot-warped-fd5021.chd",
+      "r2Key": "roms/ps1/ps1-crash-bandicoot-warped-fd5021.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-crash-bandicoot-warped-fd5021.bin",
+        "format": "bin",
+        "totalBytes": 285130608,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-bandicoot-warped-fd5021.bin",
+            "sizeBytes": 285130608
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      },
       "fingerprint": "c07f0ef66831065e"
     },
     {
@@ -1406,17 +1770,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Crash Bash (USA).7z",
           "sizeBytes": 49573142,
-          "r2Key": "roms/ps1/ps1-crash-bash-6dffbe.chd"
+          "r2Key": "roms/ps1/ps1-crash-bash-6dffbe.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-crash-bash-6dffbe.bin",
+            "format": "bin",
+            "totalBytes": 178220448,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-bash-6dffbe.bin",
+                "sizeBytes": 178220448
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:19:53.765Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bash%20(USA).png",
       "fallbackCoverSeed": "ps1:Crash Bash:6dffbe81ac",
-      "r2Key": "roms/ps1/ps1-crash-bash-6dffbe.chd",
+      "r2Key": "roms/ps1/ps1-crash-bash-6dffbe.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-crash-bash-6dffbe.bin",
+        "format": "bin",
+        "totalBytes": 178220448,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-bash-6dffbe.bin",
+            "sizeBytes": 178220448
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      },
       "fingerprint": "4e2c92f909fbe15f"
     },
     {
@@ -1453,12 +1845,26 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Crash Team Racing [U] [SCUS-94426].rar",
           "sizeBytes": 280789156,
-          "r2Key": "roms/ps1/ps1-crash-team-racing-ea9fe6.chd"
+          "r2Key": "roms/ps1/ps1-crash-team-racing-ea9fe6.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-crash-team-racing-ea9fe6.bin",
+            "format": "bin",
+            "totalBytes": 605698800,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-team-racing-ea9fe6.bin",
+                "sizeBytes": 605698800
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:24:57.975Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -1472,7 +1878,21 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/CTR%20-%20Crash%20Team%20Racing%20(USA).png",
       "fallbackCoverSeed": "ps1:Crash Team Racing:SCUS-94426",
-      "r2Key": "roms/ps1/ps1-crash-team-racing-ea9fe6.chd",
+      "r2Key": "roms/ps1/ps1-crash-team-racing-ea9fe6.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-crash-team-racing-ea9fe6.bin",
+        "format": "bin",
+        "totalBytes": 605698800,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-crash-team-racing-ea9fe6.bin",
+            "sizeBytes": 605698800
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:24:57.975Z"
+      },
       "fingerprint": "f327fdde49012046"
     },
     {
@@ -1650,7 +2070,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Digimon Battle Spirit GBA.zip",
           "sizeBytes": 1233850,
-          "r2Key": "roms/gba/gba-digimon-battle-spirit-188b94.zip"
+          "r2Key": "roms/gba/gba-digimon-battle-spirit-188b94.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-digimon-battle-spirit-188b94.zip",
+            "format": "zip",
+            "totalBytes": 1233850,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-digimon-battle-spirit-188b94.zip",
+                "sizeBytes": 1233850
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -1661,6 +2095,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Digimon%20-%20Battle%20Spirit%20(USA).png",
       "fallbackCoverSeed": "gba:Digimon Battle Spirit:188b94a8e1",
       "r2Key": "roms/gba/gba-digimon-battle-spirit-188b94.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-digimon-battle-spirit-188b94.zip",
+        "format": "zip",
+        "totalBytes": 1233850,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-digimon-battle-spirit-188b94.zip",
+            "sizeBytes": 1233850
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "cd0fd7ad066c3b25"
     },
     {
@@ -1697,17 +2145,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Digimon World 3 [NTSC-U] [SLUS-01436].7z",
           "sizeBytes": 354706869,
-          "r2Key": "roms/ps1/ps1-digimon-world-3-c1a2d2.chd"
+          "r2Key": "roms/ps1/ps1-digimon-world-3-c1a2d2.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Digimon%20World%203%20(USA).png",
       "fallbackCoverSeed": "ps1:Digimon World 3:SLUS-01436",
-      "r2Key": "roms/ps1/ps1-digimon-world-3-c1a2d2.chd",
+      "r2Key": "roms/ps1/ps1-digimon-world-3-c1a2d2.bin",
       "fingerprint": "a927a0bb181ff3c4"
     },
     {
@@ -1744,7 +2192,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Dixie Kong's Double Trouble (U).zip",
           "sizeBytes": 3206654,
-          "r2Key": "roms/snes/snes-dixie-kong-s-double-trouble-f532e4.zip"
+          "r2Key": "roms/snes/snes-dixie-kong-s-double-trouble-f532e4.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-dixie-kong-s-double-trouble-f532e4.zip",
+            "format": "zip",
+            "totalBytes": 3206654,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-dixie-kong-s-double-trouble-f532e4.zip",
+                "sizeBytes": 3206654
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -1755,6 +2217,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Country%203%20-%20Dixie%20Kong's%20Double%20Trouble!%20(USA)%20(En%2CFr).png",
       "fallbackCoverSeed": "snes:Dixie Kong's Double Trouble:f532e48b3c",
       "r2Key": "roms/snes/snes-dixie-kong-s-double-trouble-f532e4.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-dixie-kong-s-double-trouble-f532e4.zip",
+        "format": "zip",
+        "totalBytes": 3206654,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-dixie-kong-s-double-trouble-f532e4.zip",
+            "sizeBytes": 3206654
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "4e1e235037cb436a"
     },
     {
@@ -1791,7 +2267,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Donkey Kong Classics (U).zip",
           "sizeBytes": 31614,
-          "r2Key": "roms/nes/nes-donkey-kong-classics-c7267e.zip"
+          "r2Key": "roms/nes/nes-donkey-kong-classics-c7267e.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-donkey-kong-classics-c7267e.zip",
+            "format": "zip",
+            "totalBytes": 31614,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-donkey-kong-classics-c7267e.zip",
+                "sizeBytes": 31614
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -1802,6 +2292,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Classics%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "nes:Donkey Kong Classics:c7267ebd9e",
       "r2Key": "roms/nes/nes-donkey-kong-classics-c7267e.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-donkey-kong-classics-c7267e.zip",
+        "format": "zip",
+        "totalBytes": 31614,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-donkey-kong-classics-c7267e.zip",
+            "sizeBytes": 31614
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "8a13c97018dfd0c7"
     },
     {
@@ -1838,7 +2342,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Donkey Kong Country (U) (V1.2) [!].zip",
           "sizeBytes": 2557476,
-          "r2Key": "roms/snes/snes-donkey-kong-country-b29f11.zip"
+          "r2Key": "roms/snes/snes-donkey-kong-country-b29f11.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-donkey-kong-country-b29f11.zip",
+            "format": "zip",
+            "totalBytes": 2557476,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-donkey-kong-country-b29f11.zip",
+                "sizeBytes": 2557476
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -1849,6 +2367,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Country%20(USA).png",
       "fallbackCoverSeed": "snes:Donkey Kong Country:b29f11002a",
       "r2Key": "roms/snes/snes-donkey-kong-country-b29f11.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-donkey-kong-country-b29f11.zip",
+        "format": "zip",
+        "totalBytes": 2557476,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-donkey-kong-country-b29f11.zip",
+            "sizeBytes": 2557476
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "1e8e6ff481ccf8e2"
     },
     {
@@ -1885,7 +2417,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Donkey Kong Country 2-Diddys Kong Quest(U)1.1[!].zip",
           "sizeBytes": 2993308,
-          "r2Key": "roms/snes/snes-donkey-kong-country-2-diddys-kong-quest-557101.zip"
+          "r2Key": "roms/snes/snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
+            "format": "zip",
+            "totalBytes": 2993308,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
+                "sizeBytes": 2993308
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -1896,6 +2442,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Country%202%20-%20Diddy's%20Kong%20Quest%20(USA)%20(En%2CFr).png",
       "fallbackCoverSeed": "snes:Donkey Kong Country 2-Diddys Kong Quest:557101a716",
       "r2Key": "roms/snes/snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
+        "format": "zip",
+        "totalBytes": 2993308,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-donkey-kong-country-2-diddys-kong-quest-557101.zip",
+            "sizeBytes": 2993308
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "8ef7960b639883f0"
     },
     {
@@ -1932,7 +2492,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Donkey Kong Country 3 GBA.zip",
           "sizeBytes": 11955637,
-          "r2Key": "roms/gba/gba-donkey-kong-country-3-32ad71.zip"
+          "r2Key": "roms/gba/gba-donkey-kong-country-3-32ad71.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-donkey-kong-country-3-32ad71.zip",
+            "format": "zip",
+            "totalBytes": 11955637,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-donkey-kong-country-3-32ad71.zip",
+                "sizeBytes": 11955637
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -1943,6 +2517,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Donkey%20Kong%20Country%203%20(USA).png",
       "fallbackCoverSeed": "gba:Donkey Kong Country 3:32ad7174c1",
       "r2Key": "roms/gba/gba-donkey-kong-country-3-32ad71.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-donkey-kong-country-3-32ad71.zip",
+        "format": "zip",
+        "totalBytes": 11955637,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-donkey-kong-country-3-32ad71.zip",
+            "sizeBytes": 11955637
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "1387e10571a9baf6"
     },
     {
@@ -1981,7 +2569,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Doom (U) [!].zip",
           "sizeBytes": 1366981,
-          "r2Key": "roms/snes/snes-doom-a2c2ac.zip"
+          "r2Key": "roms/snes/snes-doom-a2c2ac.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-doom-a2c2ac.zip",
+            "format": "zip",
+            "totalBytes": 1366981,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-doom-a2c2ac.zip",
+                "sizeBytes": 1366981
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -1992,6 +2594,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Doom%20(USA).png",
       "fallbackCoverSeed": "snes:Doom:a2c2ac376d",
       "r2Key": "roms/snes/snes-doom-a2c2ac.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-doom-a2c2ac.zip",
+        "format": "zip",
+        "totalBytes": 1366981,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-doom-a2c2ac.zip",
+            "sizeBytes": 1366981
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "4ade79bf69f988d6"
     },
     {
@@ -2028,17 +2644,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Dragon Ball GT -Final_Bout_(E)_[SLES-03735].7z",
           "sizeBytes": 53678050,
-          "r2Key": "roms/ps1/ps1-dragon-ball-gt-final-bout-5edcb9.chd"
+          "r2Key": "roms/ps1/ps1-dragon-ball-gt-final-bout-5edcb9.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-dragon-ball-gt-final-bout-5edcb9.bin",
+            "format": "bin",
+            "totalBytes": 158811744,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-dragon-ball-gt-final-bout-5edcb9.bin",
+                "sizeBytes": 158811744
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:19:53.765Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Dragon%20Ball%20GT%20-%20Final%20Bout%20(USA).png",
       "fallbackCoverSeed": "ps1:Dragon Ball GT -Final Bout:SLES-03735",
-      "r2Key": "roms/ps1/ps1-dragon-ball-gt-final-bout-5edcb9.chd",
+      "r2Key": "roms/ps1/ps1-dragon-ball-gt-final-bout-5edcb9.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-dragon-ball-gt-final-bout-5edcb9.bin",
+        "format": "bin",
+        "totalBytes": 158811744,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-dragon-ball-gt-final-bout-5edcb9.bin",
+            "sizeBytes": 158811744
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      },
       "fingerprint": "ae41667c7f78452a"
     },
     {
@@ -2170,17 +2814,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Dragon Warrior VII (USA) (Disc 1).zip",
           "sizeBytes": 549351960,
-          "r2Key": "roms/ps1/ps1-dragon-warrior-vii-c4a37b.chd"
+          "r2Key": "roms/ps1/ps1-dragon-warrior-vii-c4a37b.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Dragon%20Warrior%20VII%20(USA)%20(Disc%201).png",
       "fallbackCoverSeed": "ps1:Dragon Warrior VII:c4a37b2091",
-      "r2Key": "roms/ps1/ps1-dragon-warrior-vii-c4a37b.chd",
+      "r2Key": "roms/ps1/ps1-dragon-warrior-vii-c4a37b.bin",
       "fingerprint": "1992c2a7c48710fa"
     },
     {
@@ -2217,7 +2861,7 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Driver (E) [SLES-01816].7z",
           "sizeBytes": 312799745,
-          "r2Key": "roms/ps1/ps1-driver-9eb0e5.7z"
+          "r2Key": "roms/ps1/ps1-driver-9eb0e5.bin"
         }
       ],
       "playable": true,
@@ -2236,7 +2880,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Driver%20-%20You%20Are%20the%20Wheelman%20(USA).png",
       "fallbackCoverSeed": "ps1:Driver:SLES-01816",
-      "r2Key": "roms/ps1/ps1-driver-9eb0e5.7z",
+      "r2Key": "roms/ps1/ps1-driver-9eb0e5.bin",
       "fingerprint": "be75b7c815a75882"
     },
     {
@@ -2273,12 +2917,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Driver_2_[Disc1of2]_[U]_[SLUS-01161] (1).rar",
           "sizeBytes": 357212520,
-          "r2Key": "roms/ps1/ps1-driver-2-0ee941.chd"
+          "r2Key": "roms/ps1/ps1-driver-2-0ee941.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -2292,7 +2936,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Driver%202%20(USA)%20(Disc%201).png",
       "fallbackCoverSeed": "ps1:Driver 2:SLUS-01161",
-      "r2Key": "roms/ps1/ps1-driver-2-0ee941.chd",
+      "r2Key": "roms/ps1/ps1-driver-2-0ee941.bin",
       "fingerprint": "b2ca006c031e5906"
     },
     {
@@ -2329,7 +2973,7 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Final Fantasy VII (E)_(Disc_1)_[SCES-00867].7z",
           "sizeBytes": 416900518,
-          "r2Key": "roms/ps1/ps1-final-fantasy-vii-766ffb.7z"
+          "r2Key": "roms/ps1/ps1-final-fantasy-vii-766ffb.bin"
         }
       ],
       "playable": true,
@@ -2348,7 +2992,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Final%20Fantasy%20VII%20(Europe)%20(Disc%201).png",
       "fallbackCoverSeed": "ps1:Final Fantasy VII:SCES-00867",
-      "r2Key": "roms/ps1/ps1-final-fantasy-vii-766ffb.7z",
+      "r2Key": "roms/ps1/ps1-final-fantasy-vii-766ffb.bin",
       "fingerprint": "3487de517222c0af"
     },
     {
@@ -2432,17 +3076,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Front Mission 3 (USA).7z",
           "sizeBytes": 320620655,
-          "r2Key": "roms/ps1/ps1-front-mission-3-2d938a.chd"
+          "r2Key": "roms/ps1/ps1-front-mission-3-2d938a.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Front%20Mission%203%20(USA).png",
       "fallbackCoverSeed": "ps1:Front Mission 3:2d938ab1fd",
-      "r2Key": "roms/ps1/ps1-front-mission-3-2d938a.chd",
+      "r2Key": "roms/ps1/ps1-front-mission-3-2d938a.bin",
       "fingerprint": "fcf49377ce3d6b04"
     },
     {
@@ -2482,12 +3126,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/GameShark 2 V2 - Video Game Enhancer (USA) (En,Fr,Es,Pt) (Unl) (v2.22).zip",
           "sizeBytes": 6147983,
-          "r2Key": "roms/ps2/ps2-gameshark-2-v2-video-game-enhancer-32feb8.iso"
+          "r2Key": "roms/ps2/ps2-gameshark-2-v2-video-game-enhancer-32feb8.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "iso",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -2501,7 +3145,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/GameShark%202%20V2%20-%20Video%20Game%20Enhancer%20(USA).png",
       "fallbackCoverSeed": "ps2:GameShark 2 V2 - Video Game Enhancer:32feb84f04",
-      "r2Key": "roms/ps2/ps2-gameshark-2-v2-video-game-enhancer-32feb8.iso",
+      "r2Key": "roms/ps2/ps2-gameshark-2-v2-video-game-enhancer-32feb8.bin",
       "fingerprint": "e8bbd270cd30bc9e"
     },
     {
@@ -2638,12 +3282,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Gran Turismo 2 - Simulation Mode [NTSC-U] [SCUS-94488].rar",
           "sizeBytes": 426038026,
-          "r2Key": "roms/ps1/ps1-gran-turismo-2-simulation-mode-dfd989.chd"
+          "r2Key": "roms/ps1/ps1-gran-turismo-2-simulation-mode-dfd989.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -2657,7 +3301,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Gran%20Turismo%202%20(USA)%20(Simulation%20Mode).png",
       "fallbackCoverSeed": "ps1:Gran Turismo 2 - Simulation Mode:SCUS-94488",
-      "r2Key": "roms/ps1/ps1-gran-turismo-2-simulation-mode-dfd989.chd",
+      "r2Key": "roms/ps1/ps1-gran-turismo-2-simulation-mode-dfd989.bin",
       "fingerprint": "5c6c1823c11dabeb"
     },
     {
@@ -2882,12 +3526,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Grand Theft Auto 2 [NTSC-U] [SLUS-00789].rar",
           "sizeBytes": 373153626,
-          "r2Key": "roms/ps1/ps1-grand-theft-auto-2-d1e8fb.chd"
+          "r2Key": "roms/ps1/ps1-grand-theft-auto-2-d1e8fb.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -2901,7 +3545,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Grand%20Theft%20Auto%202%20(USA).png",
       "fallbackCoverSeed": "ps1:Grand Theft Auto 2:SLUS-00789",
-      "r2Key": "roms/ps1/ps1-grand-theft-auto-2-d1e8fb.chd",
+      "r2Key": "roms/ps1/ps1-grand-theft-auto-2-d1e8fb.bin",
       "fingerprint": "9585062964fdfaa9"
     },
     {
@@ -2938,7 +3582,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Grand Theft Auto Advance (U).zip",
           "sizeBytes": 5936360,
-          "r2Key": "roms/gba/gba-grand-theft-auto-advance-9553a7.zip"
+          "r2Key": "roms/gba/gba-grand-theft-auto-advance-9553a7.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-grand-theft-auto-advance-9553a7.zip",
+            "format": "zip",
+            "totalBytes": 5936360,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-grand-theft-auto-advance-9553a7.zip",
+                "sizeBytes": 5936360
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -2949,6 +3607,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Grand%20Theft%20Auto%20Advance%20(USA).png",
       "fallbackCoverSeed": "gba:Grand Theft Auto Advance:9553a75c8c",
       "r2Key": "roms/gba/gba-grand-theft-auto-advance-9553a7.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-grand-theft-auto-advance-9553a7.zip",
+        "format": "zip",
+        "totalBytes": 5936360,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-grand-theft-auto-advance-9553a7.zip",
+            "sizeBytes": 5936360
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "8d57acc741f1ddb3"
     },
     {
@@ -2985,12 +3657,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Grand_Theft_Auto__NTSC-U___SLUS-00106_.rar",
           "sizeBytes": 620744573,
-          "r2Key": "roms/ps1/ps1-grand-theft-auto-ntsc-u-slus-00106-01e42a.chd"
+          "r2Key": "roms/ps1/ps1-grand-theft-auto-ntsc-u-slus-00106-01e42a.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -3004,7 +3676,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Grand%20Theft%20Auto%20(USA).png",
       "fallbackCoverSeed": "ps1:Grand Theft Auto NTSC-U SLUS-00106:01e42ae0a3",
-      "r2Key": "roms/ps1/ps1-grand-theft-auto-ntsc-u-slus-00106-01e42a.chd",
+      "r2Key": "roms/ps1/ps1-grand-theft-auto-ntsc-u-slus-00106-01e42a.bin",
       "fingerprint": "5afab6d06c624a35"
     },
     {
@@ -3354,7 +4026,21 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Guitar Hero Encore - Rocks the 80s (USA).zip",
           "sizeBytes": 1541264608,
-          "r2Key": "roms/ps2/ps2-guitar-hero-encore-rocks-the-80s-188421.iso"
+          "r2Key": "roms/ps2/ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps2-v1",
+            "fileName": "ps2-ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
+            "format": "iso",
+            "totalBytes": 1901821952,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
+                "sizeBytes": 1901821952
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:28:04.526Z"
+          }
         }
       ],
       "playable": true,
@@ -3365,7 +4051,21 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20Encore%20-%20Rocks%20the%2080s%20(USA).png",
       "fallbackCoverSeed": "ps2:Guitar Hero Encore - Rocks the 80s:18842176ef",
       "r2Key": "roms/ps2/ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
-      "fingerprint": "94a11e2c4a928440"
+      "fingerprint": "94a11e2c4a928440",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
+        "format": "iso",
+        "totalBytes": 1901821952,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
+            "sizeBytes": 1901821952
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:28:04.526Z"
+      }
     },
     {
       "id": "88c5a3544b",
@@ -3503,17 +4203,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Harry Potter and the Chamber of Secrets (E) (En,Fr,Es).7z",
           "sizeBytes": 345609099,
-          "r2Key": "roms/ps1/ps1-harry-potter-and-the-chamber-of-secrets-9a4435.chd"
+          "r2Key": "roms/ps1/ps1-harry-potter-and-the-chamber-of-secrets-9a4435.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(Europe)%20(En%2CFr%2CDe).png",
       "fallbackCoverSeed": "ps1:Harry Potter and the Chamber of Secrets:9a44357a87",
-      "r2Key": "roms/ps1/ps1-harry-potter-and-the-chamber-of-secrets-9a4435.chd",
+      "r2Key": "roms/ps1/ps1-harry-potter-and-the-chamber-of-secrets-9a4435.bin",
       "fingerprint": "3b8435d8f05538f9"
     },
     {
@@ -3550,17 +4250,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Hugo (Germany).7z",
           "sizeBytes": 174669668,
-          "r2Key": "roms/ps1/ps1-hugo-9f1e49.chd"
+          "r2Key": "roms/ps1/ps1-hugo-9f1e49.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Hugo%20(Europe).png",
       "fallbackCoverSeed": "ps1:Hugo:9f1e4928cf",
-      "r2Key": "roms/ps1/ps1-hugo-9f1e49.chd",
+      "r2Key": "roms/ps1/ps1-hugo-9f1e49.bin",
       "fingerprint": "5996114b59106edb"
     },
     {
@@ -3597,17 +4297,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Inuyasha - A Feudal Fairy Tale (USA) (v1.1).7z",
           "sizeBytes": 232877861,
-          "r2Key": "roms/ps1/ps1-inuyasha-a-feudal-fairy-tale-43af40.chd"
+          "r2Key": "roms/ps1/ps1-inuyasha-a-feudal-fairy-tale-43af40.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Inuyasha%20-%20A%20Feudal%20Fairy%20Tale%20(USA).png",
       "fallbackCoverSeed": "ps1:Inuyasha - A Feudal Fairy Tale:43af403f4c",
-      "r2Key": "roms/ps1/ps1-inuyasha-a-feudal-fairy-tale-43af40.chd",
+      "r2Key": "roms/ps1/ps1-inuyasha-a-feudal-fairy-tale-43af40.bin",
       "fingerprint": "b328e1568449a134"
     },
     {
@@ -3644,7 +4344,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Jackie Chan Adventures - Legend of The Dark Hand (U) [!].zip",
           "sizeBytes": 2283490,
-          "r2Key": "roms/gba/gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip"
+          "r2Key": "roms/gba/gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
+            "format": "zip",
+            "totalBytes": 2283490,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
+                "sizeBytes": 2283490
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -3655,6 +4369,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Jackie%20Chan%20Adventures%20-%20Legend%20of%20the%20Dark%20Hand%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "gba:Jackie Chan Adventures - Legend of The Dark Hand:e4536036da",
       "r2Key": "roms/gba/gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
+        "format": "zip",
+        "totalBytes": 2283490,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-jackie-chan-adventures-legend-of-the-dark-hand-e45360.zip",
+            "sizeBytes": 2283490
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "c948cc3020c4b404"
     },
     {
@@ -3691,17 +4419,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Jackie Chan Stuntmaster [NTSC-U] [SLUS-00684].7z",
           "sizeBytes": 390501614,
-          "r2Key": "roms/ps1/ps1-jackie-chan-stuntmaster-a7d5a5.chd"
+          "r2Key": "roms/ps1/ps1-jackie-chan-stuntmaster-a7d5a5.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Jackie%20Chan%20Stuntmaster%20(USA).png",
       "fallbackCoverSeed": "ps1:Jackie Chan Stuntmaster:SLUS-00684",
-      "r2Key": "roms/ps1/ps1-jackie-chan-stuntmaster-a7d5a5.chd",
+      "r2Key": "roms/ps1/ps1-jackie-chan-stuntmaster-a7d5a5.bin",
       "fingerprint": "bf2985417adbe045"
     },
     {
@@ -3738,7 +4466,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Killer Instinct (U) (V1.1) [!].zip",
           "sizeBytes": 3214267,
-          "r2Key": "roms/snes/snes-killer-instinct-2400ef.zip"
+          "r2Key": "roms/snes/snes-killer-instinct-2400ef.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-killer-instinct-2400ef.zip",
+            "format": "zip",
+            "totalBytes": 3214267,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-killer-instinct-2400ef.zip",
+                "sizeBytes": 3214267
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -3749,6 +4491,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Killer%20Instinct%20(USA).png",
       "fallbackCoverSeed": "snes:Killer Instinct:2400effe38",
       "r2Key": "roms/snes/snes-killer-instinct-2400ef.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-killer-instinct-2400ef.zip",
+        "format": "zip",
+        "totalBytes": 3214267,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-killer-instinct-2400ef.zip",
+            "sizeBytes": 3214267
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "ad21a1c1da5606c9"
     },
     {
@@ -3787,7 +4543,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Kirby Super Star (U) [!].zip",
           "sizeBytes": 2840951,
-          "r2Key": "roms/snes/snes-kirby-super-star-342e5e.zip"
+          "r2Key": "roms/snes/snes-kirby-super-star-342e5e.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-kirby-super-star-342e5e.zip",
+            "format": "zip",
+            "totalBytes": 2840951,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-kirby-super-star-342e5e.zip",
+                "sizeBytes": 2840951
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -3798,6 +4568,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Kirby%20Super%20Star%20(USA).png",
       "fallbackCoverSeed": "snes:Kirby Super Star:342e5e6614",
       "r2Key": "roms/snes/snes-kirby-super-star-342e5e.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-kirby-super-star-342e5e.zip",
+        "format": "zip",
+        "totalBytes": 2840951,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-kirby-super-star-342e5e.zip",
+            "sizeBytes": 2840951
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "d49c66d69db74041"
     },
     {
@@ -3834,7 +4618,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Kirby's Adventure (E).nes",
           "sizeBytes": 786448,
-          "r2Key": "roms/nes/nes-kirby-s-adventure-010f8f.nes"
+          "r2Key": "roms/nes/nes-kirby-s-adventure-010f8f.nes",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-kirby-s-adventure-010f8f.nes",
+            "format": "direct",
+            "totalBytes": 786448,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-kirby-s-adventure-010f8f.nes",
+                "sizeBytes": 786448
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -3845,6 +4643,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Kirby's%20Adventure%20(USA).png",
       "fallbackCoverSeed": "nes:Kirby's Adventure:010f8f620b",
       "r2Key": "roms/nes/nes-kirby-s-adventure-010f8f.nes",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-kirby-s-adventure-010f8f.nes",
+        "format": "direct",
+        "totalBytes": 786448,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-kirby-s-adventure-010f8f.nes",
+            "sizeBytes": 786448
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "160e21056ea89a5f"
     },
     {
@@ -3881,7 +4693,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/LEGO Star Wars - The Video Game (UE) (M7).zip",
           "sizeBytes": 12870101,
-          "r2Key": "roms/gba/gba-lego-star-wars-the-video-game-f28561.zip"
+          "r2Key": "roms/gba/gba-lego-star-wars-the-video-game-f28561.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-lego-star-wars-the-video-game-f28561.zip",
+            "format": "zip",
+            "totalBytes": 12870101,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-lego-star-wars-the-video-game-f28561.zip",
+                "sizeBytes": 12870101
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -3892,6 +4718,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/LEGO%20Star%20Wars%20-%20The%20Video%20Game%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa).png",
       "fallbackCoverSeed": "gba:LEGO Star Wars - The Video Game:f2856199c3",
       "r2Key": "roms/gba/gba-lego-star-wars-the-video-game-f28561.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-lego-star-wars-the-video-game-f28561.zip",
+        "format": "zip",
+        "totalBytes": 12870101,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-lego-star-wars-the-video-game-f28561.zip",
+            "sizeBytes": 12870101
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "c9979ac7912cea31"
     },
     {
@@ -3928,12 +4768,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Marvel vs. Capcom - Clashofthe SuperHeroes[01059].rar",
           "sizeBytes": 239373533,
-          "r2Key": "roms/ps1/ps1-marvel-vs-capcom-clashofthe-superheroes-b7de93.chd"
+          "r2Key": "roms/ps1/ps1-marvel-vs-capcom-clashofthe-superheroes-b7de93.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -3947,7 +4787,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Marvel%20vs.%20Capcom%20-%20Clash%20of%20Super%20Heroes%20(USA).png",
       "fallbackCoverSeed": "ps1:Marvel vs. Capcom - Clashofthe SuperHeroes:SLUS-01059",
-      "r2Key": "roms/ps1/ps1-marvel-vs-capcom-clashofthe-superheroes-b7de93.chd",
+      "r2Key": "roms/ps1/ps1-marvel-vs-capcom-clashofthe-superheroes-b7de93.bin",
       "fingerprint": "198315dc55d00bd7"
     },
     {
@@ -3984,17 +4824,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Medal of Honor - Underground (USA).7z",
           "sizeBytes": 473239639,
-          "r2Key": "roms/ps1/ps1-medal-of-honor-underground-01bbe8.chd"
+          "r2Key": "roms/ps1/ps1-medal-of-honor-underground-01bbe8.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Medal%20of%20Honor%20-%20Underground%20(USA).png",
       "fallbackCoverSeed": "ps1:Medal of Honor - Underground:01bbe8af75",
-      "r2Key": "roms/ps1/ps1-medal-of-honor-underground-01bbe8.chd",
+      "r2Key": "roms/ps1/ps1-medal-of-honor-underground-01bbe8.bin",
       "fingerprint": "b9165439837c9ff6"
     },
     {
@@ -4031,7 +4871,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Mega Man X (E).zip",
           "sizeBytes": 940891,
-          "r2Key": "roms/snes/snes-mega-man-x-472d5a.zip"
+          "r2Key": "roms/snes/snes-mega-man-x-472d5a.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-mega-man-x-472d5a.zip",
+            "format": "zip",
+            "totalBytes": 940891,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mega-man-x-472d5a.zip",
+                "sizeBytes": 940891
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -4042,6 +4896,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mega%20Man%20X%20(USA).png",
       "fallbackCoverSeed": "snes:Mega Man X:472d5a1504",
       "r2Key": "roms/snes/snes-mega-man-x-472d5a.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-mega-man-x-472d5a.zip",
+        "format": "zip",
+        "totalBytes": 940891,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mega-man-x-472d5a.zip",
+            "sizeBytes": 940891
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "21032be659108ab8"
     },
     {
@@ -4078,17 +4946,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Metal Slug X (U) [SLUS-01212].7z",
           "sizeBytes": 37077344,
-          "r2Key": "roms/ps1/ps1-metal-slug-x-337be8.chd"
+          "r2Key": "roms/ps1/ps1-metal-slug-x-337be8.img",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-metal-slug-x-337be8.img",
+            "format": "bin",
+            "totalBytes": 104320608,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-metal-slug-x-337be8.img",
+                "sizeBytes": 104320608
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:19:53.765Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Metal%20Slug%20X%20(USA).png",
       "fallbackCoverSeed": "ps1:Metal Slug X:SLUS-01212",
-      "r2Key": "roms/ps1/ps1-metal-slug-x-337be8.chd",
+      "r2Key": "roms/ps1/ps1-metal-slug-x-337be8.img",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-metal-slug-x-337be8.img",
+        "format": "bin",
+        "totalBytes": 104320608,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-metal-slug-x-337be8.img",
+            "sizeBytes": 104320608
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      },
       "fingerprint": "0f5f60d5510d11bf"
     },
     {
@@ -4125,7 +5021,21 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Mickeys Wild Adventure (Europe).zip",
           "sizeBytes": 56599241,
-          "r2Key": "roms/ps1/ps1-mickeys-wild-adventure-e1dc13.pbp"
+          "r2Key": "roms/ps1/ps1-mickeys-wild-adventure-e1dc13.pbp",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-mickeys-wild-adventure-e1dc13.pbp",
+            "format": "pbp",
+            "totalBytes": 59853363,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-mickeys-wild-adventure-e1dc13.pbp",
+                "sizeBytes": 59853363
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:19:53.765Z"
+          }
         }
       ],
       "playable": true,
@@ -4136,6 +5046,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mickey's%20Wild%20Adventure%20(Europe).png",
       "fallbackCoverSeed": "ps1:Mickeys Wild Adventure:NPEF-00203",
       "r2Key": "roms/ps1/ps1-mickeys-wild-adventure-e1dc13.pbp",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-mickeys-wild-adventure-e1dc13.pbp",
+        "format": "pbp",
+        "totalBytes": 59853363,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-mickeys-wild-adventure-e1dc13.pbp",
+            "sizeBytes": 59853363
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      },
       "fingerprint": "d8c0a21994685ab6"
     },
     {
@@ -4172,7 +5096,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Mighty Morphin Power Rangers - The Movie (U).zip",
           "sizeBytes": 949182,
-          "r2Key": "roms/snes/snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip"
+          "r2Key": "roms/snes/snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
+            "format": "zip",
+            "totalBytes": 949182,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
+                "sizeBytes": 949182
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -4183,6 +5121,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mighty%20Morphin%20Power%20Rangers%20-%20The%20Movie%20(USA).png",
       "fallbackCoverSeed": "snes:Mighty Morphin Power Rangers - The Movie:5a00bf1592",
       "r2Key": "roms/snes/snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
+        "format": "zip",
+        "totalBytes": 949182,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mighty-morphin-power-rangers-the-movie-5a00bf.zip",
+            "sizeBytes": 949182
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "20fc0635844aa82b"
     },
     {
@@ -4219,17 +5171,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Monster Rancher 2 (USA).7z",
           "sizeBytes": 104106135,
-          "r2Key": "roms/ps1/ps1-monster-rancher-2-eb8ce4.chd"
+          "r2Key": "roms/ps1/ps1-monster-rancher-2-eb8ce4.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Monster%20Rancher%202%20(USA).png",
       "fallbackCoverSeed": "ps1:Monster Rancher 2:eb8ce476f8",
-      "r2Key": "roms/ps1/ps1-monster-rancher-2-eb8ce4.chd",
+      "r2Key": "roms/ps1/ps1-monster-rancher-2-eb8ce4.bin",
       "fingerprint": "03711065a88fc98f"
     },
     {
@@ -4266,7 +5218,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Mortal Kombat (E).zip",
           "sizeBytes": 1704221,
-          "r2Key": "roms/snes/snes-mortal-kombat-200900.zip"
+          "r2Key": "roms/snes/snes-mortal-kombat-200900.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-mortal-kombat-200900.zip",
+            "format": "zip",
+            "totalBytes": 1704221,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mortal-kombat-200900.zip",
+                "sizeBytes": 1704221
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -4277,6 +5243,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mortal%20Kombat%20(USA).png",
       "fallbackCoverSeed": "snes:Mortal Kombat:200900ebe4",
       "r2Key": "roms/snes/snes-mortal-kombat-200900.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-mortal-kombat-200900.zip",
+        "format": "zip",
+        "totalBytes": 1704221,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mortal-kombat-200900.zip",
+            "sizeBytes": 1704221
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "bc2da875b96a9cbe"
     },
     {
@@ -4313,7 +5293,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Mortal Kombat II (U) (V1.1).zip",
           "sizeBytes": 2652185,
-          "r2Key": "roms/snes/snes-mortal-kombat-ii-93e502.zip"
+          "r2Key": "roms/snes/snes-mortal-kombat-ii-93e502.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-mortal-kombat-ii-93e502.zip",
+            "format": "zip",
+            "totalBytes": 2652185,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mortal-kombat-ii-93e502.zip",
+                "sizeBytes": 2652185
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -4324,6 +5318,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Mortal%20Kombat%20II%20(USA).png",
       "fallbackCoverSeed": "snes:Mortal Kombat II:93e502dc5a",
       "r2Key": "roms/snes/snes-mortal-kombat-ii-93e502.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-mortal-kombat-ii-93e502.zip",
+        "format": "zip",
+        "totalBytes": 2652185,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-mortal-kombat-ii-93e502.zip",
+            "sizeBytes": 2652185
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "bbd766dd6d0a9165"
     },
     {
@@ -4360,12 +5368,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Mortal Kombat Trilogy (U) [SLUS-00330].rar",
           "sizeBytes": 320189868,
-          "r2Key": "roms/ps1/ps1-mortal-kombat-trilogy-5506b9.chd"
+          "r2Key": "roms/ps1/ps1-mortal-kombat-trilogy-5506b9.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -4379,7 +5387,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mortal%20Kombat%20Trilogy%20(USA).png",
       "fallbackCoverSeed": "ps1:Mortal Kombat Trilogy:SLUS-00330",
-      "r2Key": "roms/ps1/ps1-mortal-kombat-trilogy-5506b9.chd",
+      "r2Key": "roms/ps1/ps1-mortal-kombat-trilogy-5506b9.bin",
       "fingerprint": "5500b52956a6a24d"
     },
     {
@@ -4416,17 +5424,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Pepsiman (Japan).zip",
           "sizeBytes": 142142836,
-          "r2Key": "roms/ps1/ps1-pepsiman-96ff64.chd"
+          "r2Key": "roms/ps1/ps1-pepsiman-96ff64.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Pepsiman%20(Japan).png",
       "fallbackCoverSeed": "ps1:Pepsiman:96ff64241d",
-      "r2Key": "roms/ps1/ps1-pepsiman-96ff64.chd",
+      "r2Key": "roms/ps1/ps1-pepsiman-96ff64.bin",
       "fingerprint": "7c562a3e73ae9f45"
     },
     {
@@ -4463,7 +5471,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Pokemon (PD).zip",
           "sizeBytes": 855077,
-          "r2Key": "roms/snes/snes-pokemon-27952e.zip"
+          "r2Key": "roms/snes/snes-pokemon-27952e.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-pokemon-27952e.zip",
+            "format": "zip",
+            "totalBytes": 855077,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-pokemon-27952e.zip",
+                "sizeBytes": 855077
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -4474,6 +5496,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Pokemon%20(USA).png",
       "fallbackCoverSeed": "snes:Pokemon:27952e2675",
       "r2Key": "roms/snes/snes-pokemon-27952e.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-pokemon-27952e.zip",
+        "format": "zip",
+        "totalBytes": 855077,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-pokemon-27952e.zip",
+            "sizeBytes": 855077
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "060dc72312e0f7f3"
     },
     {
@@ -4513,7 +5549,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Pokemon - Emerald Version (U).zip",
           "sizeBytes": 13958095,
-          "r2Key": "roms/gba/gba-pokemon-emerald-version-ba7072.zip"
+          "r2Key": "roms/gba/gba-pokemon-emerald-version-ba7072.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-pokemon-emerald-version-ba7072.zip",
+            "format": "zip",
+            "totalBytes": 13958095,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-emerald-version-ba7072.zip",
+                "sizeBytes": 13958095
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -4524,6 +5574,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Emerald%20Version%20(USA%2C%20Europe).png",
       "fallbackCoverSeed": "gba:Pokemon - Emerald Version:ba7072de1e",
       "r2Key": "roms/gba/gba-pokemon-emerald-version-ba7072.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-emerald-version-ba7072.zip",
+        "format": "zip",
+        "totalBytes": 13958095,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-emerald-version-ba7072.zip",
+            "sizeBytes": 13958095
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "24e9c7fa0cce2a6f"
     },
     {
@@ -4562,7 +5626,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Pokemon - Fire Red Version (U) (V1.1).zip",
           "sizeBytes": 5328420,
-          "r2Key": "roms/gba/gba-pokemon-fire-red-version-2d3d52.zip"
+          "r2Key": "roms/gba/gba-pokemon-fire-red-version-2d3d52.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-pokemon-fire-red-version-2d3d52.zip",
+            "format": "zip",
+            "totalBytes": 5328420,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-fire-red-version-2d3d52.zip",
+                "sizeBytes": 5328420
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -4573,6 +5651,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20FireRed%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
       "fallbackCoverSeed": "gba:Pokemon - Fire Red Version:2d3d52b790",
       "r2Key": "roms/gba/gba-pokemon-fire-red-version-2d3d52.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-fire-red-version-2d3d52.zip",
+        "format": "zip",
+        "totalBytes": 5328420,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-fire-red-version-2d3d52.zip",
+            "sizeBytes": 5328420
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "e3630a0ffa05c54c"
     },
     {
@@ -4611,7 +5703,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Pokemon - Leaf Green Version (U) (V1.1).zip",
           "sizeBytes": 5329069,
-          "r2Key": "roms/gba/gba-pokemon-leaf-green-version-709dbc.zip"
+          "r2Key": "roms/gba/gba-pokemon-leaf-green-version-709dbc.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-pokemon-leaf-green-version-709dbc.zip",
+            "format": "zip",
+            "totalBytes": 5329069,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-leaf-green-version-709dbc.zip",
+                "sizeBytes": 5329069
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -4622,6 +5728,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20LeafGreen%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
       "fallbackCoverSeed": "gba:Pokemon - Leaf Green Version:709dbcf368",
       "r2Key": "roms/gba/gba-pokemon-leaf-green-version-709dbc.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-leaf-green-version-709dbc.zip",
+        "format": "zip",
+        "totalBytes": 5329069,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-leaf-green-version-709dbc.zip",
+            "sizeBytes": 5329069
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "3e4fb020c8bb258f"
     },
     {
@@ -4661,7 +5781,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Pokemon - Ruby Version (U) (V1.1).zip",
           "sizeBytes": 4939029,
-          "r2Key": "roms/gba/gba-pokemon-ruby-version-3edaa5.zip"
+          "r2Key": "roms/gba/gba-pokemon-ruby-version-3edaa5.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-pokemon-ruby-version-3edaa5.zip",
+            "format": "zip",
+            "totalBytes": 4939029,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-ruby-version-3edaa5.zip",
+                "sizeBytes": 4939029
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -4672,6 +5806,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
       "fallbackCoverSeed": "gba:Pokemon - Ruby Version:3edaa58df5",
       "r2Key": "roms/gba/gba-pokemon-ruby-version-3edaa5.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-ruby-version-3edaa5.zip",
+        "format": "zip",
+        "totalBytes": 4939029,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-ruby-version-3edaa5.zip",
+            "sizeBytes": 4939029
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "57cf9bc50ac55f9d"
     },
     {
@@ -4711,7 +5859,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Pokemon - Sapphire Version (U) (V1.1).zip",
           "sizeBytes": 5342200,
-          "r2Key": "roms/gba/gba-pokemon-sapphire-version-65b546.zip"
+          "r2Key": "roms/gba/gba-pokemon-sapphire-version-65b546.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-pokemon-sapphire-version-65b546.zip",
+            "format": "zip",
+            "totalBytes": 5342200,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-sapphire-version-65b546.zip",
+                "sizeBytes": 5342200
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -4731,6 +5893,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20-%20Sapphire%20Version%20(USA%2C%20Europe)%20(Rev%201).png",
       "fallbackCoverSeed": "gba:Pokemon - Sapphire Version:65b5464e8e",
       "r2Key": "roms/gba/gba-pokemon-sapphire-version-65b546.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-sapphire-version-65b546.zip",
+        "format": "zip",
+        "totalBytes": 5342200,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-sapphire-version-65b546.zip",
+            "sizeBytes": 5342200
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "5a29a6159b81eddc"
     },
     {
@@ -4769,7 +5945,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2.zip",
           "sizeBytes": 401866,
-          "r2Key": "roms/gba/gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip"
+          "r2Key": "roms/gba/gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
+            "format": "zip",
+            "totalBytes": 401866,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
+                "sizeBytes": 401866
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -4789,6 +5979,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Goomba%20V2.2%20-%20Pokemon%20Black%20-%20Special%20Palace%20Edition%201%20by%20MB%20Hacks%20(Red%20Hack)%20(USA).png",
       "fallbackCoverSeed": "gba:Pokemon Black - Special Palace Edition 1 by MB Hacks (Red Hack) Goomba V2.2:411ea5f061",
       "r2Key": "roms/gba/gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
+        "format": "zip",
+        "totalBytes": 401866,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-black-special-palace-edition-1-by-mb-hacks-red-hack-goomba-v2-2-411ea5.zip",
+            "sizeBytes": 401866
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "2c656c2b6713c387"
     },
     {
@@ -4886,7 +6090,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Pokemon White Version by MB Hacks (Blue Hack)_GoombaV2.2 .zip",
           "sizeBytes": 400446,
-          "r2Key": "roms/gba/gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip"
+          "r2Key": "roms/gba/gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
+            "format": "zip",
+            "totalBytes": 400446,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
+                "sizeBytes": 400446
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -4914,6 +6132,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Goomba%20V2.2%20-%20Pokemon%20White%20Version%20by%20MB%20Hacks%20(Blue%20Hack)%20(USA).png",
       "fallbackCoverSeed": "gba:Pokemon White Version by MB Hacks (Blue Hack) GoombaV2.2:974e8c318f",
       "r2Key": "roms/gba/gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
+        "format": "zip",
+        "totalBytes": 400446,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-pokemon-white-version-by-mb-hacks-blue-hack-goombav2-2-974e8c.zip",
+            "sizeBytes": 400446
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "463438f1e7ca2642"
     },
     {
@@ -5008,7 +6240,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Prince of Persia - The Sands of Time (U) (M3).zip",
           "sizeBytes": 5172201,
-          "r2Key": "roms/gba/gba-prince-of-persia-the-sands-of-time-949a3d.zip"
+          "r2Key": "roms/gba/gba-prince-of-persia-the-sands-of-time-949a3d.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-prince-of-persia-the-sands-of-time-949a3d.zip",
+            "format": "zip",
+            "totalBytes": 5172201,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-prince-of-persia-the-sands-of-time-949a3d.zip",
+                "sizeBytes": 5172201
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -5019,6 +6265,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time%20(USA)%20(En%2CFr%2CEs).png",
       "fallbackCoverSeed": "gba:Prince of Persia - The Sands of Time:949a3dfa81",
       "r2Key": "roms/gba/gba-prince-of-persia-the-sands-of-time-949a3d.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-prince-of-persia-the-sands-of-time-949a3d.zip",
+        "format": "zip",
+        "totalBytes": 5172201,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-prince-of-persia-the-sands-of-time-949a3d.zip",
+            "sizeBytes": 5172201
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "a81ca707bb514e37"
     },
     {
@@ -5055,12 +6315,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Resident_Evil_2(E)(Disc_1)(Leon)[SLES-00972].rar",
           "sizeBytes": 388807337,
-          "r2Key": "roms/ps1/ps1-resident-evil-2-e2a529.chd"
+          "r2Key": "roms/ps1/ps1-resident-evil-2-e2a529.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -5074,7 +6334,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%202%20(Europe)%20(Disc%201).png",
       "fallbackCoverSeed": "ps1:Resident Evil 2:SLES-00972",
-      "r2Key": "roms/ps1/ps1-resident-evil-2-e2a529.chd",
+      "r2Key": "roms/ps1/ps1-resident-evil-2-e2a529.bin",
       "fingerprint": "59f134b75970538e"
     },
     {
@@ -5111,17 +6371,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Resident Evil 3 - Nemesis [U] [SLUS-00923].7z",
           "sizeBytes": 281091660,
-          "r2Key": "roms/ps1/ps1-resident-evil-3-nemesis-e22c26.chd"
+          "r2Key": "roms/ps1/ps1-resident-evil-3-nemesis-e22c26.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-resident-evil-3-nemesis-e22c26.bin",
+            "format": "bin",
+            "totalBytes": 722165136,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-resident-evil-3-nemesis-e22c26.bin",
+                "sizeBytes": 722165136
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:25:51.545Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%203%20-%20Nemesis%20(USA).png",
       "fallbackCoverSeed": "ps1:Resident Evil 3 - Nemesis:SLUS-00923",
-      "r2Key": "roms/ps1/ps1-resident-evil-3-nemesis-e22c26.chd",
+      "r2Key": "roms/ps1/ps1-resident-evil-3-nemesis-e22c26.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-resident-evil-3-nemesis-e22c26.bin",
+        "format": "bin",
+        "totalBytes": 722165136,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-resident-evil-3-nemesis-e22c26.bin",
+            "sizeBytes": 722165136
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:25:51.545Z"
+      },
       "fingerprint": "0352f54ea91cc833"
     },
     {
@@ -5205,17 +6493,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Sim Theme Park (USA).7z",
           "sizeBytes": 268721926,
-          "r2Key": "roms/ps1/ps1-sim-theme-park-8224dc.chd"
+          "r2Key": "roms/ps1/ps1-sim-theme-park-8224dc.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Sim%20Theme%20Park%20(USA).png",
       "fallbackCoverSeed": "ps1:Sim Theme Park:8224dc8eb3",
-      "r2Key": "roms/ps1/ps1-sim-theme-park-8224dc.chd",
+      "r2Key": "roms/ps1/ps1-sim-theme-park-8224dc.bin",
       "fingerprint": "d10525a58cd2531b"
     },
     {
@@ -5252,17 +6540,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/SimCity 2000 (USA).7z",
           "sizeBytes": 34102019,
-          "r2Key": "roms/ps1/ps1-simcity-2000-1866a9.chd"
+          "r2Key": "roms/ps1/ps1-simcity-2000-1866a9.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-simcity-2000-1866a9.bin",
+            "format": "bin",
+            "totalBytes": 100246944,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-simcity-2000-1866a9.bin",
+                "sizeBytes": 100246944
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:19:53.765Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/SimCity%202000%20(USA).png",
       "fallbackCoverSeed": "ps1:SimCity 2000:1866a99d59",
-      "r2Key": "roms/ps1/ps1-simcity-2000-1866a9.chd",
+      "r2Key": "roms/ps1/ps1-simcity-2000-1866a9.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-simcity-2000-1866a9.bin",
+        "format": "bin",
+        "totalBytes": 100246944,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-simcity-2000-1866a9.bin",
+            "sizeBytes": 100246944
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      },
       "fingerprint": "72620b52ef95149b"
     },
     {
@@ -5346,7 +6662,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Street Fighter 3.zip",
           "sizeBytes": 307568,
-          "r2Key": "roms/nes/nes-street-fighter-3-79a1cb.zip"
+          "r2Key": "roms/nes/nes-street-fighter-3-79a1cb.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-street-fighter-3-79a1cb.zip",
+            "format": "zip",
+            "totalBytes": 307568,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-street-fighter-3-79a1cb.zip",
+                "sizeBytes": 307568
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -5357,6 +6687,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Street%20Fighter%203%20(USA).png",
       "fallbackCoverSeed": "nes:Street Fighter 3:79a1cbb897",
       "r2Key": "roms/nes/nes-street-fighter-3-79a1cb.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-street-fighter-3-79a1cb.zip",
+        "format": "zip",
+        "totalBytes": 307568,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-street-fighter-3-79a1cb.zip",
+            "sizeBytes": 307568
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "4a5062854f41be9f"
     },
     {
@@ -5393,7 +6737,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Street Fighter II - The World Warrior (U) [!].zip",
           "sizeBytes": 1328449,
-          "r2Key": "roms/snes/snes-street-fighter-ii-the-world-warrior-571c88.zip"
+          "r2Key": "roms/snes/snes-street-fighter-ii-the-world-warrior-571c88.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-street-fighter-ii-the-world-warrior-571c88.zip",
+            "format": "zip",
+            "totalBytes": 1328449,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-street-fighter-ii-the-world-warrior-571c88.zip",
+                "sizeBytes": 1328449
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -5404,6 +6762,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Street%20Fighter%20II%20(USA).png",
       "fallbackCoverSeed": "snes:Street Fighter II - The World Warrior:571c882d73",
       "r2Key": "roms/snes/snes-street-fighter-ii-the-world-warrior-571c88.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-street-fighter-ii-the-world-warrior-571c88.zip",
+        "format": "zip",
+        "totalBytes": 1328449,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-street-fighter-ii-the-world-warrior-571c88.zip",
+            "sizeBytes": 1328449
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "9f2a7db0fb6c41f0"
     },
     {
@@ -5440,7 +6812,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Street Fighter II Turbo U.zip",
           "sizeBytes": 1673433,
-          "r2Key": "roms/snes/snes-street-fighter-ii-turbo-681db3.zip"
+          "r2Key": "roms/snes/snes-street-fighter-ii-turbo-681db3.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-street-fighter-ii-turbo-681db3.zip",
+            "format": "zip",
+            "totalBytes": 1673433,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-street-fighter-ii-turbo-681db3.zip",
+                "sizeBytes": 1673433
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -5451,6 +6837,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Street%20Fighter%20II%20Turbo%20(USA).png",
       "fallbackCoverSeed": "snes:Street Fighter II Turbo:681db3b8ca",
       "r2Key": "roms/snes/snes-street-fighter-ii-turbo-681db3.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-street-fighter-ii-turbo-681db3.zip",
+        "format": "zip",
+        "totalBytes": 1673433,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-street-fighter-ii-turbo-681db3.zip",
+            "sizeBytes": 1673433
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "481825132755d5fe"
     },
     {
@@ -5487,7 +6887,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Sunset Riders (U).zip",
           "sizeBytes": 772151,
-          "r2Key": "roms/snes/snes-sunset-riders-123e5e.zip"
+          "r2Key": "roms/snes/snes-sunset-riders-123e5e.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-sunset-riders-123e5e.zip",
+            "format": "zip",
+            "totalBytes": 772151,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-sunset-riders-123e5e.zip",
+                "sizeBytes": 772151
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -5498,6 +6912,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Sunset%20Riders%20(USA).png",
       "fallbackCoverSeed": "snes:Sunset Riders:123e5e98cf",
       "r2Key": "roms/snes/snes-sunset-riders-123e5e.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-sunset-riders-123e5e.zip",
+        "format": "zip",
+        "totalBytes": 772151,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-sunset-riders-123e5e.zip",
+            "sizeBytes": 772151
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "937137d480d880c0"
     },
     {
@@ -5534,7 +6962,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Super Bomberman 3 (E).zip",
           "sizeBytes": 845878,
-          "r2Key": "roms/snes/snes-super-bomberman-3-8b7ea5.zip"
+          "r2Key": "roms/snes/snes-super-bomberman-3-8b7ea5.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-super-bomberman-3-8b7ea5.zip",
+            "format": "zip",
+            "totalBytes": 845878,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-3-8b7ea5.zip",
+                "sizeBytes": 845878
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -5545,6 +6987,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Bomberman%203%20(Europe).png",
       "fallbackCoverSeed": "snes:Super Bomberman 3:8b7ea5db9c",
       "r2Key": "roms/snes/snes-super-bomberman-3-8b7ea5.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-bomberman-3-8b7ea5.zip",
+        "format": "zip",
+        "totalBytes": 845878,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-3-8b7ea5.zip",
+            "sizeBytes": 845878
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "f706f606f6a0bd89"
     },
     {
@@ -5581,7 +7037,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Super Bomberman 4 (Japan).zip",
           "sizeBytes": 912498,
-          "r2Key": "roms/snes/snes-super-bomberman-4-8d4527.zip"
+          "r2Key": "roms/snes/snes-super-bomberman-4-8d4527.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-super-bomberman-4-8d4527.zip",
+            "format": "zip",
+            "totalBytes": 912498,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-4-8d4527.zip",
+                "sizeBytes": 912498
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -5592,6 +7062,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Bomberman%204%20(Japan).png",
       "fallbackCoverSeed": "snes:Super Bomberman 4:8d4527b540",
       "r2Key": "roms/snes/snes-super-bomberman-4-8d4527.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-bomberman-4-8d4527.zip",
+        "format": "zip",
+        "totalBytes": 912498,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-4-8d4527.zip",
+            "sizeBytes": 912498
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "dd594a52fb1da54f"
     },
     {
@@ -5628,7 +7112,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Super Bomberman 5 (Japan).zip",
           "sizeBytes": 1181712,
-          "r2Key": "roms/snes/snes-super-bomberman-5-988880.zip"
+          "r2Key": "roms/snes/snes-super-bomberman-5-988880.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-super-bomberman-5-988880.zip",
+            "format": "zip",
+            "totalBytes": 1181712,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-5-988880.zip",
+                "sizeBytes": 1181712
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:54.823Z"
+          }
         }
       ],
       "playable": true,
@@ -5639,6 +7137,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Bomberman%205%20(Japan).png",
       "fallbackCoverSeed": "snes:Super Bomberman 5:988880c02c",
       "r2Key": "roms/snes/snes-super-bomberman-5-988880.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-bomberman-5-988880.zip",
+        "format": "zip",
+        "totalBytes": 1181712,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-bomberman-5-988880.zip",
+            "sizeBytes": 1181712
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:54.823Z"
+      },
       "fingerprint": "6e67712504cbf5e1"
     },
     {
@@ -5675,7 +7187,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Super Mario Advance 2 - Super Mario World (U) [!].zip",
           "sizeBytes": 1568207,
-          "r2Key": "roms/gba/gba-super-mario-advance-2-super-mario-world-d0bb55.zip"
+          "r2Key": "roms/gba/gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
+            "format": "zip",
+            "totalBytes": 1568207,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
+                "sizeBytes": 1568207
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -5686,6 +7212,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA%2C%20Australia).png",
       "fallbackCoverSeed": "gba:Super Mario Advance 2 - Super Mario World:d0bb55f5cb",
       "r2Key": "roms/gba/gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
+        "format": "zip",
+        "totalBytes": 1568207,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-2-super-mario-world-d0bb55.zip",
+            "sizeBytes": 1568207
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "fc65e52a478548d9"
     },
     {
@@ -5722,7 +7262,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Super Mario Advance 3 - Yoshi's Island (U) [!].zip",
           "sizeBytes": 2601131,
-          "r2Key": "roms/gba/gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip"
+          "r2Key": "roms/gba/gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
+            "format": "zip",
+            "totalBytes": 2601131,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
+                "sizeBytes": 2601131
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -5733,6 +7287,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Mario%20Advance%203%20-%20Yoshi's%20Island%20(USA).png",
       "fallbackCoverSeed": "gba:Super Mario Advance 3 - Yoshi's Island:11d6c26847",
       "r2Key": "roms/gba/gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
+        "format": "zip",
+        "totalBytes": 2601131,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-3-yoshi-s-island-11d6c2.zip",
+            "sizeBytes": 2601131
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "a6a8c83f9157fbdb"
     },
     {
@@ -5771,7 +7339,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Super Mario Advance 4 - Super Mario Bros. 3 (U) (V1.1).zip",
           "sizeBytes": 2435218,
-          "r2Key": "roms/gba/gba-super-mario-advance-4-super-mario-bros-3-377456.zip"
+          "r2Key": "roms/gba/gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
+            "format": "zip",
+            "totalBytes": 2435218,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
+                "sizeBytes": 2435218
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -5782,6 +7364,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Super%20Mario%20Advance%204%20-%20Super%20Mario%20Bros.%203%20(USA).png",
       "fallbackCoverSeed": "gba:Super Mario Advance 4 - Super Mario Bros. 3:37745650ad",
       "r2Key": "roms/gba/gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
+        "format": "zip",
+        "totalBytes": 2435218,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-super-mario-advance-4-super-mario-bros-3-377456.zip",
+            "sizeBytes": 2435218
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "5c764c16d496205a"
     },
     {
@@ -5818,7 +7414,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Super Mario All-Stars (U) [!].zip",
           "sizeBytes": 976385,
-          "r2Key": "roms/snes/snes-super-mario-all-stars-80ef35.zip"
+          "r2Key": "roms/snes/snes-super-mario-all-stars-80ef35.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-super-mario-all-stars-80ef35.zip",
+            "format": "zip",
+            "totalBytes": 976385,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-all-stars-80ef35.zip",
+                "sizeBytes": 976385
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -5829,6 +7439,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20All-Stars%20(USA).png",
       "fallbackCoverSeed": "snes:Super Mario All-Stars:80ef354d59",
       "r2Key": "roms/snes/snes-super-mario-all-stars-80ef35.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-mario-all-stars-80ef35.zip",
+        "format": "zip",
+        "totalBytes": 976385,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-all-stars-80ef35.zip",
+            "sizeBytes": 976385
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "4e3a8b51514df6ee"
     },
     {
@@ -5865,7 +7489,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Super Mario Bros (E).zip",
           "sizeBytes": 31529,
-          "r2Key": "roms/nes/nes-super-mario-bros-607d9d.zip"
+          "r2Key": "roms/nes/nes-super-mario-bros-607d9d.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-super-mario-bros-607d9d.zip",
+            "format": "zip",
+            "totalBytes": 31529,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-607d9d.zip",
+                "sizeBytes": 31529
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -5876,6 +7514,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%20(World).png",
       "fallbackCoverSeed": "nes:Super Mario Bros:607d9dc4d0",
       "r2Key": "roms/nes/nes-super-mario-bros-607d9d.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-super-mario-bros-607d9d.zip",
+        "format": "zip",
+        "totalBytes": 31529,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-607d9d.zip",
+            "sizeBytes": 31529
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "fa39a950cb865509"
     },
     {
@@ -5912,7 +7564,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Super Mario Bros 2 (E) [!].zip",
           "sizeBytes": 78092,
-          "r2Key": "roms/nes/nes-super-mario-bros-2-4a7f94.zip"
+          "r2Key": "roms/nes/nes-super-mario-bros-2-4a7f94.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-super-mario-bros-2-4a7f94.zip",
+            "format": "zip",
+            "totalBytes": 78092,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-2-4a7f94.zip",
+                "sizeBytes": 78092
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -5923,6 +7589,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%202%20(USA).png",
       "fallbackCoverSeed": "nes:Super Mario Bros 2:4a7f94261f",
       "r2Key": "roms/nes/nes-super-mario-bros-2-4a7f94.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-super-mario-bros-2-4a7f94.zip",
+        "format": "zip",
+        "totalBytes": 78092,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-2-4a7f94.zip",
+            "sizeBytes": 78092
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "0ce339a090b7ff92"
     },
     {
@@ -5959,7 +7639,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Super Mario Bros 3 (PC10).zip",
           "sizeBytes": 231781,
-          "r2Key": "roms/nes/nes-super-mario-bros-3-024dd4.zip"
+          "r2Key": "roms/nes/nes-super-mario-bros-3-024dd4.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-super-mario-bros-3-024dd4.zip",
+            "format": "zip",
+            "totalBytes": 231781,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-3-024dd4.zip",
+                "sizeBytes": 231781
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -5970,6 +7664,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%203%20(USA).png",
       "fallbackCoverSeed": "nes:Super Mario Bros 3:024dd4bb9e",
       "r2Key": "roms/nes/nes-super-mario-bros-3-024dd4.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-super-mario-bros-3-024dd4.zip",
+        "format": "zip",
+        "totalBytes": 231781,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-bros-3-024dd4.zip",
+            "sizeBytes": 231781
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "d66497f6285c13f8"
     },
     {
@@ -6008,7 +7716,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Super Mario Kart (U) [!].zip",
           "sizeBytes": 355387,
-          "r2Key": "roms/snes/snes-super-mario-kart-406855.zip"
+          "r2Key": "roms/snes/snes-super-mario-kart-406855.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-super-mario-kart-406855.zip",
+            "format": "zip",
+            "totalBytes": 355387,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-kart-406855.zip",
+                "sizeBytes": 355387
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6019,6 +7741,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Kart%20(USA).png",
       "fallbackCoverSeed": "snes:Super Mario Kart:406855be81",
       "r2Key": "roms/snes/snes-super-mario-kart-406855.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-mario-kart-406855.zip",
+        "format": "zip",
+        "totalBytes": 355387,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-kart-406855.zip",
+            "sizeBytes": 355387
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "8fbb86effa876a57"
     },
     {
@@ -6055,7 +7791,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Super Mario World.zip",
           "sizeBytes": 463412,
-          "r2Key": "roms/nes/nes-super-mario-world-9a7293.zip"
+          "r2Key": "roms/nes/nes-super-mario-world-9a7293.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-super-mario-world-9a7293.zip",
+            "format": "zip",
+            "totalBytes": 463412,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-world-9a7293.zip",
+                "sizeBytes": 463412
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -6075,6 +7825,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%20(World).png",
       "fallbackCoverSeed": "nes:Super Mario World:9a72931beb",
       "r2Key": "roms/nes/nes-super-mario-world-9a7293.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-super-mario-world-9a7293.zip",
+        "format": "zip",
+        "totalBytes": 463412,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-super-mario-world-9a7293.zip",
+            "sizeBytes": 463412
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "7b1bf4e3da2647c2"
     },
     {
@@ -6111,7 +7875,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Super Mario World (U) [!].zip",
           "sizeBytes": 347370,
-          "r2Key": "roms/snes/snes-super-mario-world-510094.zip"
+          "r2Key": "roms/snes/snes-super-mario-world-510094.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-super-mario-world-510094.zip",
+            "format": "zip",
+            "totalBytes": 347370,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-world-510094.zip",
+                "sizeBytes": 347370
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6122,6 +7900,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20World%20(USA).png",
       "fallbackCoverSeed": "snes:Super Mario World:510094cc81",
       "r2Key": "roms/snes/snes-super-mario-world-510094.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-mario-world-510094.zip",
+        "format": "zip",
+        "totalBytes": 347370,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-world-510094.zip",
+            "sizeBytes": 347370
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "d0ee41b08681b108"
     },
     {
@@ -6160,7 +7952,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Super Mario World 2 - Yoshi's Island (U) (M3) (V1.1).smc",
           "sizeBytes": 2097152,
-          "r2Key": "roms/snes/snes-super-mario-world-2-yoshi-s-island-4bbb40.smc"
+          "r2Key": "roms/snes/snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
+            "format": "direct",
+            "totalBytes": 2097152,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
+                "sizeBytes": 2097152
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6171,6 +7977,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20World%202%20-%20Yoshi's%20Island%20(USA).png",
       "fallbackCoverSeed": "snes:Super Mario World 2 - Yoshi's Island:4bbb40f8ac",
       "r2Key": "roms/snes/snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
+        "format": "direct",
+        "totalBytes": 2097152,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-mario-world-2-yoshi-s-island-4bbb40.smc",
+            "sizeBytes": 2097152
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "6c82ccdf96557001"
     },
     {
@@ -6207,7 +8027,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Super Metroid (E) [!].zip",
           "sizeBytes": 1572924,
-          "r2Key": "roms/snes/snes-super-metroid-e78e93.zip"
+          "r2Key": "roms/snes/snes-super-metroid-e78e93.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-super-metroid-e78e93.zip",
+            "format": "zip",
+            "totalBytes": 1572924,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-metroid-e78e93.zip",
+                "sizeBytes": 1572924
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6218,6 +8052,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Metroid%20(Japan%2C%20USA)%20(En%2CJa).png",
       "fallbackCoverSeed": "snes:Super Metroid:e78e9388d9",
       "r2Key": "roms/snes/snes-super-metroid-e78e93.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-super-metroid-e78e93.zip",
+        "format": "zip",
+        "totalBytes": 1572924,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-super-metroid-e78e93.zip",
+            "sizeBytes": 1572924
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "dda1a47c8cd6aee1"
     },
     {
@@ -6254,17 +8102,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Syphon Filter (USA) (v1.1).7z",
           "sizeBytes": 373979368,
-          "r2Key": "roms/ps1/ps1-syphon-filter-ead690.chd"
+          "r2Key": "roms/ps1/ps1-syphon-filter-ead690.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Syphon%20Filter%20(USA).png",
       "fallbackCoverSeed": "ps1:Syphon Filter:ead690f1bd",
-      "r2Key": "roms/ps1/ps1-syphon-filter-ead690.chd",
+      "r2Key": "roms/ps1/ps1-syphon-filter-ead690.bin",
       "fingerprint": "9bd900f0491b6b2b"
     },
     {
@@ -6301,7 +8149,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Teenage Mutant Ninja Turtles Double Pack (U) (M5).zip",
           "sizeBytes": 7958370,
-          "r2Key": "roms/gba/gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip"
+          "r2Key": "roms/gba/gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
+            "format": "zip",
+            "totalBytes": 7958370,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
+                "sizeBytes": 7958370
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -6312,6 +8174,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20Double%20Pack%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
       "fallbackCoverSeed": "gba:Teenage Mutant Ninja Turtles Double Pack:8c85729a51",
       "r2Key": "roms/gba/gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
+        "format": "zip",
+        "totalBytes": 7958370,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-teenage-mutant-ninja-turtles-double-pack-8c8572.zip",
+            "sizeBytes": 7958370
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "a1d3769e8f788876"
     },
     {
@@ -6348,7 +8224,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Teenage Mutant Ninja Turtles IV - Turtles in Time (U) [!].zip",
           "sizeBytes": 810103,
-          "r2Key": "roms/snes/snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip"
+          "r2Key": "roms/snes/snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
+            "format": "zip",
+            "totalBytes": 810103,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
+                "sizeBytes": 810103
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6359,6 +8249,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20IV%20-%20Turtles%20in%20Time%20(USA).png",
       "fallbackCoverSeed": "snes:Teenage Mutant Ninja Turtles IV - Turtles in Time:adf8227ec8",
       "r2Key": "roms/snes/snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
+        "format": "zip",
+        "totalBytes": 810103,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-teenage-mutant-ninja-turtles-iv-turtles-in-time-adf822.zip",
+            "sizeBytes": 810103
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "fe6791bf71daeffc"
     },
     {
@@ -6395,12 +8299,12 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Tekken 3 (E) [SCES-01237].rar",
           "sizeBytes": 420634508,
-          "r2Key": "roms/ps1/ps1-tekken-3-b8a4ff.chd"
+          "r2Key": "roms/ps1/ps1-tekken-3-b8a4ff.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -6414,7 +8318,7 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tekken%203%20(USA).png",
       "fallbackCoverSeed": "ps1:Tekken 3:SCES-01237",
-      "r2Key": "roms/ps1/ps1-tekken-3-b8a4ff.chd",
+      "r2Key": "roms/ps1/ps1-tekken-3-b8a4ff.bin",
       "fingerprint": "16666a7e66a0d6ad"
     },
     {
@@ -6451,7 +8355,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Tetris (U) [!].zip",
           "sizeBytes": 25361,
-          "r2Key": "roms/nes/nes-tetris-571eb5.zip"
+          "r2Key": "roms/nes/nes-tetris-571eb5.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-tetris-571eb5.zip",
+            "format": "zip",
+            "totalBytes": 25361,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-tetris-571eb5.zip",
+                "sizeBytes": 25361
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -6462,6 +8380,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Tetris%20(USA).png",
       "fallbackCoverSeed": "nes:Tetris:571eb5c6a8",
       "r2Key": "roms/nes/nes-tetris-571eb5.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-tetris-571eb5.zip",
+        "format": "zip",
+        "totalBytes": 25361,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-tetris-571eb5.zip",
+            "sizeBytes": 25361
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "dc67329a85f4cdac"
     },
     {
@@ -6498,7 +8430,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Legend of Zelda, The - A Link to the Past (U) [!].zip",
           "sizeBytes": 706300,
-          "r2Key": "roms/snes/snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip"
+          "r2Key": "roms/snes/snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
+            "format": "zip",
+            "totalBytes": 706300,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
+                "sizeBytes": 706300
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6509,6 +8455,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20(USA).png",
       "fallbackCoverSeed": "snes:The Legend of Zelda - A Link to the Past:65f47d536a",
       "r2Key": "roms/snes/snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
+        "format": "zip",
+        "totalBytes": 706300,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-the-legend-of-zelda-a-link-to-the-past-65f47d.zip",
+            "sizeBytes": 706300
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "c272f1f09f56fe9b"
     },
     {
@@ -6545,7 +8505,21 @@
           "label": "Disco 1",
           "relativePath": "Game Boy Advance/Legend of Zelda, The - The Minish Cap (U).zip",
           "sizeBytes": 7586161,
-          "r2Key": "roms/gba/gba-the-legend-of-zelda-the-minish-cap-a819b3.zip"
+          "r2Key": "roms/gba/gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-gba-v1",
+            "fileName": "gba-gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
+            "format": "zip",
+            "totalBytes": 7586161,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
+                "sizeBytes": 7586161
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:16:07.078Z"
+          }
         }
       ],
       "playable": true,
@@ -6556,6 +8530,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20(USA).png",
       "fallbackCoverSeed": "gba:The Legend of Zelda - The Minish Cap:a819b38672",
       "r2Key": "roms/gba/gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-gba-v1",
+        "fileName": "gba-gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
+        "format": "zip",
+        "totalBytes": 7586161,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-gba-v1/gba-gba-the-legend-of-zelda-the-minish-cap-a819b3.zip",
+            "sizeBytes": 7586161
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:16:07.078Z"
+      },
       "fingerprint": "d9301b3d4784b7bb"
     },
     {
@@ -6592,7 +8580,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Lion King, The (U).zip",
           "sizeBytes": 2157977,
-          "r2Key": "roms/snes/snes-the-lion-king-e16dfa.zip"
+          "r2Key": "roms/snes/snes-the-lion-king-e16dfa.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-the-lion-king-e16dfa.zip",
+            "format": "zip",
+            "totalBytes": 2157977,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-the-lion-king-e16dfa.zip",
+                "sizeBytes": 2157977
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6603,6 +8605,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Lion%20King%2C%20The%20(USA).png",
       "fallbackCoverSeed": "snes:The Lion King:e16dfa0450",
       "r2Key": "roms/snes/snes-the-lion-king-e16dfa.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-the-lion-king-e16dfa.zip",
+        "format": "zip",
+        "totalBytes": 2157977,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-the-lion-king-e16dfa.zip",
+            "sizeBytes": 2157977
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "205b7de6bc2ca2f5"
     },
     {
@@ -6639,17 +8655,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Tony Hawk's Pro Skater 2 (USA).7z",
           "sizeBytes": 481700533,
-          "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-2-437123.chd"
+          "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-2-437123.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%202%20(USA).png",
       "fallbackCoverSeed": "ps1:Tony Hawk's Pro Skater 2:43712315b8",
-      "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-2-437123.chd",
+      "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-2-437123.bin",
       "fingerprint": "c264b70b75b7ad2b"
     },
     {
@@ -6733,17 +8749,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Tony Hawk's Pro Skater 4 (USA).7z",
           "sizeBytes": 496955133,
-          "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-4-e4980c.chd"
+          "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-4-e4980c.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%204%20(USA).png",
       "fallbackCoverSeed": "ps1:Tony Hawk's Pro Skater 4:e4980c0f35",
-      "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-4-e4980c.chd",
+      "r2Key": "roms/ps1/ps1-tony-hawk-s-pro-skater-4-e4980c.bin",
       "fingerprint": "7b0f2ae3bac807bb"
     },
     {
@@ -6921,7 +8937,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Top Gear (USA).zip",
           "sizeBytes": 312376,
-          "r2Key": "roms/snes/snes-top-gear-3b0456.zip"
+          "r2Key": "roms/snes/snes-top-gear-3b0456.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-top-gear-3b0456.zip",
+            "format": "zip",
+            "totalBytes": 312376,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-top-gear-3b0456.zip",
+                "sizeBytes": 312376
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6932,6 +8962,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Top%20Gear%20(USA).png",
       "fallbackCoverSeed": "snes:Top Gear:3b045666cb",
       "r2Key": "roms/snes/snes-top-gear-3b0456.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-top-gear-3b0456.zip",
+        "format": "zip",
+        "totalBytes": 312376,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-top-gear-3b0456.zip",
+            "sizeBytes": 312376
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "89a706ab06e69d98"
     },
     {
@@ -6968,7 +9012,21 @@
           "label": "Disco 1",
           "relativePath": "Super Nintendo/Ultimate Mortal Kombat 3 (U).zip",
           "sizeBytes": 3451827,
-          "r2Key": "roms/snes/snes-ultimate-mortal-kombat-3-2c479f.zip"
+          "r2Key": "roms/snes/snes-ultimate-mortal-kombat-3-2c479f.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-snes-v1",
+            "fileName": "snes-snes-ultimate-mortal-kombat-3-2c479f.zip",
+            "format": "zip",
+            "totalBytes": 3451827,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-ultimate-mortal-kombat-3-2c479f.zip",
+                "sizeBytes": 3451827
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:57.623Z"
+          }
         }
       ],
       "playable": true,
@@ -6979,6 +9037,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Ultimate%20Mortal%20Kombat%203%20(USA).png",
       "fallbackCoverSeed": "snes:Ultimate Mortal Kombat 3:2c479f5b82",
       "r2Key": "roms/snes/snes-ultimate-mortal-kombat-3-2c479f.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-snes-v1",
+        "fileName": "snes-snes-ultimate-mortal-kombat-3-2c479f.zip",
+        "format": "zip",
+        "totalBytes": 3451827,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-snes-v1/snes-snes-ultimate-mortal-kombat-3-2c479f.zip",
+            "sizeBytes": 3451827
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:57.623Z"
+      },
       "fingerprint": "3b2ab40d335aa607"
     },
     {
@@ -7015,17 +9087,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Vigilante 8 - 2nd Offense (USA).7z",
           "sizeBytes": 598945446,
-          "r2Key": "roms/ps1/ps1-vigilante-8-2nd-offense-a15ccd.chd"
+          "r2Key": "roms/ps1/ps1-vigilante-8-2nd-offense-a15ccd.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Vigilante%208%20-%202nd%20Offense%20(USA).png",
       "fallbackCoverSeed": "ps1:Vigilante 8 - 2nd Offense:a15ccd0cbd",
-      "r2Key": "roms/ps1/ps1-vigilante-8-2nd-offense-a15ccd.chd",
+      "r2Key": "roms/ps1/ps1-vigilante-8-2nd-offense-a15ccd.bin",
       "fingerprint": "e4c48098268a3fb5"
     },
     {
@@ -7064,7 +9136,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/VS Super Mario Bros (VS).zip",
           "sizeBytes": 36606,
-          "r2Key": "roms/nes/nes-vs-super-mario-bros-ff349d.zip"
+          "r2Key": "roms/nes/nes-vs-super-mario-bros-ff349d.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-vs-super-mario-bros-ff349d.zip",
+            "format": "zip",
+            "totalBytes": 36606,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-vs-super-mario-bros-ff349d.zip",
+                "sizeBytes": 36606
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -7075,6 +9161,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Vs.%20Super%20Mario%20Bros.%20(1986)(Nintendo)(VS%20UniSystem).png",
       "fallbackCoverSeed": "nes:VS Super Mario Bros:ff349dfb69",
       "r2Key": "roms/nes/nes-vs-super-mario-bros-ff349d.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-vs-super-mario-bros-ff349d.zip",
+        "format": "zip",
+        "totalBytes": 36606,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-vs-super-mario-bros-ff349d.zip",
+            "sizeBytes": 36606
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "6251a06800398a45"
     },
     {
@@ -7111,17 +9211,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/WipEout 3 (USA).7z",
           "sizeBytes": 536472385,
-          "r2Key": "roms/ps1/ps1-wipeout-3-60eb84.chd"
+          "r2Key": "roms/ps1/ps1-wipeout-3-60eb84.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Wipeout%203%20(USA).png",
       "fallbackCoverSeed": "ps1:WipEout 3:60eb84d393",
-      "r2Key": "roms/ps1/ps1-wipeout-3-60eb84.chd",
+      "r2Key": "roms/ps1/ps1-wipeout-3-60eb84.bin",
       "fingerprint": "cb72b3736bca4cef"
     },
     {
@@ -7158,17 +9258,17 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/World Soccer Winning Eleven 2002 (Japan).zip",
           "sizeBytes": 210197663,
-          "r2Key": "roms/ps1/ps1-world-soccer-winning-eleven-2002-826f3c.chd"
+          "r2Key": "roms/ps1/ps1-world-soccer-winning-eleven-2002-826f3c.bin"
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/World%20Soccer%20Winning%20Eleven%202002%20(Japan).png",
       "fallbackCoverSeed": "ps1:World Soccer Winning Eleven 2002:826f3c4bd8",
-      "r2Key": "roms/ps1/ps1-world-soccer-winning-eleven-2002-826f3c.chd",
+      "r2Key": "roms/ps1/ps1-world-soccer-winning-eleven-2002-826f3c.bin",
       "fingerprint": "964faaa172684db4"
     },
     {
@@ -7348,12 +9448,26 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Yu-Gi-Oh! Forbidden Memories - 2024-10-20T095606.483.zip.7z",
           "sizeBytes": 96798065,
-          "r2Key": "roms/ps1/ps1-yu-gi-oh-forbidden-memories-6273f3.chd"
+          "r2Key": "roms/ps1/ps1-yu-gi-oh-forbidden-memories-6273f3.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-yu-gi-oh-forbidden-memories-6273f3.bin",
+            "format": "bin",
+            "totalBytes": 517872768,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-yu-gi-oh-forbidden-memories-6273f3.bin",
+                "sizeBytes": 517872768
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:19:53.765Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [
         {
@@ -7367,7 +9481,21 @@
       ],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(USA).png",
       "fallbackCoverSeed": "ps1:Yu-Gi-Oh! Forbidden Memories:6273f337b6",
-      "r2Key": "roms/ps1/ps1-yu-gi-oh-forbidden-memories-6273f3.chd",
+      "r2Key": "roms/ps1/ps1-yu-gi-oh-forbidden-memories-6273f3.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-yu-gi-oh-forbidden-memories-6273f3.bin",
+        "format": "bin",
+        "totalBytes": 517872768,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-yu-gi-oh-forbidden-memories-6273f3.bin",
+            "sizeBytes": 517872768
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      },
       "fingerprint": "fc70f4344dd30f0f"
     },
     {
@@ -7404,17 +9532,45 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 1/Yu-Gi-Oh! Monster Capsule Breed & Battle (Japan).7z",
           "sizeBytes": 30969310,
-          "r2Key": "roms/ps1/ps1-yu-gi-oh-monster-capsule-breed-battle-264810.chd"
+          "r2Key": "roms/ps1/ps1-yu-gi-oh-monster-capsule-breed-battle-264810.bin",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps1-v1",
+            "fileName": "ps1-ps1-yu-gi-oh-monster-capsule-breed-battle-264810.bin",
+            "format": "bin",
+            "totalBytes": 171500784,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-yu-gi-oh-monster-capsule-breed-battle-264810.bin",
+                "sizeBytes": 171500784
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:19:53.765Z"
+          }
         }
       ],
       "playable": true,
       "needsNormalization": true,
-      "normalizationFormat": "chd",
+      "normalizationFormat": "bin",
       "quarantineReason": null,
       "anomalies": [],
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Yu-Gi-Oh!%20Monster%20Capsule%20Breed%20_%20Battle%20(Japan).png",
       "fallbackCoverSeed": "ps1:Yu-Gi-Oh! Monster Capsule Breed & Battle:26481050cd",
-      "r2Key": "roms/ps1/ps1-yu-gi-oh-monster-capsule-breed-battle-264810.chd",
+      "r2Key": "roms/ps1/ps1-yu-gi-oh-monster-capsule-breed-battle-264810.bin",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps1-v1",
+        "fileName": "ps1-ps1-yu-gi-oh-monster-capsule-breed-battle-264810.bin",
+        "format": "bin",
+        "totalBytes": 171500784,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps1-v1/ps1-ps1-yu-gi-oh-monster-capsule-breed-battle-264810.bin",
+            "sizeBytes": 171500784
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:19:53.765Z"
+      },
       "fingerprint": "4883538dc70965e9"
     },
     {
@@ -7451,7 +9607,21 @@
           "label": "Disco 1",
           "relativePath": "Nintendo/Zelda - The Legend of Zelda.zip",
           "sizeBytes": 65862,
-          "r2Key": "roms/nes/nes-zelda-the-legend-of-zelda-3a3fdd.zip"
+          "r2Key": "roms/nes/nes-zelda-the-legend-of-zelda-3a3fdd.zip",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-nes-v1",
+            "fileName": "nes-nes-zelda-the-legend-of-zelda-3a3fdd.zip",
+            "format": "zip",
+            "totalBytes": 65862,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-zelda-the-legend-of-zelda-3a3fdd.zip",
+                "sizeBytes": 65862
+              }
+            ],
+            "uploadedAt": "2026-12-05T00:15:47.574Z"
+          }
         }
       ],
       "playable": true,
@@ -7462,6 +9632,20 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20(USA).png",
       "fallbackCoverSeed": "nes:Zelda - The Legend of Zelda:3a3fddee2f",
       "r2Key": "roms/nes/nes-zelda-the-legend-of-zelda-3a3fdd.zip",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-nes-v1",
+        "fileName": "nes-nes-zelda-the-legend-of-zelda-3a3fdd.zip",
+        "format": "zip",
+        "totalBytes": 65862,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-nes-v1/nes-nes-zelda-the-legend-of-zelda-3a3fdd.zip",
+            "sizeBytes": 65862
+          }
+        ],
+        "uploadedAt": "2026-12-05T00:15:47.574Z"
+      },
       "fingerprint": "7a4b737841e02f2e"
     }
   ]

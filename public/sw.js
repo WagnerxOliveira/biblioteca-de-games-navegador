@@ -1,5 +1,5 @@
-const CACHE_NAME = "bgn-app-shell-v1";
-const PRECACHE_URLS = ["/", "/manifest.webmanifest", "/icons/icon.svg"];
+const CACHE_NAME = "bgn-app-shell-v2";
+const PRECACHE_URLS = ["/manifest.webmanifest", "/icons/icon.svg"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -27,11 +27,14 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   const url = new URL(req.url);
 
-  // CRITICAL: Never intercept HTTP 206 Range streams, API routes, or external CDNs
+  // Never intercept HTTP 206 Range streams, API routes, WASM pthread workers (/cores/),
+  // document navigations (so COOP/COEP headers always come fresh from server), or external CDNs
   if (
     req.method !== "GET" ||
+    req.mode === "navigate" ||
     req.headers.has("range") ||
     url.pathname.startsWith("/api/") ||
+    url.pathname.startsWith("/cores/") ||
     url.origin !== self.location.origin
   ) {
     return;
@@ -39,7 +42,7 @@ self.addEventListener("fetch", (event) => {
 
   event.respondWith(
     fetch(req).catch(() =>
-      caches.match(req).then((cached) => cached || caches.match("/"))
+      caches.match(req).then((cached) => cached || Response.error())
     )
   );
 });

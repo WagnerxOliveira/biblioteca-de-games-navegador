@@ -60,26 +60,61 @@ export async function normalizeEntryForStreaming(
     return { ...existing, cached: true };
   }
 
-  // If raw file is already uncompressed (.nes, .smc, .iso, .chd, .pbp), return directly
+  const sourceLower = sourcePath.toLowerCase();
+  const sourceExt = path.extname(sourceLower);
+  const isCompressedContainer =
+    entry.containerFormat === "zip" ||
+    entry.containerFormat === "zip64" ||
+    entry.containerFormat === "7z" ||
+    entry.containerFormat === "rar4" ||
+    entry.containerFormat === "rar5";
+
+  // Standalone `.ecm` sector image on disk (not wrapped in an outer archive)
+  if (!isCompressedContainer && sourceLower.endsWith(".ecm")) {
+    const outBinName = path.basename(sourcePath).slice(0, -4);
+    const targetBin = path.join(outDir, outBinName);
+    await decodeEcmFileStreaming(sourcePath, targetBin);
+    const st = await stat(targetBin);
+    return {
+      outputFilePath: targetBin,
+      format: "bin",
+      sizeBytes: st.size,
+      cached: false,
+    };
+  }
+
+  // If raw file is already an uncompressed ROM or disc image (.nes, .smc, .iso, .bin, .img, .chd, .pbp), return directly
   if (
-    entry.containerFormat === "nes" ||
-    entry.containerFormat === "snes-rom" ||
-    entry.containerFormat === "gba" ||
-    entry.containerFormat === "iso9660" ||
-    entry.containerFormat === "chd" ||
-    entry.containerFormat === "pbp"
+    !isCompressedContainer &&
+    (entry.containerFormat === "nes" ||
+      entry.containerFormat === "snes-rom" ||
+      entry.containerFormat === "gba" ||
+      entry.containerFormat === "iso9660" ||
+      entry.containerFormat === "chd" ||
+      entry.containerFormat === "pbp" ||
+      sourceExt === ".iso" ||
+      sourceExt === ".bin" ||
+      sourceExt === ".img" ||
+      sourceExt === ".chd" ||
+      sourceExt === ".pbp" ||
+      sourceExt === ".nes" ||
+      sourceExt === ".sfc" ||
+      sourceExt === ".smc" ||
+      sourceExt === ".gba")
   ) {
     const st = await stat(sourcePath);
     return {
       outputFilePath: sourcePath,
       format:
-        entry.containerFormat === "iso9660"
+        entry.containerFormat === "iso9660" || sourceExt === ".iso"
           ? "iso"
-          : entry.containerFormat === "chd"
+          : entry.containerFormat === "chd" || sourceExt === ".chd"
             ? "chd"
-            : entry.containerFormat === "pbp"
+            : entry.containerFormat === "pbp" || sourceExt === ".pbp"
               ? "pbp"
-              : "direct",
+              : sourceExt === ".bin" || sourceExt === ".img"
+                ? "bin"
+                : "direct",
       sizeBytes: st.size,
       cached: true,
     };

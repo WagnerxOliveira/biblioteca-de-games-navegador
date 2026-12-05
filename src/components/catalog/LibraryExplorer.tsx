@@ -64,7 +64,7 @@ export function LibraryExplorer({
   }, [catalog.games]);
 
   const filteredGames = useMemo(() => {
-    return searchIndex.search({
+    const raw = searchIndex.search({
       query,
       consoleId: selectedConsole,
       genre: selectedGenre,
@@ -74,6 +74,16 @@ export function LibraryExplorer({
       onlyGuitarHero,
       includeQuarantined: showQuarantined,
       favoriteIds,
+    });
+    if (query.trim().length > 0 || process.env.NEXT_PUBLIC_R2_PUBLIC_URL) {
+      return raw;
+    }
+    // Surface cloud-published Instant-Play titles first when browsing without a text query
+    return [...raw].sort((a, b) => {
+      const aCloud = a.cloudMedia ? 1 : 0;
+      const bCloud = b.cloudMedia ? 1 : 0;
+      if (aCloud !== bCloud) return bCloud - aCloud;
+      return a.title.localeCompare(b.title);
     });
   }, [
     searchIndex,

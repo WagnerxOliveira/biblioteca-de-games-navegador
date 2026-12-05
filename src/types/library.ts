@@ -97,12 +97,28 @@ export interface AnomalyReport {
   remediation: string;
 }
 
+export interface CloudMediaPart {
+  url: string;
+  sizeBytes: number;
+}
+
+export interface CloudMediaDescriptor {
+  provider: "github-release" | "r2";
+  releaseTag?: string;
+  fileName: string;
+  format: "direct" | "iso" | "bin" | "chd" | "pbp" | "cso" | "zip";
+  totalBytes: number;
+  parts: CloudMediaPart[];
+  uploadedAt: string;
+}
+
 export interface DiscMember {
   discNumber: number;
   label: string;
   relativePath: string;
   sizeBytes: number;
   r2Key: string;
+  cloudMedia?: CloudMediaDescriptor;
 }
 
 export interface CatalogEntry {
@@ -134,12 +150,13 @@ export interface CatalogEntry {
   discs: DiscMember[];
   playable: boolean;
   needsNormalization: boolean;
-  normalizationFormat: "direct" | "chd" | "iso" | "unecm-bin" | "pbp";
+  normalizationFormat: "direct" | "chd" | "iso" | "bin" | "unecm-bin" | "pbp";
   quarantineReason: string | null;
   anomalies: AnomalyReport[];
   coverUrl: string;
   fallbackCoverSeed: string;
   r2Key: string;
+  cloudMedia?: CloudMediaDescriptor;
   fingerprint: string;
 }
 
@@ -178,6 +195,7 @@ export interface LockEntry {
   r2UploadedAt?: string;
   r2Etag?: string;
   normalizedPath?: string;
+  cloudMedia?: CloudMediaDescriptor;
 }
 
 export interface LibraryLockFile {

@@ -23,10 +23,10 @@ export class SharedDiscBlockCache {
   public readonly slotCount: number;
   public readonly isSharedMemory: boolean;
   public readonly buffer: SharedArrayBuffer | ArrayBuffer;
+  public readonly headerByteLen: number;
 
   private readonly dirView: Int32Array;
   private readonly dataView: Uint8Array;
-  private readonly headerByteLen: number;
   private lruClock = 1;
   private hits = 0;
   private misses = 0;
@@ -146,6 +146,10 @@ export class SharedDiscBlockCache {
     return targetSlot;
   }
 
+  public recordExternalHit(): void {
+    this.hits++;
+  }
+
   public getStats(): {
     occupiedSlots: number;
     totalSlots: number;
@@ -184,14 +188,37 @@ export class SharedDiscBlockCache {
 }
 
 /**
- * Parses ISO9660 Primary Volume Descriptor (sector 16 = byte offset 32,768)
- * and searches streamed root sectors for PS2 `BOOT2 = cdrom0:\...` signature.
+ * Parses ISO9660 Primary Volume Descriptor across both standard 2048-byte DVD/ISO
+ * images (sector 16 = offset 32,768) and raw 2352-byte CD-ROM Mode 1 / Mode 2 XA `.bin`
+ * images (sector 16 = offset 37,648 or 37,656), and scans for PS2 `BOOT2 = cdrom0:\...`.
  */
 export function parseIso9660VolumeFromBlockZero(
   blockZeroBytes: Uint8Array
 ): Iso9660VolumeMetadata {
-  const PVD_OFFSET = 16 * 2048; // 32,768
-  if (blockZeroBytes.byteLength < PVD_OFFSET + 2048) {
+  const CANDIDATE_PVD_OFFSETS = [
+    16 * 2048, // 32,768: standard 2048-byte ISO9660 / DVD-ROM
+    16 * 2352 + 24, // 37,656: 2352-byte raw CD-ROM XA Mode 2 Form 1 (.bin)
+    16 * 2352 + 16, // 37,648: 2352-byte raw CD-ROM Mode 1 (.bin)
+  ];
+
+  let matchedPvd: Uint8Array | null = null;
+  for (const offset of CANDIDATE_PVD_OFFSETS) {
+    if (blockZeroBytes.byteLength < offset + 2048) continue;
+    const candidate = blockZeroBytes.subarray(offset, offset + 2048);
+    const magic = String.fromCharCode(
+      candidate[1] ?? 0,
+      candidate[2] ?? 0,
+      candidate[3] ?? 0,
+      candidate[4] ?? 0,
+      candidate[5] ?? 0
+    );
+    if (candidate[0] === 0x01 && magic === "CD001") {
+      matchedPvd = candidate;
+      break;
+    }
+  }
+
+  if (!matchedPvd) {
     return {
       isValidIso9660: false,
       systemIdentifier: "",
@@ -202,25 +229,7 @@ export function parseIso9660VolumeFromBlockZero(
     };
   }
 
-  const pvd = blockZeroBytes.subarray(PVD_OFFSET, PVD_OFFSET + 2048);
-  const magic = String.fromCharCode(
-    pvd[1] ?? 0,
-    pvd[2] ?? 0,
-    pvd[3] ?? 0,
-    pvd[4] ?? 0,
-    pvd[5] ?? 0
-  );
-
-  if (pvd[0] !== 0x01 || magic !== "CD001") {
-    return {
-      isValidIso9660: false,
-      systemIdentifier: "",
-      volumeIdentifier: "",
-      volumeSpaceBlocks: 0,
-      logicalBlockSize: 0,
-      bootElfHint: null,
-    };
-  }
+  const pvd = matchedPvd;
 
   const decoder = new TextDecoder("ascii");
   const systemIdentifier = decoder
