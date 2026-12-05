@@ -11,7 +11,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(
-  _request: Request,
+  request: Request,
   context: { params: Promise<{ id: string }> }
 ): Promise<NextResponse> {
   const { id } = await context.params;
@@ -24,8 +24,23 @@ export async function POST(
     );
   }
 
+  const url = new URL(request.url);
+  const rawDisc = url.searchParams.get("disc");
+  const discParam = rawDisc !== null ? Number(rawDisc) : 1;
+  if (!Number.isInteger(discParam) || discParam < 1) {
+    return NextResponse.json(
+      { error: "Parâmetro 'disc' inválido." },
+      { status: 400 }
+    );
+  }
+
+  const discMember =
+    entry.discs.find((d) => d.discNumber === discParam) ?? entry.discs[0];
   const workspaceRoot = joinRuntimePath(resolveRuntimeLocalRomsRoot());
-  const sourcePath = joinRuntimePath(workspaceRoot, entry.relativePath);
+  const sourcePath = joinRuntimePath(
+    workspaceRoot,
+    discMember?.relativePath ?? entry.relativePath
+  );
 
   try {
     await access(sourcePath);
@@ -33,7 +48,7 @@ export async function POST(
     return NextResponse.json(
       {
         error:
-          "Extração sob demanda disponível apenas com acesso ao disco local (localhost). Em produção, normalize via 'npm run sync:games -- --normalize --upload-r2'.",
+          "Extração sob demanda disponível apenas com acesso ao disco local (localhost). Em produção, normalize via 'npm run sync:games -- --normalize --upload-cloud'.",
       },
       { status: 400 }
     );
@@ -41,14 +56,15 @@ export async function POST(
 
   try {
     const { normalizeEntryForStreaming } = await import("@/lib/scanner/normalizer");
-    const result = await normalizeEntryForStreaming(workspaceRoot, entry);
+    const result = await normalizeEntryForStreaming(workspaceRoot, entry, discParam);
     const outFileName = path.basename(result.outputFilePath);
+    const discQuery = discParam > 1 ? `&disc=${discParam}` : "";
     return NextResponse.json({
       ok: true,
       format: result.format,
       sizeBytes: result.sizeBytes,
       cached: result.cached,
-      streamUrl: `/api/rom/${encodeURIComponent(entry.id)}/${encodeURIComponent(outFileName)}?ready=1`,
+      streamUrl: `/api/rom/${encodeURIComponent(entry.id)}/${encodeURIComponent(outFileName)}?ready=1${discQuery}`,
     });
   } catch (err) {
     return NextResponse.json(

@@ -264,7 +264,8 @@ async function main(): Promise<void> {
   const args = process.argv.slice(2);
   const shouldNormalize = args.includes("--normalize");
   const explicitR2 = args.includes("--upload-r2");
-  const explicitGitHub = args.includes("--upload-github");
+  const explicitGitHub =
+    args.includes("--upload-gh-release") || args.includes("--upload-github");
   const autoCloud = args.includes("--upload-cloud");
   const forceUpload = args.includes("--force-upload");
   const shouldCommit = args.includes("--commit");

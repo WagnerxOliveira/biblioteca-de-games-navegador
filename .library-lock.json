@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-05T00:28:04.528Z",
+  "updatedAt": "2026-12-05T02:49:46.559Z",
   "entries": {
     "Game Boy Advance/Bomber-Man Tournament GBA.zip": {
       "relativePath": "Game Boy Advance/Bomber-Man Tournament GBA.zip",
@@ -1975,7 +1975,26 @@
         "Crash Twinsanity (USA) (v2.00).iso"
       ],
       "uncompressedBytes": 2108489728,
-      "detectedConsoleId": "ps2"
+      "detectedConsoleId": "ps2",
+      "normalizedPath": ".normalized-media/ps2/ps2-crash-twinsanity-303f0c/Crash Twinsanity (USA) (v2.00).iso",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-crash-twinsanity-303f0c.iso",
+        "format": "iso",
+        "totalBytes": 2108489728,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-twinsanity-303f0c.iso.part000",
+            "sizeBytes": 1992294400
+          },
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-twinsanity-303f0c.iso.part001",
+            "sizeBytes": 116195328
+          }
+        ],
+        "uploadedAt": "2026-12-05T02:49:46.558Z"
+      }
     },
     "PlayStation 2/Destruction Derby Arenas (USA).zip": {
       "relativePath": "PlayStation 2/Destruction Derby Arenas (USA).zip",

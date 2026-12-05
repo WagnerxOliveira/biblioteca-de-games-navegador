@@ -176,6 +176,7 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
   private fastForward = false;
   private volume = 0.85;
   private muted = false;
+  private activeDiscIndex = 0;
   private shader: VideoShaderPreset = "clean";
   private hardware: HardwareCapabilities | null = null;
 
@@ -1359,7 +1360,8 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
     return true;
   }
 
-  public async swapDisc(): Promise<boolean> {
+  public async swapDisc(discIndex: number): Promise<boolean> {
+    this.activeDiscIndex = discIndex;
     return true;
   }
 
@@ -1396,7 +1398,7 @@ export class PS2WasmAdapter implements EmulatorEngineAdapter {
       remoteTotalBytes: this.remoteTotalBytes,
       cacheHitRatio: stats?.hitRate ?? 1,
       residentCacheBytes: stats?.residentBytes ?? 0,
-      activeDiscIndex: 0,
+      activeDiscIndex: this.activeDiscIndex,
       statusText: this.statusText,
       archiveNeedsExtraction: this.archiveNeedsExtraction,
       isoVolumeId: this.isoVolumeId,

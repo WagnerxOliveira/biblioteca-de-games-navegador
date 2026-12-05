@@ -13,6 +13,8 @@ import {
   resolveDiscUploadArtifact,
 } from "../scripts/sync-games";
 import { serveCloudMediaWithRange } from "@/lib/storage/range-stream";
+import { GET as getRomStream } from "@/app/api/rom/[id]/route";
+import { getLibraryCatalog } from "@/lib/catalog/load-catalog";
 import { parseIso9660VolumeFromBlockZero } from "@/lib/emulation/ps2-block-cache";
 import { VIRTUAL_CONTROL_TO_PLAYJS_CODE } from "@/lib/emulation/ps2-wasm-adapter";
 import type { CloudMediaDescriptor } from "@/types/library";
@@ -321,5 +323,27 @@ describe("Issue 3 — Real Play!.js WebAssembly Core Bundle, CD-ROM XA PVD & Dua
     expect(VIRTUAL_CONTROL_TO_PLAYJS_CODE.a).toBe("KeyX");
     expect(VIRTUAL_CONTROL_TO_PLAYJS_CODE.ls_left).toBe("KeyF");
     expect(VIRTUAL_CONTROL_TO_PLAYJS_CODE.rs_up).toBe("KeyI");
+  });
+
+  it("rejects malformed or nonexistent disc numbers cleanly on /api/rom/[id]", async () => {
+    const sample = getLibraryCatalog().games.find((g) => g.playable)!;
+
+    const badNan = await getRomStream(
+      new Request(`http://localhost:3000/api/rom/${sample.id}?disc=abc`),
+      { params: Promise.resolve({ id: sample.id }) }
+    );
+    expect(badNan.status).toBe(400);
+
+    const badZero = await getRomStream(
+      new Request(`http://localhost:3000/api/rom/${sample.id}?disc=0`),
+      { params: Promise.resolve({ id: sample.id }) }
+    );
+    expect(badZero.status).toBe(400);
+
+    const missingDisc = await getRomStream(
+      new Request(`http://localhost:3000/api/rom/${sample.id}?disc=99`),
+      { params: Promise.resolve({ id: sample.id }) }
+    );
+    expect(missingDisc.status).toBe(404);
   });
 });

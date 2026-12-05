@@ -109,6 +109,9 @@ flowchart LR
    # Publica apenas os novos binários na nuvem (R2 se configurado, ou GitHub Releases fora do .git) + commit & push:
    npm run sync:games -- --upload-cloud --commit --push
 
+   # Ou publica explicitamente via GitHub Releases Split-Plane (suporte automático a multi-part > 2 GiB):
+   npm run sync:games -- --upload-gh-release --commit --push
+
    # Ou força upload direto via API S3 Multipart para o Cloudflare R2:
    npm run sync:games -- --upload-r2 --commit --push
    ```

@@ -62,7 +62,7 @@ cp .env.example .env.local
 Sempre que adicionar novos arquivos de jogos ou criar pastas de novos consoles:
 
 ```bash
-# 1. Escanear delta em O(1), normalizar (se PS1/PS2), publicar binários novos na nuvem (R2 ou GitHub Releases) e atualizar catálogo + README.md:
+# 1. Escanear delta em O(1), normalizar (se PS1/PS2), publicar binários novos na nuvem (R2 ou GitHub Releases via --upload-gh-release) e atualizar catálogo + README.md:
 npm run sync:games -- --upload-cloud
 
 # 2. Validar blindagem do Git (garante zero ROMs binárias e zero arquivos > 50 MB):

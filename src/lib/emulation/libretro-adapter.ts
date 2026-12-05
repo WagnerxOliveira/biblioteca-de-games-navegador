@@ -167,6 +167,8 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
   private abortController: AbortController | null = null;
   private streamedBlobUrl: string | null = null;
   private running = false;
+  private volume = 0.85;
+  private muted = false;
   private activeDiscIndex = 0;
   private streamingPingMs = 0;
   private streamedBytesTotal = 0;
@@ -517,6 +519,7 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
   window.EJS_gameUrl = ${JSON.stringify(effectiveGameUrl)};
   window.EJS_pathtodata = ${JSON.stringify(cdnDataUrl)};
   window.EJS_startOnLoaded = true;
+  window.EJS_volume = ${JSON.stringify(this.muted ? 0 : this.volume)};
   window.EJS_color = ${JSON.stringify(profile.theme.accentHex)};
   window.EJS_backgroundColor = "#000000";
   window.EJS_defaultOptions = ${coreOptionsJson};
@@ -615,7 +618,12 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
     try {
       if (cmd.action === "PAUSE" && emu && emu.pause) emu.pause(true);
       if (cmd.action === "RESUME" && emu && emu.play) emu.play(true);
-      if (cmd.action === "SET_VOLUME" && emu && emu.setVolume) emu.setVolume(cmd.value);
+      if (cmd.action === "SET_VOLUME" && emu && emu.setVolume) {
+        var nextVol = Math.max(0, Math.min(1, Number(cmd.value) || 0));
+        if (nextVol > 0) emu.volume = nextVol;
+        emu.muted = nextVol === 0;
+        emu.setVolume(nextVol);
+      }
       if (cmd.action === "FAST_FORWARD" && gm && gm.toggleFastForward) gm.toggleFastForward(cmd.enabled ? 1 : 0);
       if (cmd.action === "SHADER") {
         document.body.className = "shader-" + cmd.shader;
@@ -708,13 +716,21 @@ export class LibretroWasmAdapter implements EmulatorEngineAdapter {
   }
 
   public setMuted(muted: boolean): void {
-    this.postToFrame({ action: "SET_VOLUME", value: muted ? 0 : 0.85 });
+    this.muted = muted;
+    this.postToFrame({
+      action: "SET_VOLUME",
+      value: muted ? 0 : this.volume,
+    });
   }
 
   public setVolume(volume0to1: number): void {
+    this.volume = Math.max(0, Math.min(1, volume0to1));
+    if (this.volume > 0) {
+      this.muted = false;
+    }
     this.postToFrame({
       action: "SET_VOLUME",
-      value: Math.max(0, Math.min(1, volume0to1)),
+      value: this.muted ? 0 : this.volume,
     });
   }
 

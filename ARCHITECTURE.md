@@ -11,7 +11,7 @@ Hospedar `95,02 GB` de ROMs/ISOs diretamente no Git ou no bundle serverless da V
 
 2. **Plano de Mídia Binária & Streaming por Setores (Cloudflare R2 + GitHub Releases Split-Plane + Servidor Híbrido Local):**
    - **Produção Tier-1 (Cloudflare R2):** API S3 com **Multipart Upload de 64 MiB/parte** (`--upload-r2` + `NEXT_PUBLIC_R2_PUBLIC_URL`), suportando imagens DVD9 de `8,52 GB` com **$0 de taxa de egresso** e redirecionamento `307` preservando `Range`.
-   - **Produção Automática Zero-Config (GitHub Releases Split-Plane):** via `--upload-cloud` / `--upload-github`, publica os artefatos normalizados fora do histórico `.git` em releases dedicadas por console (`media-nes-v1`, `media-snes-v1`, `media-gba-v1`, `media-ps1-v1`, `media-ps2-v1`), fatiando automaticamente imagens `> 1,9 GiB` em partes `.part000+` e transmitindo fatias exatas via `serveCloudMediaWithRange` (`HTTP 206 Partial Content`) em `/api/rom/[id]`.
+   - **Produção Automática Zero-Config (GitHub Releases Split-Plane):** via `--upload-cloud` / `--upload-gh-release`, publica os artefatos normalizados fora do histórico `.git` em releases dedicadas por console (`media-nes-v1`, `media-snes-v1`, `media-gba-v1`, `media-ps1-v1`, `media-ps2-v1`), fatiando automaticamente imagens `> 1,9 GiB` em partes `.part000+` e transmitindo fatias exatas via `serveCloudMediaWithRange` (`HTTP 206 Partial Content`) em `/api/rom/[id]`.
    - **Desenvolvimento (`localhost`):** Route Handler Node.js `/api/rom/[id]` implementando **RFC 9110 `HTTP 206 Partial Content`** (`Range: bytes=start-end`, sufixos `bytes=-65536`, `If-Range`, `ETag` e `416 Range Not Satisfiable`) direto do disco local.
 
 3. **Plano de Persistência de Saves (Offline-First IndexedDB + PostgreSQL RLS):**

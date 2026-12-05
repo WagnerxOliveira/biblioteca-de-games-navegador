@@ -98,7 +98,34 @@ export async function handleRomStreamRequest(
     });
   }
 
-  const discParam = Number(url.searchParams.get("disc") ?? "1");
+  const rawDiscParam = url.searchParams.get("disc");
+  const parsedDisc = rawDiscParam !== null ? Number(rawDiscParam) : 1;
+  if (!Number.isInteger(parsedDisc) || parsedDisc < 1) {
+    return NextResponse.json(
+      {
+        code: "INVALID_DISC_NUMBER",
+        error: "Parâmetro 'disc' inválido; informe um número inteiro >= 1.",
+      },
+      { status: 400, headers: buildStreamingCorsHeaders() }
+    );
+  }
+  const discParam = parsedDisc;
+
+  if (
+    rawDiscParam !== null &&
+    discParam > 1 &&
+    entry.discs.length > 0 &&
+    !entry.discs.some((d) => d.discNumber === discParam)
+  ) {
+    return NextResponse.json(
+      {
+        code: "DISC_NOT_FOUND",
+        error: `Disco ${discParam} não encontrado para '${entry.title}'.`,
+      },
+      { status: 404, headers: buildStreamingCorsHeaders() }
+    );
+  }
+
   const discMember =
     entry.discs.find((d) => d.discNumber === discParam) ?? entry.discs[0];
   const targetRelPath = discMember?.relativePath ?? entry.relativePath;

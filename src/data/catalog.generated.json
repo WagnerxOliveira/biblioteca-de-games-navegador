@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-05T00:28:04.528Z",
+  "generatedAt": "2026-12-05T02:49:46.559Z",
   "workspaceRootHint": "biblioteca_de_games_navegador",
   "totalPhysicalFilesScanned": 148,
   "totalPhysicalBytes": 102030754132,
@@ -1929,7 +1929,25 @@
           "label": "Disco 1",
           "relativePath": "PlayStation 2/Crash Twinsanity (USA) (v2.00).zip",
           "sizeBytes": 1424659315,
-          "r2Key": "roms/ps2/ps2-crash-twinsanity-303f0c.iso"
+          "r2Key": "roms/ps2/ps2-crash-twinsanity-303f0c.iso",
+          "cloudMedia": {
+            "provider": "github-release",
+            "releaseTag": "media-ps2-v1",
+            "fileName": "ps2-ps2-crash-twinsanity-303f0c.iso",
+            "format": "iso",
+            "totalBytes": 2108489728,
+            "parts": [
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-twinsanity-303f0c.iso.part000",
+                "sizeBytes": 1992294400
+              },
+              {
+                "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-twinsanity-303f0c.iso.part001",
+                "sizeBytes": 116195328
+              }
+            ],
+            "uploadedAt": "2026-12-05T02:49:46.558Z"
+          }
         }
       ],
       "playable": true,
@@ -1940,7 +1958,25 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Crash%20Twinsanity%20(USA)%20(v2.00).png",
       "fallbackCoverSeed": "ps2:Crash Twinsanity:303f0ce09e",
       "r2Key": "roms/ps2/ps2-crash-twinsanity-303f0c.iso",
-      "fingerprint": "de416a6f17ee257e"
+      "fingerprint": "de416a6f17ee257e",
+      "cloudMedia": {
+        "provider": "github-release",
+        "releaseTag": "media-ps2-v1",
+        "fileName": "ps2-ps2-crash-twinsanity-303f0c.iso",
+        "format": "iso",
+        "totalBytes": 2108489728,
+        "parts": [
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-twinsanity-303f0c.iso.part000",
+            "sizeBytes": 1992294400
+          },
+          {
+            "url": "https://github.com/WagnerxOliveira/biblioteca-de-games-navegador/releases/download/media-ps2-v1/ps2-ps2-crash-twinsanity-303f0c.iso.part001",
+            "sizeBytes": 116195328
+          }
+        ],
+        "uploadedAt": "2026-12-05T02:49:46.558Z"
+      }
     },
     {
       "id": "3df3157288",
@@ -4051,7 +4087,6 @@
       "coverUrl": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20Encore%20-%20Rocks%20the%2080s%20(USA).png",
       "fallbackCoverSeed": "ps2:Guitar Hero Encore - Rocks the 80s:18842176ef",
       "r2Key": "roms/ps2/ps2-guitar-hero-encore-rocks-the-80s-188421.iso",
-      "fingerprint": "94a11e2c4a928440",
       "cloudMedia": {
         "provider": "github-release",
         "releaseTag": "media-ps2-v1",
@@ -4065,7 +4100,8 @@
           }
         ],
         "uploadedAt": "2026-12-05T00:28:04.526Z"
-      }
+      },
+      "fingerprint": "94a11e2c4a928440"
     },
     {
       "id": "88c5a3544b",
